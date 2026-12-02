@@ -1,0 +1,1061 @@
+{
+  "status": "unassigned",
+  "worlds": [
+    {
+      "id": "w01",
+      "name": "自然",
+      "stages": [
+        {
+          "id": "w01-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w01-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w01-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w01-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w01-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w01-06",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w02",
+      "name": "学校",
+      "stages": [
+        {
+          "id": "w02-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w02-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w02-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w02-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w02-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w02-06",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w02-07",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w02-08",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w03",
+      "name": "おうち",
+      "stages": [
+        {
+          "id": "w03-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w03-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w03-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w03-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w03-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w03-06",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w04",
+      "name": "町",
+      "stages": [
+        {
+          "id": "w04-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w04-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w04-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w04-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w04-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w04-06",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w05",
+      "name": "動物園",
+      "stages": [
+        {
+          "id": "w05-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w05-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w05-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w05-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w05-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w06",
+      "name": "海・水族館",
+      "stages": [
+        {
+          "id": "w06-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w06-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w06-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w06-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w06-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w07",
+      "name": "買い物",
+      "stages": [
+        {
+          "id": "w07-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w07-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w07-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w07-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w07-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w08",
+      "name": "運動会",
+      "stages": [
+        {
+          "id": "w08-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w08-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w08-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w08-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w08-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w09",
+      "name": "田んぼ・畑",
+      "stages": [
+        {
+          "id": "w09-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w09-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w09-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w09-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w09-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w10",
+      "name": "夜空",
+      "stages": [
+        {
+          "id": "w10-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w10-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w10-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w10-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w11",
+      "name": "桃太郎",
+      "stages": [
+        {
+          "id": "w11-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w11-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w11-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w11-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w11-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w11-06",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w12",
+      "name": "浦島太郎",
+      "stages": [
+        {
+          "id": "w12-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w12-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w12-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w12-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w12-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w12-06",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w13",
+      "name": "かぐや姫",
+      "stages": [
+        {
+          "id": "w13-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w13-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w13-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w13-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w13-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w14",
+      "name": "花さかじいさん",
+      "stages": [
+        {
+          "id": "w14-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w14-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w14-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w14-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w14-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w15",
+      "name": "おむすびころりん",
+      "stages": [
+        {
+          "id": "w15-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w15-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w15-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w15-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w15-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w16",
+      "name": "かさじぞう",
+      "stages": [
+        {
+          "id": "w16-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w16-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w16-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w16-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w16-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w17",
+      "name": "一寸法師",
+      "stages": [
+        {
+          "id": "w17-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w17-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w17-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w17-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w17-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w18",
+      "name": "三びきのこぶた",
+      "stages": [
+        {
+          "id": "w18-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w18-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w18-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w18-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w18-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w19",
+      "name": "赤ずきん",
+      "stages": [
+        {
+          "id": "w19-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w19-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w19-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w19-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w19-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w20",
+      "name": "おおきなかぶ",
+      "stages": [
+        {
+          "id": "w20-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w20-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w20-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w20-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w21",
+      "name": "春・お花見",
+      "stages": [
+        {
+          "id": "w21-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w21-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w21-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w21-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w22",
+      "name": "夏祭り",
+      "stages": [
+        {
+          "id": "w22-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w22-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w22-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w22-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w23",
+      "name": "秋・紅葉",
+      "stages": [
+        {
+          "id": "w23-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w23-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w23-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w23-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w24",
+      "name": "冬・雪遊び",
+      "stages": [
+        {
+          "id": "w24-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w24-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w24-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w24-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w25",
+      "name": "ひみつのお城",
+      "stages": [
+        {
+          "id": "w25-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w25-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w25-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w25-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w25-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w26",
+      "name": "海の底の王国",
+      "stages": [
+        {
+          "id": "w26-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w26-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w26-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w26-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w26-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w27",
+      "name": "恐竜の世界",
+      "stages": [
+        {
+          "id": "w27-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w27-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w27-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w27-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w27-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w28",
+      "name": "宇宙の世界",
+      "stages": [
+        {
+          "id": "w28-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w28-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w28-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w28-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w28-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    },
+    {
+      "id": "w29",
+      "name": "おかしの国",
+      "stages": [
+        {
+          "id": "w29-01",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w29-02",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w29-03",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w29-04",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        },
+        {
+          "id": "w29-05",
+          "wordIds": [],
+          "image": null,
+          "status": "unassigned"
+        }
+      ]
+    }
+  ]
+}
