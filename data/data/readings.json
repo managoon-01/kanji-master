@@ -1,0 +1,5666 @@
+{
+  "status": "draft",
+  "entries": [
+    {
+      "kanji": "一",
+      "word": "一つ",
+      "reading": "ひとつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e00-一つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "一",
+      "word": "一年",
+      "reading": "いちねん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e00-一年",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "右",
+      "word": "右",
+      "reading": "みぎ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u53f3-右",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "右",
+      "word": "左右",
+      "reading": "さゆう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u53f3-左右",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "雨",
+      "word": "雨",
+      "reading": "あめ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u96e8-雨",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "雨",
+      "word": "雨天",
+      "reading": "うてん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u96e8-雨天",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "円",
+      "word": "円",
+      "reading": "えん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5186-円",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "円",
+      "word": "円い",
+      "reading": "まるい",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5186-円い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "王",
+      "word": "王",
+      "reading": "おう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u738b-王",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "王",
+      "word": "王子",
+      "reading": "おうじ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u738b-王子",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "音",
+      "word": "音",
+      "reading": "おと",
+      "grade": 1,
+      "status": "draft",
+      "id": "u97f3-音",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "音",
+      "word": "音楽",
+      "reading": "おんがく",
+      "grade": 1,
+      "status": "draft",
+      "id": "u97f3-音楽",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "下",
+      "word": "下",
+      "reading": "した",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e0b-下",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "下",
+      "word": "下りる",
+      "reading": "おりる",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e0b-下りる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "火",
+      "word": "火",
+      "reading": "ひ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u706b-火",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "火",
+      "word": "火山",
+      "reading": "かざん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u706b-火山",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "花",
+      "word": "花",
+      "reading": "はな",
+      "grade": 1,
+      "status": "draft",
+      "id": "u82b1-花",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "花",
+      "word": "花だん",
+      "reading": "かだん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u82b1-花だん",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "貝",
+      "word": "貝",
+      "reading": "かい",
+      "grade": 1,
+      "status": "draft",
+      "id": "u8c9d-貝",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "学",
+      "word": "学校",
+      "reading": "がっこう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5b66-学校",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "学",
+      "word": "学ぶ",
+      "reading": "まなぶ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5b66-学ぶ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "気",
+      "word": "元気",
+      "reading": "げんき",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6c17-元気",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "九",
+      "word": "九つ",
+      "reading": "ここのつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e5d-九つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "九",
+      "word": "九月",
+      "reading": "くがつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e5d-九月",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "休",
+      "word": "休む",
+      "reading": "やすむ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4f11-休む",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "休",
+      "word": "休日",
+      "reading": "きゅうじつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4f11-休日",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "玉",
+      "word": "玉",
+      "reading": "たま",
+      "grade": 1,
+      "status": "draft",
+      "id": "u7389-玉",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "金",
+      "word": "金",
+      "reading": "かね",
+      "grade": 1,
+      "status": "draft",
+      "id": "u91d1-金",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "金",
+      "word": "金曜日",
+      "reading": "きんようび",
+      "grade": 1,
+      "status": "draft",
+      "id": "u91d1-金曜日",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "空",
+      "word": "空",
+      "reading": "そら",
+      "grade": 1,
+      "status": "draft",
+      "id": "u7a7a-空",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "空",
+      "word": "空気",
+      "reading": "くうき",
+      "grade": 1,
+      "status": "draft",
+      "id": "u7a7a-空気",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "月",
+      "word": "月",
+      "reading": "つき",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6708-月",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "月",
+      "word": "月曜日",
+      "reading": "げつようび",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6708-月曜日",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "犬",
+      "word": "犬",
+      "reading": "いぬ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u72ac-犬",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "見",
+      "word": "見る",
+      "reading": "みる",
+      "grade": 1,
+      "status": "draft",
+      "id": "u898b-見る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "見",
+      "word": "見学",
+      "reading": "けんがく",
+      "grade": 1,
+      "status": "draft",
+      "id": "u898b-見学",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "五",
+      "word": "五つ",
+      "reading": "いつつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e94-五つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "五",
+      "word": "五月",
+      "reading": "ごがつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e94-五月",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "口",
+      "word": "口",
+      "reading": "くち",
+      "grade": 1,
+      "status": "draft",
+      "id": "u53e3-口",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "口",
+      "word": "人口",
+      "reading": "じんこう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u53e3-人口",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "校",
+      "word": "学校",
+      "reading": "がっこう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6821-学校",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "左",
+      "word": "左",
+      "reading": "ひだり",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5de6-左",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "左",
+      "word": "左右",
+      "reading": "さゆう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5de6-左右",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "三",
+      "word": "三つ",
+      "reading": "みっつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e09-三つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "三",
+      "word": "三月",
+      "reading": "さんがつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e09-三月",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "山",
+      "word": "山",
+      "reading": "やま",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5c71-山",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "山",
+      "word": "火山",
+      "reading": "かざん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5c71-火山",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "子",
+      "word": "子",
+      "reading": "こ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5b50-子",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "子",
+      "word": "王子",
+      "reading": "おうじ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5b50-王子",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "四",
+      "word": "四つ",
+      "reading": "よっつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u56db-四つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "四",
+      "word": "四月",
+      "reading": "しがつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u56db-四月",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "糸",
+      "word": "糸",
+      "reading": "いと",
+      "grade": 1,
+      "status": "draft",
+      "id": "u7cf8-糸",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "字",
+      "word": "文字",
+      "reading": "もじ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5b57-文字",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "耳",
+      "word": "耳",
+      "reading": "みみ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u8033-耳",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "七",
+      "word": "七つ",
+      "reading": "ななつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e03-七つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "七",
+      "word": "七月",
+      "reading": "しちがつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e03-七月",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "車",
+      "word": "車",
+      "reading": "くるま",
+      "grade": 1,
+      "status": "draft",
+      "id": "u8eca-車",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "車",
+      "word": "電車",
+      "reading": "でんしゃ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u8eca-電車",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "手",
+      "word": "手",
+      "reading": "て",
+      "grade": 1,
+      "status": "draft",
+      "id": "u624b-手",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "手",
+      "word": "選手",
+      "reading": "せんしゅ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u624b-選手",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "十",
+      "word": "十",
+      "reading": "じゅう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5341-十",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "十",
+      "word": "十日",
+      "reading": "とおか",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5341-十日",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "出",
+      "word": "出る",
+      "reading": "でる",
+      "grade": 1,
+      "status": "draft",
+      "id": "u51fa-出る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "出",
+      "word": "出発",
+      "reading": "しゅっぱつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u51fa-出発",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "女",
+      "word": "女",
+      "reading": "おんな",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5973-女",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "女",
+      "word": "女子",
+      "reading": "じょし",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5973-女子",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "小",
+      "word": "小さい",
+      "reading": "ちいさい",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5c0f-小さい",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "小",
+      "word": "小学校",
+      "reading": "しょうがっこう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5c0f-小学校",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "上",
+      "word": "上",
+      "reading": "うえ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e0a-上",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "上",
+      "word": "上がる",
+      "reading": "あがる",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e0a-上がる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "森",
+      "word": "森",
+      "reading": "もり",
+      "grade": 1,
+      "status": "draft",
+      "id": "u68ee-森",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "人",
+      "word": "人",
+      "reading": "ひと",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4eba-人",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "人",
+      "word": "人口",
+      "reading": "じんこう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4eba-人口",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "水",
+      "word": "水",
+      "reading": "みず",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6c34-水",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "水",
+      "word": "水道",
+      "reading": "すいどう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6c34-水道",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "正",
+      "word": "正しい",
+      "reading": "ただしい",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6b63-正しい",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "正",
+      "word": "正月",
+      "reading": "しょうがつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6b63-正月",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "生",
+      "word": "生きる",
+      "reading": "いきる",
+      "grade": 1,
+      "status": "draft",
+      "id": "u751f-生きる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "生",
+      "word": "生まれる",
+      "reading": "うまれる",
+      "grade": 1,
+      "status": "draft",
+      "id": "u751f-生まれる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "生",
+      "word": "先生",
+      "reading": "せんせい",
+      "grade": 1,
+      "status": "draft",
+      "id": "u751f-先生",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "生",
+      "word": "生える",
+      "reading": "はえる",
+      "grade": 1,
+      "status": "draft",
+      "id": "u751f-生える",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "生",
+      "word": "一生",
+      "reading": "いっしょう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u751f-一生",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "青",
+      "word": "青",
+      "reading": "あお",
+      "grade": 1,
+      "status": "draft",
+      "id": "u9752-青",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "青",
+      "word": "青空",
+      "reading": "あおぞら",
+      "grade": 1,
+      "status": "draft",
+      "id": "u9752-青空",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "夕",
+      "word": "夕日",
+      "reading": "ゆうひ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5915-夕日",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "石",
+      "word": "石",
+      "reading": "いし",
+      "grade": 1,
+      "status": "draft",
+      "id": "u77f3-石",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "石",
+      "word": "宝石",
+      "reading": "ほうせき",
+      "grade": 1,
+      "status": "draft",
+      "id": "u77f3-宝石",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "赤",
+      "word": "赤",
+      "reading": "あか",
+      "grade": 1,
+      "status": "draft",
+      "id": "u8d64-赤",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "赤",
+      "word": "赤道",
+      "reading": "せきどう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u8d64-赤道",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "千",
+      "word": "千",
+      "reading": "せん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5343-千",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "川",
+      "word": "川",
+      "reading": "かわ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5ddd-川",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "先",
+      "word": "先",
+      "reading": "さき",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5148-先",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "先",
+      "word": "先生",
+      "reading": "せんせい",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5148-先生",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "早",
+      "word": "早い",
+      "reading": "はやい",
+      "grade": 1,
+      "status": "draft",
+      "id": "u65e9-早い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "早",
+      "word": "早朝",
+      "reading": "そうちょう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u65e9-早朝",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "草",
+      "word": "草",
+      "reading": "くさ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u8349-草",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "草",
+      "word": "草原",
+      "reading": "そうげん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u8349-草原",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "足",
+      "word": "足",
+      "reading": "あし",
+      "grade": 1,
+      "status": "draft",
+      "id": "u8db3-足",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "足",
+      "word": "足りる",
+      "reading": "たりる",
+      "grade": 1,
+      "status": "draft",
+      "id": "u8db3-足りる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "村",
+      "word": "村",
+      "reading": "むら",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6751-村",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "村",
+      "word": "村長",
+      "reading": "そんちょう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6751-村長",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "大",
+      "word": "大きい",
+      "reading": "おおきい",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5927-大きい",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "大",
+      "word": "大学",
+      "reading": "だいがく",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5927-大学",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "男",
+      "word": "男",
+      "reading": "おとこ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u7537-男",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "男",
+      "word": "男子",
+      "reading": "だんし",
+      "grade": 1,
+      "status": "draft",
+      "id": "u7537-男子",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "竹",
+      "word": "竹",
+      "reading": "たけ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u7af9-竹",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "中",
+      "word": "中",
+      "reading": "なか",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e2d-中",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "中",
+      "word": "中心",
+      "reading": "ちゅうしん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e2d-中心",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "虫",
+      "word": "虫",
+      "reading": "むし",
+      "grade": 1,
+      "status": "draft",
+      "id": "u866b-虫",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "虫",
+      "word": "昆虫",
+      "reading": "こんちゅう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u866b-昆虫",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "町",
+      "word": "町",
+      "reading": "まち",
+      "grade": 1,
+      "status": "draft",
+      "id": "u753a-町",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "町",
+      "word": "町長",
+      "reading": "ちょうちょう",
+      "grade": 1,
+      "status": "draft",
+      "id": "u753a-町長",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "天",
+      "word": "天気",
+      "reading": "てんき",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5929-天気",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "田",
+      "word": "田",
+      "reading": "た",
+      "grade": 1,
+      "status": "draft",
+      "id": "u7530-田",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "田",
+      "word": "水田",
+      "reading": "すいでん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u7530-水田",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "土",
+      "word": "土",
+      "reading": "つち",
+      "grade": 1,
+      "status": "draft",
+      "id": "u571f-土",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "土",
+      "word": "土曜日",
+      "reading": "どようび",
+      "grade": 1,
+      "status": "draft",
+      "id": "u571f-土曜日",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "二",
+      "word": "二つ",
+      "reading": "ふたつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e8c-二つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "二",
+      "word": "二月",
+      "reading": "にがつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u4e8c-二月",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "日",
+      "word": "日",
+      "reading": "ひ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u65e5-日",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "日",
+      "word": "日曜日",
+      "reading": "にちようび",
+      "grade": 1,
+      "status": "draft",
+      "id": "u65e5-日曜日",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "入",
+      "word": "入る",
+      "reading": "はいる",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5165-入る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "入",
+      "word": "入学",
+      "reading": "にゅうがく",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5165-入学",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "年",
+      "word": "年",
+      "reading": "とし",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5e74-年",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "年",
+      "word": "一年",
+      "reading": "いちねん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u5e74-一年",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "白",
+      "word": "白",
+      "reading": "しろ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u767d-白",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "白",
+      "word": "白い",
+      "reading": "しろい",
+      "grade": 1,
+      "status": "draft",
+      "id": "u767d-白い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "八",
+      "word": "八つ",
+      "reading": "やっつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u516b-八つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "八",
+      "word": "八月",
+      "reading": "はちがつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u516b-八月",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "百",
+      "word": "百",
+      "reading": "ひゃく",
+      "grade": 1,
+      "status": "draft",
+      "id": "u767e-百",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "文",
+      "word": "文",
+      "reading": "ぶん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6587-文",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "文",
+      "word": "文字",
+      "reading": "もじ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6587-文字",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "木",
+      "word": "木",
+      "reading": "き",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6728-木",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "木",
+      "word": "木曜日",
+      "reading": "もくようび",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6728-木曜日",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "本",
+      "word": "本",
+      "reading": "ほん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u672c-本",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "本",
+      "word": "本",
+      "reading": "もと",
+      "grade": 1,
+      "status": "draft",
+      "id": "u672c-本",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "名",
+      "word": "名前",
+      "reading": "なまえ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u540d-名前",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "名",
+      "word": "有名",
+      "reading": "ゆうめい",
+      "grade": 1,
+      "status": "draft",
+      "id": "u540d-有名",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "目",
+      "word": "目",
+      "reading": "め",
+      "grade": 1,
+      "status": "draft",
+      "id": "u76ee-目",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "目",
+      "word": "目的",
+      "reading": "もくてき",
+      "grade": 1,
+      "status": "draft",
+      "id": "u76ee-目的",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "立",
+      "word": "立つ",
+      "reading": "たつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u7acb-立つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "立",
+      "word": "起立",
+      "reading": "きりつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u7acb-起立",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "力",
+      "word": "力",
+      "reading": "ちから",
+      "grade": 1,
+      "status": "draft",
+      "id": "u529b-力",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "力",
+      "word": "体力",
+      "reading": "たいりょく",
+      "grade": 1,
+      "status": "draft",
+      "id": "u529b-体力",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "林",
+      "word": "林",
+      "reading": "はやし",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6797-林",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "林",
+      "word": "森林",
+      "reading": "しんりん",
+      "grade": 1,
+      "status": "draft",
+      "id": "u6797-森林",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "六",
+      "word": "六つ",
+      "reading": "むっつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u516d-六つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "六",
+      "word": "六月",
+      "reading": "ろくがつ",
+      "grade": 1,
+      "status": "draft",
+      "id": "u516d-六月",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "引",
+      "word": "引く",
+      "reading": "ひく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f15-引く",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "引",
+      "word": "引力",
+      "reading": "いんりょく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f15-引力",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "羽",
+      "word": "羽",
+      "reading": "はね",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7fbd-羽",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "羽",
+      "word": "羽毛",
+      "reading": "うもう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7fbd-羽毛",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "雲",
+      "word": "雲",
+      "reading": "くも",
+      "grade": 2,
+      "status": "draft",
+      "id": "u96f2-雲",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "雲",
+      "word": "雨雲",
+      "reading": "あまぐも",
+      "grade": 2,
+      "status": "draft",
+      "id": "u96f2-雨雲",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "園",
+      "word": "公園",
+      "reading": "こうえん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5712-公園",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "遠",
+      "word": "遠い",
+      "reading": "とおい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9060-遠い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "遠",
+      "word": "遠足",
+      "reading": "えんそく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9060-遠足",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "何",
+      "word": "何",
+      "reading": "なに",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4f55-何",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "何",
+      "word": "何時",
+      "reading": "なんじ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4f55-何時",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "科",
+      "word": "理科",
+      "reading": "りか",
+      "grade": 2,
+      "status": "draft",
+      "id": "u79d1-理科",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "夏",
+      "word": "夏",
+      "reading": "なつ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u590f-夏",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "夏",
+      "word": "夏休み",
+      "reading": "なつやすみ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u590f-夏休み",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "家",
+      "word": "家",
+      "reading": "いえ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5bb6-家",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "家",
+      "word": "家族",
+      "reading": "かぞく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5bb6-家族",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "歌",
+      "word": "歌",
+      "reading": "うた",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6b4c-歌",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "歌",
+      "word": "歌う",
+      "reading": "うたう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6b4c-歌う",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "画",
+      "word": "画用紙",
+      "reading": "がようし",
+      "grade": 2,
+      "status": "draft",
+      "id": "u753b-画用紙",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "画",
+      "word": "映画",
+      "reading": "えいが",
+      "grade": 2,
+      "status": "draft",
+      "id": "u753b-映画",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "回",
+      "word": "回る",
+      "reading": "まわる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u56de-回る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "回",
+      "word": "一回",
+      "reading": "いっかい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u56de-一回",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "会",
+      "word": "会う",
+      "reading": "あう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4f1a-会う",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "会",
+      "word": "会話",
+      "reading": "かいわ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4f1a-会話",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "海",
+      "word": "海",
+      "reading": "うみ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6d77-海",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "海",
+      "word": "海外",
+      "reading": "かいがい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6d77-海外",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "絵",
+      "word": "絵",
+      "reading": "え",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7d75-絵",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "絵",
+      "word": "絵本",
+      "reading": "えほん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7d75-絵本",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "外",
+      "word": "外",
+      "reading": "そと",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5916-外",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "外",
+      "word": "外国",
+      "reading": "がいこく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5916-外国",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "角",
+      "word": "角",
+      "reading": "かど",
+      "grade": 2,
+      "status": "draft",
+      "id": "u89d2-角",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "角",
+      "word": "三角",
+      "reading": "さんかく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u89d2-三角",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "楽",
+      "word": "楽しい",
+      "reading": "たのしい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u697d-楽しい",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "楽",
+      "word": "音楽",
+      "reading": "おんがく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u697d-音楽",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "活",
+      "word": "生活",
+      "reading": "せいかつ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6d3b-生活",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "間",
+      "word": "間",
+      "reading": "あいだ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9593-間",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "間",
+      "word": "時間",
+      "reading": "じかん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9593-時間",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "丸",
+      "word": "丸",
+      "reading": "まる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4e38-丸",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "丸",
+      "word": "丸い",
+      "reading": "まるい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4e38-丸い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "岩",
+      "word": "岩",
+      "reading": "いわ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5ca9-岩",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "顔",
+      "word": "顔",
+      "reading": "かお",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9854-顔",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "顔",
+      "word": "笑顔",
+      "reading": "えがお",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9854-笑顔",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "汽",
+      "word": "汽車",
+      "reading": "きしゃ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6c7d-汽車",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "記",
+      "word": "日記",
+      "reading": "にっき",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8a18-日記",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "記",
+      "word": "記号",
+      "reading": "きごう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8a18-記号",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "帰",
+      "word": "帰る",
+      "reading": "かえる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5e30-帰る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "帰",
+      "word": "帰国",
+      "reading": "きこく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5e30-帰国",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "弓",
+      "word": "弓",
+      "reading": "ゆみ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f13-弓",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "牛",
+      "word": "牛",
+      "reading": "うし",
+      "grade": 2,
+      "status": "draft",
+      "id": "u725b-牛",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "牛",
+      "word": "牛肉",
+      "reading": "ぎゅうにく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u725b-牛肉",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "魚",
+      "word": "魚",
+      "reading": "さかな",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9b5a-魚",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "魚",
+      "word": "金魚",
+      "reading": "きんぎょ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9b5a-金魚",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "京",
+      "word": "東京",
+      "reading": "とうきょう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4eac-東京",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "強",
+      "word": "強い",
+      "reading": "つよい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f37-強い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "強",
+      "word": "強風",
+      "reading": "きょうふう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f37-強風",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "教",
+      "word": "教える",
+      "reading": "おしえる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6559-教える",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "教",
+      "word": "教室",
+      "reading": "きょうしつ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6559-教室",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "近",
+      "word": "近い",
+      "reading": "ちかい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8fd1-近い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "近",
+      "word": "近道",
+      "reading": "ちかみち",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8fd1-近道",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "兄",
+      "word": "兄",
+      "reading": "あに",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5144-兄",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "兄",
+      "word": "兄弟",
+      "reading": "きょうだい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5144-兄弟",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "形",
+      "word": "形",
+      "reading": "かたち",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f62-形",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "形",
+      "word": "図形",
+      "reading": "ずけい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f62-図形",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "計",
+      "word": "時計",
+      "reading": "とけい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8a08-時計",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "計",
+      "word": "計る",
+      "reading": "はかる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8a08-計る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "元",
+      "word": "元",
+      "reading": "もと",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5143-元",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "元",
+      "word": "元気",
+      "reading": "げんき",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5143-元気",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "言",
+      "word": "言う",
+      "reading": "いう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8a00-言う",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "言",
+      "word": "言葉",
+      "reading": "ことば",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8a00-言葉",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "原",
+      "word": "原っぱ",
+      "reading": "はらっぱ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u539f-原っぱ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "原",
+      "word": "草原",
+      "reading": "そうげん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u539f-草原",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "戸",
+      "word": "戸",
+      "reading": "と",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6238-戸",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "戸",
+      "word": "戸口",
+      "reading": "とぐち",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6238-戸口",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "古",
+      "word": "古い",
+      "reading": "ふるい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u53e4-古い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "古",
+      "word": "中古",
+      "reading": "ちゅうこ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u53e4-中古",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "午",
+      "word": "午前",
+      "reading": "ごぜん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5348-午前",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "後",
+      "word": "後ろ",
+      "reading": "うしろ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f8c-後ろ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "後",
+      "word": "午後",
+      "reading": "ごご",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f8c-午後",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "語",
+      "word": "国語",
+      "reading": "こくご",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8a9e-国語",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "語",
+      "word": "語る",
+      "reading": "かたる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8a9e-語る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "工",
+      "word": "工作",
+      "reading": "こうさく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5de5-工作",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "公",
+      "word": "公園",
+      "reading": "こうえん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u516c-公園",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "広",
+      "word": "広い",
+      "reading": "ひろい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5e83-広い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "広",
+      "word": "広場",
+      "reading": "ひろば",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5e83-広場",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "交",
+      "word": "交わる",
+      "reading": "まじわる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4ea4-交わる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "交",
+      "word": "交通",
+      "reading": "こうつう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4ea4-交通",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "光",
+      "word": "光",
+      "reading": "ひかり",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5149-光",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "光",
+      "word": "日光",
+      "reading": "にっこう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5149-日光",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "考",
+      "word": "考える",
+      "reading": "かんがえる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8003-考える",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "行",
+      "word": "行く",
+      "reading": "いく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u884c-行く",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "行",
+      "word": "行事",
+      "reading": "ぎょうじ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u884c-行事",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "高",
+      "word": "高い",
+      "reading": "たかい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9ad8-高い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "高",
+      "word": "高校",
+      "reading": "こうこう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9ad8-高校",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "黄",
+      "word": "黄色",
+      "reading": "きいろ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9ec4-黄色",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "合",
+      "word": "合う",
+      "reading": "あう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5408-合う",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "合",
+      "word": "合図",
+      "reading": "あいず",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5408-合図",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "谷",
+      "word": "谷",
+      "reading": "たに",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8c37-谷",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "国",
+      "word": "国",
+      "reading": "くに",
+      "grade": 2,
+      "status": "draft",
+      "id": "u56fd-国",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "国",
+      "word": "外国",
+      "reading": "がいこく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u56fd-外国",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "黒",
+      "word": "黒",
+      "reading": "くろ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9ed2-黒",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "今",
+      "word": "今",
+      "reading": "いま",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4eca-今",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "今",
+      "word": "今日",
+      "reading": "きょう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4eca-今日",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "才",
+      "word": "才",
+      "reading": "さい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u624d-才",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "細",
+      "word": "細い",
+      "reading": "ほそい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7d30-細い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "細",
+      "word": "細かい",
+      "reading": "こまかい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7d30-細かい",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "作",
+      "word": "作る",
+      "reading": "つくる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4f5c-作る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "作",
+      "word": "工作",
+      "reading": "こうさく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4f5c-工作",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "算",
+      "word": "算数",
+      "reading": "さんすう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7b97-算数",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "止",
+      "word": "止まる",
+      "reading": "とまる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6b62-止まる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "止",
+      "word": "中止",
+      "reading": "ちゅうし",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6b62-中止",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "市",
+      "word": "市",
+      "reading": "し",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5e02-市",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "市",
+      "word": "市場",
+      "reading": "いちば",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5e02-市場",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "矢",
+      "word": "矢",
+      "reading": "や",
+      "grade": 2,
+      "status": "draft",
+      "id": "u77e2-矢",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "姉",
+      "word": "姉",
+      "reading": "あね",
+      "grade": 2,
+      "status": "draft",
+      "id": "u59c9-姉",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "思",
+      "word": "思う",
+      "reading": "おもう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u601d-思う",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "思",
+      "word": "思い出",
+      "reading": "おもいで",
+      "grade": 2,
+      "status": "draft",
+      "id": "u601d-思い出",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "紙",
+      "word": "紙",
+      "reading": "かみ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7d19-紙",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "紙",
+      "word": "画用紙",
+      "reading": "がようし",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7d19-画用紙",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "寺",
+      "word": "寺",
+      "reading": "てら",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5bfa-寺",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "寺",
+      "word": "寺院",
+      "reading": "じいん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5bfa-寺院",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "自",
+      "word": "自分",
+      "reading": "じぶん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u81ea-自分",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "自",
+      "word": "自ら",
+      "reading": "みずから",
+      "grade": 2,
+      "status": "draft",
+      "id": "u81ea-自ら",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "時",
+      "word": "時",
+      "reading": "とき",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6642-時",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "時",
+      "word": "時間",
+      "reading": "じかん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6642-時間",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "室",
+      "word": "教室",
+      "reading": "きょうしつ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5ba4-教室",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "社",
+      "word": "会社",
+      "reading": "かいしゃ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u793e-会社",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "弱",
+      "word": "弱い",
+      "reading": "よわい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f31-弱い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "首",
+      "word": "首",
+      "reading": "くび",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9996-首",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "首",
+      "word": "首都",
+      "reading": "しゅと",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9996-首都",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "秋",
+      "word": "秋",
+      "reading": "あき",
+      "grade": 2,
+      "status": "draft",
+      "id": "u79cb-秋",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "週",
+      "word": "一週間",
+      "reading": "いっしゅうかん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9031-一週間",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "春",
+      "word": "春",
+      "reading": "はる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6625-春",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "書",
+      "word": "書く",
+      "reading": "かく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u66f8-書く",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "書",
+      "word": "図書",
+      "reading": "としょ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u66f8-図書",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "少",
+      "word": "少ない",
+      "reading": "すくない",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5c11-少ない",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "少",
+      "word": "少し",
+      "reading": "すこし",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5c11-少し",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "場",
+      "word": "場所",
+      "reading": "ばしょ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5834-場所",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "場",
+      "word": "広場",
+      "reading": "ひろば",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5834-広場",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "色",
+      "word": "色",
+      "reading": "いろ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8272-色",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "色",
+      "word": "特色",
+      "reading": "とくしょく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8272-特色",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "食",
+      "word": "食べる",
+      "reading": "たべる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u98df-食べる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "食",
+      "word": "食事",
+      "reading": "しょくじ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u98df-食事",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "心",
+      "word": "心",
+      "reading": "こころ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5fc3-心",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "心",
+      "word": "中心",
+      "reading": "ちゅうしん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5fc3-中心",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "新",
+      "word": "新しい",
+      "reading": "あたらしい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u65b0-新しい",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "新",
+      "word": "新聞",
+      "reading": "しんぶん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u65b0-新聞",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "親",
+      "word": "親",
+      "reading": "おや",
+      "grade": 2,
+      "status": "draft",
+      "id": "u89aa-親",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "親",
+      "word": "親友",
+      "reading": "しんゆう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u89aa-親友",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "図",
+      "word": "地図",
+      "reading": "ちず",
+      "grade": 2,
+      "status": "draft",
+      "id": "u56f3-地図",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "図",
+      "word": "図形",
+      "reading": "ずけい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u56f3-図形",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "数",
+      "word": "数",
+      "reading": "かず",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6570-数",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "数",
+      "word": "算数",
+      "reading": "さんすう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6570-算数",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "西",
+      "word": "西",
+      "reading": "にし",
+      "grade": 2,
+      "status": "draft",
+      "id": "u897f-西",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "西",
+      "word": "西洋",
+      "reading": "せいよう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u897f-西洋",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "声",
+      "word": "声",
+      "reading": "こえ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u58f0-声",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "声",
+      "word": "音声",
+      "reading": "おんせい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u58f0-音声",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "星",
+      "word": "星",
+      "reading": "ほし",
+      "grade": 2,
+      "status": "draft",
+      "id": "u661f-星",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "星",
+      "word": "星座",
+      "reading": "せいざ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u661f-星座",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "晴",
+      "word": "晴れる",
+      "reading": "はれる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6674-晴れる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "晴",
+      "word": "晴天",
+      "reading": "せいてん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6674-晴天",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "切",
+      "word": "切る",
+      "reading": "きる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5207-切る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "切",
+      "word": "大切",
+      "reading": "たいせつ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5207-大切",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "雪",
+      "word": "雪",
+      "reading": "ゆき",
+      "grade": 2,
+      "status": "draft",
+      "id": "u96ea-雪",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "船",
+      "word": "船",
+      "reading": "ふね",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8239-船",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "船",
+      "word": "汽船",
+      "reading": "きせん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8239-汽船",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "線",
+      "word": "線",
+      "reading": "せん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7dda-線",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "前",
+      "word": "前",
+      "reading": "まえ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u524d-前",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "前",
+      "word": "午前",
+      "reading": "ごぜん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u524d-午前",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "組",
+      "word": "組",
+      "reading": "くみ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7d44-組",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "組",
+      "word": "組む",
+      "reading": "くむ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7d44-組む",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "走",
+      "word": "走る",
+      "reading": "はしる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8d70-走る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "多",
+      "word": "多い",
+      "reading": "おおい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u591a-多い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "多",
+      "word": "多数",
+      "reading": "たすう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u591a-多数",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "太",
+      "word": "太い",
+      "reading": "ふとい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u592a-太い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "太",
+      "word": "太陽",
+      "reading": "たいよう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u592a-太陽",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "体",
+      "word": "体",
+      "reading": "からだ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4f53-体",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "体",
+      "word": "体力",
+      "reading": "たいりょく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4f53-体力",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "台",
+      "word": "台",
+      "reading": "だい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u53f0-台",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "台",
+      "word": "台風",
+      "reading": "たいふう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u53f0-台風",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "地",
+      "word": "地面",
+      "reading": "じめん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5730-地面",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "地",
+      "word": "地図",
+      "reading": "ちず",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5730-地図",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "池",
+      "word": "池",
+      "reading": "いけ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6c60-池",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "池",
+      "word": "電池",
+      "reading": "でんち",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6c60-電池",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "知",
+      "word": "知る",
+      "reading": "しる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u77e5-知る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "知",
+      "word": "知人",
+      "reading": "ちじん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u77e5-知人",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "茶",
+      "word": "茶",
+      "reading": "ちゃ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8336-茶",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "茶",
+      "word": "茶色",
+      "reading": "ちゃいろ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8336-茶色",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "昼",
+      "word": "昼",
+      "reading": "ひる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u663c-昼",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "昼",
+      "word": "昼食",
+      "reading": "ちゅうしょく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u663c-昼食",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "長",
+      "word": "長い",
+      "reading": "ながい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9577-長い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "長",
+      "word": "校長",
+      "reading": "こうちょう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9577-校長",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "鳥",
+      "word": "鳥",
+      "reading": "とり",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9ce5-鳥",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "鳥",
+      "word": "小鳥",
+      "reading": "ことり",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9ce5-小鳥",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "朝",
+      "word": "朝",
+      "reading": "あさ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u671d-朝",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "朝",
+      "word": "早朝",
+      "reading": "そうちょう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u671d-早朝",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "直",
+      "word": "直す",
+      "reading": "なおす",
+      "grade": 2,
+      "status": "draft",
+      "id": "u76f4-直す",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "直",
+      "word": "直線",
+      "reading": "ちょくせん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u76f4-直線",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "通",
+      "word": "通る",
+      "reading": "とおる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u901a-通る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "通",
+      "word": "通学",
+      "reading": "つうがく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u901a-通学",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "弟",
+      "word": "弟",
+      "reading": "おとうと",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f1f-弟",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "弟",
+      "word": "兄弟",
+      "reading": "きょうだい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f1f-兄弟",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "店",
+      "word": "店",
+      "reading": "みせ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5e97-店",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "店",
+      "word": "店員",
+      "reading": "てんいん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5e97-店員",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "点",
+      "word": "点",
+      "reading": "てん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u70b9-点",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "電",
+      "word": "電気",
+      "reading": "でんき",
+      "grade": 2,
+      "status": "draft",
+      "id": "u96fb-電気",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "電",
+      "word": "電車",
+      "reading": "でんしゃ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u96fb-電車",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "刀",
+      "word": "刀",
+      "reading": "かたな",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5200-刀",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "冬",
+      "word": "冬",
+      "reading": "ふゆ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u51ac-冬",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "当",
+      "word": "当たる",
+      "reading": "あたる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f53-当たる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "当",
+      "word": "本当",
+      "reading": "ほんとう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5f53-本当",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "東",
+      "word": "東",
+      "reading": "ひがし",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6771-東",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "東",
+      "word": "東京",
+      "reading": "とうきょう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6771-東京",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "答",
+      "word": "答える",
+      "reading": "こたえる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7b54-答える",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "答",
+      "word": "回答",
+      "reading": "かいとう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7b54-回答",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "頭",
+      "word": "頭",
+      "reading": "あたま",
+      "grade": 2,
+      "status": "draft",
+      "id": "u982d-頭",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "頭",
+      "word": "頭上",
+      "reading": "ずじょう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u982d-頭上",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "同",
+      "word": "同じ",
+      "reading": "おなじ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u540c-同じ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "同",
+      "word": "同時",
+      "reading": "どうじ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u540c-同時",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "道",
+      "word": "道",
+      "reading": "みち",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9053-道",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "道",
+      "word": "水道",
+      "reading": "すいどう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9053-水道",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "読",
+      "word": "読む",
+      "reading": "よむ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8aad-読む",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "読",
+      "word": "読書",
+      "reading": "どくしょ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8aad-読書",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "内",
+      "word": "内",
+      "reading": "うち",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5185-内",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "内",
+      "word": "校内",
+      "reading": "こうない",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5185-校内",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "南",
+      "word": "南",
+      "reading": "みなみ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5357-南",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "南",
+      "word": "南極",
+      "reading": "なんきょく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5357-南極",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "肉",
+      "word": "肉",
+      "reading": "にく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8089-肉",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "馬",
+      "word": "馬",
+      "reading": "うま",
+      "grade": 2,
+      "status": "draft",
+      "id": "u99ac-馬",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "馬",
+      "word": "馬車",
+      "reading": "ばしゃ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u99ac-馬車",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "売",
+      "word": "売る",
+      "reading": "うる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u58f2-売る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "売",
+      "word": "売店",
+      "reading": "ばいてん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u58f2-売店",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "買",
+      "word": "買う",
+      "reading": "かう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8cb7-買う",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "買",
+      "word": "買い物",
+      "reading": "かいもの",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8cb7-買い物",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "麦",
+      "word": "麦",
+      "reading": "むぎ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9ea6-麦",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "半",
+      "word": "半分",
+      "reading": "はんぶん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u534a-半分",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "番",
+      "word": "番号",
+      "reading": "ばんごう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u756a-番号",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "父",
+      "word": "父",
+      "reading": "ちち",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7236-父",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "父",
+      "word": "父母",
+      "reading": "ふぼ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7236-父母",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "風",
+      "word": "風",
+      "reading": "かぜ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u98a8-風",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "風",
+      "word": "台風",
+      "reading": "たいふう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u98a8-台風",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "分",
+      "word": "分ける",
+      "reading": "わける",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5206-分ける",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "分",
+      "word": "半分",
+      "reading": "はんぶん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5206-半分",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "聞",
+      "word": "聞く",
+      "reading": "きく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u805e-聞く",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "聞",
+      "word": "新聞",
+      "reading": "しんぶん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u805e-新聞",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "米",
+      "word": "米",
+      "reading": "こめ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7c73-米",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "米",
+      "word": "米国",
+      "reading": "べいこく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7c73-米国",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "歩",
+      "word": "歩く",
+      "reading": "あるく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6b69-歩く",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "歩",
+      "word": "散歩",
+      "reading": "さんぽ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6b69-散歩",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "母",
+      "word": "母",
+      "reading": "はは",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6bcd-母",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "母",
+      "word": "母親",
+      "reading": "ははおや",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6bcd-母親",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "方",
+      "word": "方",
+      "reading": "かた",
+      "grade": 2,
+      "status": "draft",
+      "id": "u65b9-方",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "方",
+      "word": "方向",
+      "reading": "ほうこう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u65b9-方向",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "北",
+      "word": "北",
+      "reading": "きた",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5317-北",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "北",
+      "word": "北風",
+      "reading": "きたかぜ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u5317-北風",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "毎",
+      "word": "毎日",
+      "reading": "まいにち",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6bce-毎日",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "妹",
+      "word": "妹",
+      "reading": "いもうと",
+      "grade": 2,
+      "status": "draft",
+      "id": "u59b9-妹",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "万",
+      "word": "一万",
+      "reading": "いちまん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u4e07-一万",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "明",
+      "word": "明るい",
+      "reading": "あかるい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u660e-明るい",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "明",
+      "word": "説明",
+      "reading": "せつめい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u660e-説明",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "鳴",
+      "word": "鳴く",
+      "reading": "なく",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9cf4-鳴く",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "鳴",
+      "word": "鳴る",
+      "reading": "なる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9cf4-鳴る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "毛",
+      "word": "毛",
+      "reading": "け",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6bdb-毛",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "毛",
+      "word": "毛糸",
+      "reading": "けいと",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6bdb-毛糸",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "門",
+      "word": "門",
+      "reading": "もん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9580-門",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "門",
+      "word": "正門",
+      "reading": "せいもん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u9580-正門",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "夜",
+      "word": "夜",
+      "reading": "よる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u591c-夜",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "夜",
+      "word": "夜空",
+      "reading": "よぞら",
+      "grade": 2,
+      "status": "draft",
+      "id": "u591c-夜空",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "野",
+      "word": "野原",
+      "reading": "のはら",
+      "grade": 2,
+      "status": "draft",
+      "id": "u91ce-野原",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "野",
+      "word": "野菜",
+      "reading": "やさい",
+      "grade": 2,
+      "status": "draft",
+      "id": "u91ce-野菜",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "友",
+      "word": "友",
+      "reading": "とも",
+      "grade": 2,
+      "status": "draft",
+      "id": "u53cb-友",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "友",
+      "word": "友人",
+      "reading": "ゆうじん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u53cb-友人",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "用",
+      "word": "用事",
+      "reading": "ようじ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7528-用事",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "用",
+      "word": "用いる",
+      "reading": "もちいる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7528-用いる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "曜",
+      "word": "曜日",
+      "reading": "ようび",
+      "grade": 2,
+      "status": "draft",
+      "id": "u66dc-曜日",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "来",
+      "word": "来る",
+      "reading": "くる",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6765-来る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "来",
+      "word": "来年",
+      "reading": "らいねん",
+      "grade": 2,
+      "status": "draft",
+      "id": "u6765-来年",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "里",
+      "word": "里",
+      "reading": "さと",
+      "grade": 2,
+      "status": "draft",
+      "id": "u91cc-里",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "理",
+      "word": "理科",
+      "reading": "りか",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7406-理科",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "理",
+      "word": "理由",
+      "reading": "りゆう",
+      "grade": 2,
+      "status": "draft",
+      "id": "u7406-理由",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "話",
+      "word": "話す",
+      "reading": "はなす",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8a71-話す",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "話",
+      "word": "会話",
+      "reading": "かいわ",
+      "grade": 2,
+      "status": "draft",
+      "id": "u8a71-会話",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "悪",
+      "word": "悪い",
+      "reading": "わるい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u60aa-悪い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "安",
+      "word": "安い",
+      "reading": "やすい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5b89-安い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "暗",
+      "word": "暗い",
+      "reading": "くらい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6697-暗い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "医",
+      "word": "医者",
+      "reading": "いしゃ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u533b-医者",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "委",
+      "word": "委員",
+      "reading": "いいん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u59d4-委員",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "意",
+      "word": "意見",
+      "reading": "いけん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u610f-意見",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "育",
+      "word": "育つ",
+      "reading": "そだつ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u80b2-育つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "員",
+      "word": "店員",
+      "reading": "てんいん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u54e1-店員",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "院",
+      "word": "病院",
+      "reading": "びょういん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u9662-病院",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "飲",
+      "word": "飲む",
+      "reading": "のむ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u98f2-飲む",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "運",
+      "word": "運ぶ",
+      "reading": "はこぶ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u904b-運ぶ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "泳",
+      "word": "泳ぐ",
+      "reading": "およぐ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6cf3-泳ぐ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "駅",
+      "word": "駅",
+      "reading": "えき",
+      "grade": 3,
+      "status": "draft",
+      "id": "u99c5-駅",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "央",
+      "word": "中央",
+      "reading": "ちゅうおう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u592e-中央",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "横",
+      "word": "横",
+      "reading": "よこ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6a2a-横",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "屋",
+      "word": "屋根",
+      "reading": "やね",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5c4b-屋根",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "温",
+      "word": "温かい",
+      "reading": "あたたかい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6e29-温かい",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "化",
+      "word": "変化",
+      "reading": "へんか",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5316-変化",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "荷",
+      "word": "荷物",
+      "reading": "にもつ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8377-荷物",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "界",
+      "word": "世界",
+      "reading": "せかい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u754c-世界",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "開",
+      "word": "開く",
+      "reading": "ひらく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u958b-開く",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "階",
+      "word": "階段",
+      "reading": "かいだん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u968e-階段",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "寒",
+      "word": "寒い",
+      "reading": "さむい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5bd2-寒い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "感",
+      "word": "感想",
+      "reading": "かんそう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u611f-感想",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "漢",
+      "word": "漢字",
+      "reading": "かんじ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6f22-漢字",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "館",
+      "word": "図書館",
+      "reading": "としょかん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u9928-図書館",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "岸",
+      "word": "岸",
+      "reading": "きし",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5cb8-岸",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "起",
+      "word": "起きる",
+      "reading": "おきる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8d77-起きる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "期",
+      "word": "学期",
+      "reading": "がっき",
+      "grade": 3,
+      "status": "draft",
+      "id": "u671f-学期",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "客",
+      "word": "客",
+      "reading": "きゃく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5ba2-客",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "究",
+      "word": "研究",
+      "reading": "けんきゅう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7a76-研究",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "急",
+      "word": "急ぐ",
+      "reading": "いそぐ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6025-急ぐ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "級",
+      "word": "学級",
+      "reading": "がっきゅう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7d1a-学級",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "宮",
+      "word": "神宮",
+      "reading": "じんぐう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5bae-神宮",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "球",
+      "word": "球",
+      "reading": "たま",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7403-球",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "去",
+      "word": "去年",
+      "reading": "きょねん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u53bb-去年",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "橋",
+      "word": "橋",
+      "reading": "はし",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6a4b-橋",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "業",
+      "word": "授業",
+      "reading": "じゅぎょう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u696d-授業",
+      "requiresFullRuby": true
+    },
+    {
+      "kanji": "曲",
+      "word": "曲",
+      "reading": "きょく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u66f2-曲",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "局",
+      "word": "薬局",
+      "reading": "やっきょく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5c40-薬局",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "銀",
+      "word": "銀",
+      "reading": "ぎん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u9280-銀",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "区",
+      "word": "地区",
+      "reading": "ちく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u533a-地区",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "苦",
+      "word": "苦い",
+      "reading": "にがい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u82e6-苦い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "具",
+      "word": "道具",
+      "reading": "どうぐ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5177-道具",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "君",
+      "word": "君",
+      "reading": "きみ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u541b-君",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "係",
+      "word": "係",
+      "reading": "かかり",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4fc2-係",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "軽",
+      "word": "軽い",
+      "reading": "かるい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8efd-軽い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "血",
+      "word": "血",
+      "reading": "ち",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8840-血",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "決",
+      "word": "決める",
+      "reading": "きめる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6c7a-決める",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "研",
+      "word": "研究",
+      "reading": "けんきゅう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7814-研究",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "県",
+      "word": "県",
+      "reading": "けん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u770c-県",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "庫",
+      "word": "車庫",
+      "reading": "しゃこ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5eab-車庫",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "湖",
+      "word": "湖",
+      "reading": "みずうみ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6e56-湖",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "向",
+      "word": "向く",
+      "reading": "むく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5411-向く",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "幸",
+      "word": "幸せ",
+      "reading": "しあわせ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5e78-幸せ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "港",
+      "word": "港",
+      "reading": "みなと",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6e2f-港",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "号",
+      "word": "番号",
+      "reading": "ばんごう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u53f7-番号",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "根",
+      "word": "根",
+      "reading": "ね",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6839-根",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "祭",
+      "word": "祭り",
+      "reading": "まつり",
+      "grade": 3,
+      "status": "draft",
+      "id": "u796d-祭り",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "皿",
+      "word": "皿",
+      "reading": "さら",
+      "grade": 3,
+      "status": "draft",
+      "id": "u76bf-皿",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "仕",
+      "word": "仕事",
+      "reading": "しごと",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4ed5-仕事",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "死",
+      "word": "死ぬ",
+      "reading": "しぬ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6b7b-死ぬ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "使",
+      "word": "使う",
+      "reading": "つかう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4f7f-使う",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "始",
+      "word": "始める",
+      "reading": "はじめる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u59cb-始める",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "指",
+      "word": "指",
+      "reading": "ゆび",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6307-指",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "歯",
+      "word": "歯",
+      "reading": "は",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6b6f-歯",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "詩",
+      "word": "詩",
+      "reading": "し",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8a69-詩",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "次",
+      "word": "次",
+      "reading": "つぎ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6b21-次",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "事",
+      "word": "仕事",
+      "reading": "しごと",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4e8b-仕事",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "持",
+      "word": "持つ",
+      "reading": "もつ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6301-持つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "式",
+      "word": "式",
+      "reading": "しき",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5f0f-式",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "実",
+      "word": "実",
+      "reading": "み",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5b9f-実",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "写",
+      "word": "写真",
+      "reading": "しゃしん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5199-写真",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "者",
+      "word": "医者",
+      "reading": "いしゃ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8005-医者",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "主",
+      "word": "主人",
+      "reading": "しゅじん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4e3b-主人",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "守",
+      "word": "守る",
+      "reading": "まもる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5b88-守る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "取",
+      "word": "取る",
+      "reading": "とる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u53d6-取る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "酒",
+      "word": "酒",
+      "reading": "さけ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u9152-酒",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "受",
+      "word": "受ける",
+      "reading": "うける",
+      "grade": 3,
+      "status": "draft",
+      "id": "u53d7-受ける",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "州",
+      "word": "九州",
+      "reading": "きゅうしゅう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5dde-九州",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "拾",
+      "word": "拾う",
+      "reading": "ひろう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u62fe-拾う",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "終",
+      "word": "終わる",
+      "reading": "おわる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7d42-終わる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "習",
+      "word": "習う",
+      "reading": "ならう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7fd2-習う",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "集",
+      "word": "集める",
+      "reading": "あつめる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u96c6-集める",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "住",
+      "word": "住む",
+      "reading": "すむ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4f4f-住む",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "重",
+      "word": "重い",
+      "reading": "おもい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u91cd-重い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "宿",
+      "word": "宿題",
+      "reading": "しゅくだい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5bbf-宿題",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "所",
+      "word": "場所",
+      "reading": "ばしょ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6240-場所",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "暑",
+      "word": "暑い",
+      "reading": "あつい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6691-暑い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "助",
+      "word": "助ける",
+      "reading": "たすける",
+      "grade": 3,
+      "status": "draft",
+      "id": "u52a9-助ける",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "昭",
+      "word": "昭和",
+      "reading": "しょうわ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u662d-昭和",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "消",
+      "word": "消える",
+      "reading": "きえる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6d88-消える",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "商",
+      "word": "商店",
+      "reading": "しょうてん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5546-商店",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "章",
+      "word": "文章",
+      "reading": "ぶんしょう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7ae0-文章",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "勝",
+      "word": "勝つ",
+      "reading": "かつ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u52dd-勝つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "乗",
+      "word": "乗る",
+      "reading": "のる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4e57-乗る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "植",
+      "word": "植える",
+      "reading": "うえる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u690d-植える",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "申",
+      "word": "申しこむ",
+      "reading": "もうしこむ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7533-申しこむ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "身",
+      "word": "身",
+      "reading": "み",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8eab-身",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "神",
+      "word": "神",
+      "reading": "かみ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u795e-神",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "真",
+      "word": "真ん中",
+      "reading": "まんなか",
+      "grade": 3,
+      "status": "draft",
+      "id": "u771f-真ん中",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "深",
+      "word": "深い",
+      "reading": "ふかい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6df1-深い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "進",
+      "word": "進む",
+      "reading": "すすむ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u9032-進む",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "世",
+      "word": "世界",
+      "reading": "せかい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4e16-世界",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "整",
+      "word": "整える",
+      "reading": "ととのえる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6574-整える",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "昔",
+      "word": "昔",
+      "reading": "むかし",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6614-昔",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "全",
+      "word": "全部",
+      "reading": "ぜんぶ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5168-全部",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "相",
+      "word": "相談",
+      "reading": "そうだん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u76f8-相談",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "送",
+      "word": "送る",
+      "reading": "おくる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u9001-送る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "想",
+      "word": "感想",
+      "reading": "かんそう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u60f3-感想",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "息",
+      "word": "息",
+      "reading": "いき",
+      "grade": 3,
+      "status": "draft",
+      "id": "u606f-息",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "速",
+      "word": "速い",
+      "reading": "はやい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u901f-速い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "族",
+      "word": "家族",
+      "reading": "かぞく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u65cf-家族",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "他",
+      "word": "他",
+      "reading": "ほか",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4ed6-他",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "打",
+      "word": "打つ",
+      "reading": "うつ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6253-打つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "対",
+      "word": "反対",
+      "reading": "はんたい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5bfe-反対",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "待",
+      "word": "待つ",
+      "reading": "まつ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5f85-待つ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "代",
+      "word": "代わる",
+      "reading": "かわる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4ee3-代わる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "第",
+      "word": "第一",
+      "reading": "だいいち",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7b2c-第一",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "題",
+      "word": "問題",
+      "reading": "もんだい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u984c-問題",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "炭",
+      "word": "炭",
+      "reading": "すみ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u70ad-炭",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "短",
+      "word": "短い",
+      "reading": "みじかい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u77ed-短い",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "談",
+      "word": "相談",
+      "reading": "そうだん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8ac7-相談",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "着",
+      "word": "着る",
+      "reading": "きる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7740-着る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "注",
+      "word": "注意",
+      "reading": "ちゅうい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6ce8-注意",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "柱",
+      "word": "柱",
+      "reading": "はしら",
+      "grade": 3,
+      "status": "draft",
+      "id": "u67f1-柱",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "丁",
+      "word": "一丁目",
+      "reading": "いっちょうめ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4e01-一丁目",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "帳",
+      "word": "手帳",
+      "reading": "てちょう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5e33-手帳",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "調",
+      "word": "調べる",
+      "reading": "しらべる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8abf-調べる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "追",
+      "word": "追う",
+      "reading": "おう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8ffd-追う",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "定",
+      "word": "定める",
+      "reading": "さだめる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5b9a-定める",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "庭",
+      "word": "庭",
+      "reading": "にわ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5ead-庭",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "笛",
+      "word": "笛",
+      "reading": "ふえ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7b1b-笛",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "鉄",
+      "word": "鉄",
+      "reading": "てつ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u9244-鉄",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "転",
+      "word": "自転車",
+      "reading": "じてんしゃ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8ee2-自転車",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "都",
+      "word": "都市",
+      "reading": "とし",
+      "grade": 3,
+      "status": "draft",
+      "id": "u90fd-都市",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "度",
+      "word": "温度",
+      "reading": "おんど",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5ea6-温度",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "投",
+      "word": "投げる",
+      "reading": "なげる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6295-投げる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "豆",
+      "word": "豆",
+      "reading": "まめ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8c46-豆",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "島",
+      "word": "島",
+      "reading": "しま",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5cf6-島",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "湯",
+      "word": "湯",
+      "reading": "ゆ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6e6f-湯",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "登",
+      "word": "登る",
+      "reading": "のぼる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u767b-登る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "等",
+      "word": "平等",
+      "reading": "びょうどう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7b49-平等",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "動",
+      "word": "動く",
+      "reading": "うごく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u52d5-動く",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "童",
+      "word": "童話",
+      "reading": "どうわ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7ae5-童話",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "農",
+      "word": "農家",
+      "reading": "のうか",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8fb2-農家",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "波",
+      "word": "波",
+      "reading": "なみ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6ce2-波",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "配",
+      "word": "配る",
+      "reading": "くばる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u914d-配る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "倍",
+      "word": "二倍",
+      "reading": "にばい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u500d-二倍",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "箱",
+      "word": "箱",
+      "reading": "はこ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7bb1-箱",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "畑",
+      "word": "畑",
+      "reading": "はたけ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7551-畑",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "発",
+      "word": "出発",
+      "reading": "しゅっぱつ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u767a-出発",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "反",
+      "word": "反対",
+      "reading": "はんたい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u53cd-反対",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "坂",
+      "word": "坂",
+      "reading": "さか",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5742-坂",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "板",
+      "word": "板",
+      "reading": "いた",
+      "grade": 3,
+      "status": "draft",
+      "id": "u677f-板",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "皮",
+      "word": "皮",
+      "reading": "かわ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u76ae-皮",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "悲",
+      "word": "悲しい",
+      "reading": "かなしい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u60b2-悲しい",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "美",
+      "word": "美しい",
+      "reading": "うつくしい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7f8e-美しい",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "鼻",
+      "word": "鼻",
+      "reading": "はな",
+      "grade": 3,
+      "status": "draft",
+      "id": "u9f3b-鼻",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "筆",
+      "word": "筆",
+      "reading": "ふで",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7b46-筆",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "氷",
+      "word": "氷",
+      "reading": "こおり",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6c37-氷",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "表",
+      "word": "表",
+      "reading": "おもて",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8868-表",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "秒",
+      "word": "秒",
+      "reading": "びょう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u79d2-秒",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "病",
+      "word": "病気",
+      "reading": "びょうき",
+      "grade": 3,
+      "status": "draft",
+      "id": "u75c5-病気",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "品",
+      "word": "品物",
+      "reading": "しなもの",
+      "grade": 3,
+      "status": "draft",
+      "id": "u54c1-品物",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "負",
+      "word": "負ける",
+      "reading": "まける",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8ca0-負ける",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "部",
+      "word": "部分",
+      "reading": "ぶぶん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u90e8-部分",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "服",
+      "word": "服",
+      "reading": "ふく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u670d-服",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "福",
+      "word": "福",
+      "reading": "ふく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u798f-福",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "物",
+      "word": "物",
+      "reading": "もの",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7269-物",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "平",
+      "word": "平ら",
+      "reading": "たいら",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5e73-平ら",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "返",
+      "word": "返す",
+      "reading": "かえす",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8fd4-返す",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "勉",
+      "word": "勉強",
+      "reading": "べんきょう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u52c9-勉強",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "放",
+      "word": "放す",
+      "reading": "はなす",
+      "grade": 3,
+      "status": "draft",
+      "id": "u653e-放す",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "味",
+      "word": "味",
+      "reading": "あじ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5473-味",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "命",
+      "word": "命",
+      "reading": "いのち",
+      "grade": 3,
+      "status": "draft",
+      "id": "u547d-命",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "面",
+      "word": "面",
+      "reading": "めん",
+      "grade": 3,
+      "status": "draft",
+      "id": "u9762-面",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "問",
+      "word": "問う",
+      "reading": "とう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u554f-問う",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "役",
+      "word": "役",
+      "reading": "やく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5f79-役",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "薬",
+      "word": "薬",
+      "reading": "くすり",
+      "grade": 3,
+      "status": "draft",
+      "id": "u85ac-薬",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "由",
+      "word": "理由",
+      "reading": "りゆう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7531-理由",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "油",
+      "word": "油",
+      "reading": "あぶら",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6cb9-油",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "有",
+      "word": "有る",
+      "reading": "ある",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6709-有る",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "遊",
+      "word": "遊ぶ",
+      "reading": "あそぶ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u904a-遊ぶ",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "予",
+      "word": "予定",
+      "reading": "よてい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4e88-予定",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "羊",
+      "word": "羊",
+      "reading": "ひつじ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7f8a-羊",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "洋",
+      "word": "洋服",
+      "reading": "ようふく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6d0b-洋服",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "葉",
+      "word": "葉",
+      "reading": "は",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8449-葉",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "陽",
+      "word": "太陽",
+      "reading": "たいよう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u967d-太陽",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "様",
+      "word": "様子",
+      "reading": "ようす",
+      "grade": 3,
+      "status": "draft",
+      "id": "u69d8-様子",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "落",
+      "word": "落ちる",
+      "reading": "おちる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u843d-落ちる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "流",
+      "word": "流れる",
+      "reading": "ながれる",
+      "grade": 3,
+      "status": "draft",
+      "id": "u6d41-流れる",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "旅",
+      "word": "旅",
+      "reading": "たび",
+      "grade": 3,
+      "status": "draft",
+      "id": "u65c5-旅",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "両",
+      "word": "両手",
+      "reading": "りょうて",
+      "grade": 3,
+      "status": "draft",
+      "id": "u4e21-両手",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "緑",
+      "word": "緑",
+      "reading": "みどり",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7dd1-緑",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "礼",
+      "word": "礼",
+      "reading": "れい",
+      "grade": 3,
+      "status": "draft",
+      "id": "u793c-礼",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "列",
+      "word": "列",
+      "reading": "れつ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u5217-列",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "練",
+      "word": "練習",
+      "reading": "れんしゅう",
+      "grade": 3,
+      "status": "draft",
+      "id": "u7df4-練習",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "路",
+      "word": "道路",
+      "reading": "どうろ",
+      "grade": 3,
+      "status": "draft",
+      "id": "u8def-道路",
+      "requiresFullRuby": false
+    },
+    {
+      "kanji": "和",
+      "word": "和食",
+      "reading": "わしょく",
+      "grade": 3,
+      "status": "draft",
+      "id": "u548c-和食",
+      "requiresFullRuby": false
+    }
+  ]
+}
