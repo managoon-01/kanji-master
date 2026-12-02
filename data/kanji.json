@@ -1,0 +1,2205 @@
+{
+  "source": "https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_01.pdf",
+  "entries": [
+    {
+      "kanji": "一",
+      "grade": 1,
+      "id": "u4e00"
+    },
+    {
+      "kanji": "右",
+      "grade": 1,
+      "id": "u53f3"
+    },
+    {
+      "kanji": "雨",
+      "grade": 1,
+      "id": "u96e8"
+    },
+    {
+      "kanji": "円",
+      "grade": 1,
+      "id": "u5186"
+    },
+    {
+      "kanji": "王",
+      "grade": 1,
+      "id": "u738b"
+    },
+    {
+      "kanji": "音",
+      "grade": 1,
+      "id": "u97f3"
+    },
+    {
+      "kanji": "下",
+      "grade": 1,
+      "id": "u4e0b"
+    },
+    {
+      "kanji": "火",
+      "grade": 1,
+      "id": "u706b"
+    },
+    {
+      "kanji": "花",
+      "grade": 1,
+      "id": "u82b1"
+    },
+    {
+      "kanji": "貝",
+      "grade": 1,
+      "id": "u8c9d"
+    },
+    {
+      "kanji": "学",
+      "grade": 1,
+      "id": "u5b66"
+    },
+    {
+      "kanji": "気",
+      "grade": 1,
+      "id": "u6c17"
+    },
+    {
+      "kanji": "九",
+      "grade": 1,
+      "id": "u4e5d"
+    },
+    {
+      "kanji": "休",
+      "grade": 1,
+      "id": "u4f11"
+    },
+    {
+      "kanji": "玉",
+      "grade": 1,
+      "id": "u7389"
+    },
+    {
+      "kanji": "金",
+      "grade": 1,
+      "id": "u91d1"
+    },
+    {
+      "kanji": "空",
+      "grade": 1,
+      "id": "u7a7a"
+    },
+    {
+      "kanji": "月",
+      "grade": 1,
+      "id": "u6708"
+    },
+    {
+      "kanji": "犬",
+      "grade": 1,
+      "id": "u72ac"
+    },
+    {
+      "kanji": "見",
+      "grade": 1,
+      "id": "u898b"
+    },
+    {
+      "kanji": "五",
+      "grade": 1,
+      "id": "u4e94"
+    },
+    {
+      "kanji": "口",
+      "grade": 1,
+      "id": "u53e3"
+    },
+    {
+      "kanji": "校",
+      "grade": 1,
+      "id": "u6821"
+    },
+    {
+      "kanji": "左",
+      "grade": 1,
+      "id": "u5de6"
+    },
+    {
+      "kanji": "三",
+      "grade": 1,
+      "id": "u4e09"
+    },
+    {
+      "kanji": "山",
+      "grade": 1,
+      "id": "u5c71"
+    },
+    {
+      "kanji": "子",
+      "grade": 1,
+      "id": "u5b50"
+    },
+    {
+      "kanji": "四",
+      "grade": 1,
+      "id": "u56db"
+    },
+    {
+      "kanji": "糸",
+      "grade": 1,
+      "id": "u7cf8"
+    },
+    {
+      "kanji": "字",
+      "grade": 1,
+      "id": "u5b57"
+    },
+    {
+      "kanji": "耳",
+      "grade": 1,
+      "id": "u8033"
+    },
+    {
+      "kanji": "七",
+      "grade": 1,
+      "id": "u4e03"
+    },
+    {
+      "kanji": "車",
+      "grade": 1,
+      "id": "u8eca"
+    },
+    {
+      "kanji": "手",
+      "grade": 1,
+      "id": "u624b"
+    },
+    {
+      "kanji": "十",
+      "grade": 1,
+      "id": "u5341"
+    },
+    {
+      "kanji": "出",
+      "grade": 1,
+      "id": "u51fa"
+    },
+    {
+      "kanji": "女",
+      "grade": 1,
+      "id": "u5973"
+    },
+    {
+      "kanji": "小",
+      "grade": 1,
+      "id": "u5c0f"
+    },
+    {
+      "kanji": "上",
+      "grade": 1,
+      "id": "u4e0a"
+    },
+    {
+      "kanji": "森",
+      "grade": 1,
+      "id": "u68ee"
+    },
+    {
+      "kanji": "人",
+      "grade": 1,
+      "id": "u4eba"
+    },
+    {
+      "kanji": "水",
+      "grade": 1,
+      "id": "u6c34"
+    },
+    {
+      "kanji": "正",
+      "grade": 1,
+      "id": "u6b63"
+    },
+    {
+      "kanji": "生",
+      "grade": 1,
+      "id": "u751f"
+    },
+    {
+      "kanji": "青",
+      "grade": 1,
+      "id": "u9752"
+    },
+    {
+      "kanji": "夕",
+      "grade": 1,
+      "id": "u5915"
+    },
+    {
+      "kanji": "石",
+      "grade": 1,
+      "id": "u77f3"
+    },
+    {
+      "kanji": "赤",
+      "grade": 1,
+      "id": "u8d64"
+    },
+    {
+      "kanji": "千",
+      "grade": 1,
+      "id": "u5343"
+    },
+    {
+      "kanji": "川",
+      "grade": 1,
+      "id": "u5ddd"
+    },
+    {
+      "kanji": "先",
+      "grade": 1,
+      "id": "u5148"
+    },
+    {
+      "kanji": "早",
+      "grade": 1,
+      "id": "u65e9"
+    },
+    {
+      "kanji": "草",
+      "grade": 1,
+      "id": "u8349"
+    },
+    {
+      "kanji": "足",
+      "grade": 1,
+      "id": "u8db3"
+    },
+    {
+      "kanji": "村",
+      "grade": 1,
+      "id": "u6751"
+    },
+    {
+      "kanji": "大",
+      "grade": 1,
+      "id": "u5927"
+    },
+    {
+      "kanji": "男",
+      "grade": 1,
+      "id": "u7537"
+    },
+    {
+      "kanji": "竹",
+      "grade": 1,
+      "id": "u7af9"
+    },
+    {
+      "kanji": "中",
+      "grade": 1,
+      "id": "u4e2d"
+    },
+    {
+      "kanji": "虫",
+      "grade": 1,
+      "id": "u866b"
+    },
+    {
+      "kanji": "町",
+      "grade": 1,
+      "id": "u753a"
+    },
+    {
+      "kanji": "天",
+      "grade": 1,
+      "id": "u5929"
+    },
+    {
+      "kanji": "田",
+      "grade": 1,
+      "id": "u7530"
+    },
+    {
+      "kanji": "土",
+      "grade": 1,
+      "id": "u571f"
+    },
+    {
+      "kanji": "二",
+      "grade": 1,
+      "id": "u4e8c"
+    },
+    {
+      "kanji": "日",
+      "grade": 1,
+      "id": "u65e5"
+    },
+    {
+      "kanji": "入",
+      "grade": 1,
+      "id": "u5165"
+    },
+    {
+      "kanji": "年",
+      "grade": 1,
+      "id": "u5e74"
+    },
+    {
+      "kanji": "白",
+      "grade": 1,
+      "id": "u767d"
+    },
+    {
+      "kanji": "八",
+      "grade": 1,
+      "id": "u516b"
+    },
+    {
+      "kanji": "百",
+      "grade": 1,
+      "id": "u767e"
+    },
+    {
+      "kanji": "文",
+      "grade": 1,
+      "id": "u6587"
+    },
+    {
+      "kanji": "木",
+      "grade": 1,
+      "id": "u6728"
+    },
+    {
+      "kanji": "本",
+      "grade": 1,
+      "id": "u672c"
+    },
+    {
+      "kanji": "名",
+      "grade": 1,
+      "id": "u540d"
+    },
+    {
+      "kanji": "目",
+      "grade": 1,
+      "id": "u76ee"
+    },
+    {
+      "kanji": "立",
+      "grade": 1,
+      "id": "u7acb"
+    },
+    {
+      "kanji": "力",
+      "grade": 1,
+      "id": "u529b"
+    },
+    {
+      "kanji": "林",
+      "grade": 1,
+      "id": "u6797"
+    },
+    {
+      "kanji": "六",
+      "grade": 1,
+      "id": "u516d"
+    },
+    {
+      "kanji": "引",
+      "grade": 2,
+      "id": "u5f15"
+    },
+    {
+      "kanji": "羽",
+      "grade": 2,
+      "id": "u7fbd"
+    },
+    {
+      "kanji": "雲",
+      "grade": 2,
+      "id": "u96f2"
+    },
+    {
+      "kanji": "園",
+      "grade": 2,
+      "id": "u5712"
+    },
+    {
+      "kanji": "遠",
+      "grade": 2,
+      "id": "u9060"
+    },
+    {
+      "kanji": "何",
+      "grade": 2,
+      "id": "u4f55"
+    },
+    {
+      "kanji": "科",
+      "grade": 2,
+      "id": "u79d1"
+    },
+    {
+      "kanji": "夏",
+      "grade": 2,
+      "id": "u590f"
+    },
+    {
+      "kanji": "家",
+      "grade": 2,
+      "id": "u5bb6"
+    },
+    {
+      "kanji": "歌",
+      "grade": 2,
+      "id": "u6b4c"
+    },
+    {
+      "kanji": "画",
+      "grade": 2,
+      "id": "u753b"
+    },
+    {
+      "kanji": "回",
+      "grade": 2,
+      "id": "u56de"
+    },
+    {
+      "kanji": "会",
+      "grade": 2,
+      "id": "u4f1a"
+    },
+    {
+      "kanji": "海",
+      "grade": 2,
+      "id": "u6d77"
+    },
+    {
+      "kanji": "絵",
+      "grade": 2,
+      "id": "u7d75"
+    },
+    {
+      "kanji": "外",
+      "grade": 2,
+      "id": "u5916"
+    },
+    {
+      "kanji": "角",
+      "grade": 2,
+      "id": "u89d2"
+    },
+    {
+      "kanji": "楽",
+      "grade": 2,
+      "id": "u697d"
+    },
+    {
+      "kanji": "活",
+      "grade": 2,
+      "id": "u6d3b"
+    },
+    {
+      "kanji": "間",
+      "grade": 2,
+      "id": "u9593"
+    },
+    {
+      "kanji": "丸",
+      "grade": 2,
+      "id": "u4e38"
+    },
+    {
+      "kanji": "岩",
+      "grade": 2,
+      "id": "u5ca9"
+    },
+    {
+      "kanji": "顔",
+      "grade": 2,
+      "id": "u9854"
+    },
+    {
+      "kanji": "汽",
+      "grade": 2,
+      "id": "u6c7d"
+    },
+    {
+      "kanji": "記",
+      "grade": 2,
+      "id": "u8a18"
+    },
+    {
+      "kanji": "帰",
+      "grade": 2,
+      "id": "u5e30"
+    },
+    {
+      "kanji": "弓",
+      "grade": 2,
+      "id": "u5f13"
+    },
+    {
+      "kanji": "牛",
+      "grade": 2,
+      "id": "u725b"
+    },
+    {
+      "kanji": "魚",
+      "grade": 2,
+      "id": "u9b5a"
+    },
+    {
+      "kanji": "京",
+      "grade": 2,
+      "id": "u4eac"
+    },
+    {
+      "kanji": "強",
+      "grade": 2,
+      "id": "u5f37"
+    },
+    {
+      "kanji": "教",
+      "grade": 2,
+      "id": "u6559"
+    },
+    {
+      "kanji": "近",
+      "grade": 2,
+      "id": "u8fd1"
+    },
+    {
+      "kanji": "兄",
+      "grade": 2,
+      "id": "u5144"
+    },
+    {
+      "kanji": "形",
+      "grade": 2,
+      "id": "u5f62"
+    },
+    {
+      "kanji": "計",
+      "grade": 2,
+      "id": "u8a08"
+    },
+    {
+      "kanji": "元",
+      "grade": 2,
+      "id": "u5143"
+    },
+    {
+      "kanji": "言",
+      "grade": 2,
+      "id": "u8a00"
+    },
+    {
+      "kanji": "原",
+      "grade": 2,
+      "id": "u539f"
+    },
+    {
+      "kanji": "戸",
+      "grade": 2,
+      "id": "u6238"
+    },
+    {
+      "kanji": "古",
+      "grade": 2,
+      "id": "u53e4"
+    },
+    {
+      "kanji": "午",
+      "grade": 2,
+      "id": "u5348"
+    },
+    {
+      "kanji": "後",
+      "grade": 2,
+      "id": "u5f8c"
+    },
+    {
+      "kanji": "語",
+      "grade": 2,
+      "id": "u8a9e"
+    },
+    {
+      "kanji": "工",
+      "grade": 2,
+      "id": "u5de5"
+    },
+    {
+      "kanji": "公",
+      "grade": 2,
+      "id": "u516c"
+    },
+    {
+      "kanji": "広",
+      "grade": 2,
+      "id": "u5e83"
+    },
+    {
+      "kanji": "交",
+      "grade": 2,
+      "id": "u4ea4"
+    },
+    {
+      "kanji": "光",
+      "grade": 2,
+      "id": "u5149"
+    },
+    {
+      "kanji": "考",
+      "grade": 2,
+      "id": "u8003"
+    },
+    {
+      "kanji": "行",
+      "grade": 2,
+      "id": "u884c"
+    },
+    {
+      "kanji": "高",
+      "grade": 2,
+      "id": "u9ad8"
+    },
+    {
+      "kanji": "黄",
+      "grade": 2,
+      "id": "u9ec4"
+    },
+    {
+      "kanji": "合",
+      "grade": 2,
+      "id": "u5408"
+    },
+    {
+      "kanji": "谷",
+      "grade": 2,
+      "id": "u8c37"
+    },
+    {
+      "kanji": "国",
+      "grade": 2,
+      "id": "u56fd"
+    },
+    {
+      "kanji": "黒",
+      "grade": 2,
+      "id": "u9ed2"
+    },
+    {
+      "kanji": "今",
+      "grade": 2,
+      "id": "u4eca"
+    },
+    {
+      "kanji": "才",
+      "grade": 2,
+      "id": "u624d"
+    },
+    {
+      "kanji": "細",
+      "grade": 2,
+      "id": "u7d30"
+    },
+    {
+      "kanji": "作",
+      "grade": 2,
+      "id": "u4f5c"
+    },
+    {
+      "kanji": "算",
+      "grade": 2,
+      "id": "u7b97"
+    },
+    {
+      "kanji": "止",
+      "grade": 2,
+      "id": "u6b62"
+    },
+    {
+      "kanji": "市",
+      "grade": 2,
+      "id": "u5e02"
+    },
+    {
+      "kanji": "矢",
+      "grade": 2,
+      "id": "u77e2"
+    },
+    {
+      "kanji": "姉",
+      "grade": 2,
+      "id": "u59c9"
+    },
+    {
+      "kanji": "思",
+      "grade": 2,
+      "id": "u601d"
+    },
+    {
+      "kanji": "紙",
+      "grade": 2,
+      "id": "u7d19"
+    },
+    {
+      "kanji": "寺",
+      "grade": 2,
+      "id": "u5bfa"
+    },
+    {
+      "kanji": "自",
+      "grade": 2,
+      "id": "u81ea"
+    },
+    {
+      "kanji": "時",
+      "grade": 2,
+      "id": "u6642"
+    },
+    {
+      "kanji": "室",
+      "grade": 2,
+      "id": "u5ba4"
+    },
+    {
+      "kanji": "社",
+      "grade": 2,
+      "id": "u793e"
+    },
+    {
+      "kanji": "弱",
+      "grade": 2,
+      "id": "u5f31"
+    },
+    {
+      "kanji": "首",
+      "grade": 2,
+      "id": "u9996"
+    },
+    {
+      "kanji": "秋",
+      "grade": 2,
+      "id": "u79cb"
+    },
+    {
+      "kanji": "週",
+      "grade": 2,
+      "id": "u9031"
+    },
+    {
+      "kanji": "春",
+      "grade": 2,
+      "id": "u6625"
+    },
+    {
+      "kanji": "書",
+      "grade": 2,
+      "id": "u66f8"
+    },
+    {
+      "kanji": "少",
+      "grade": 2,
+      "id": "u5c11"
+    },
+    {
+      "kanji": "場",
+      "grade": 2,
+      "id": "u5834"
+    },
+    {
+      "kanji": "色",
+      "grade": 2,
+      "id": "u8272"
+    },
+    {
+      "kanji": "食",
+      "grade": 2,
+      "id": "u98df"
+    },
+    {
+      "kanji": "心",
+      "grade": 2,
+      "id": "u5fc3"
+    },
+    {
+      "kanji": "新",
+      "grade": 2,
+      "id": "u65b0"
+    },
+    {
+      "kanji": "親",
+      "grade": 2,
+      "id": "u89aa"
+    },
+    {
+      "kanji": "図",
+      "grade": 2,
+      "id": "u56f3"
+    },
+    {
+      "kanji": "数",
+      "grade": 2,
+      "id": "u6570"
+    },
+    {
+      "kanji": "西",
+      "grade": 2,
+      "id": "u897f"
+    },
+    {
+      "kanji": "声",
+      "grade": 2,
+      "id": "u58f0"
+    },
+    {
+      "kanji": "星",
+      "grade": 2,
+      "id": "u661f"
+    },
+    {
+      "kanji": "晴",
+      "grade": 2,
+      "id": "u6674"
+    },
+    {
+      "kanji": "切",
+      "grade": 2,
+      "id": "u5207"
+    },
+    {
+      "kanji": "雪",
+      "grade": 2,
+      "id": "u96ea"
+    },
+    {
+      "kanji": "船",
+      "grade": 2,
+      "id": "u8239"
+    },
+    {
+      "kanji": "線",
+      "grade": 2,
+      "id": "u7dda"
+    },
+    {
+      "kanji": "前",
+      "grade": 2,
+      "id": "u524d"
+    },
+    {
+      "kanji": "組",
+      "grade": 2,
+      "id": "u7d44"
+    },
+    {
+      "kanji": "走",
+      "grade": 2,
+      "id": "u8d70"
+    },
+    {
+      "kanji": "多",
+      "grade": 2,
+      "id": "u591a"
+    },
+    {
+      "kanji": "太",
+      "grade": 2,
+      "id": "u592a"
+    },
+    {
+      "kanji": "体",
+      "grade": 2,
+      "id": "u4f53"
+    },
+    {
+      "kanji": "台",
+      "grade": 2,
+      "id": "u53f0"
+    },
+    {
+      "kanji": "地",
+      "grade": 2,
+      "id": "u5730"
+    },
+    {
+      "kanji": "池",
+      "grade": 2,
+      "id": "u6c60"
+    },
+    {
+      "kanji": "知",
+      "grade": 2,
+      "id": "u77e5"
+    },
+    {
+      "kanji": "茶",
+      "grade": 2,
+      "id": "u8336"
+    },
+    {
+      "kanji": "昼",
+      "grade": 2,
+      "id": "u663c"
+    },
+    {
+      "kanji": "長",
+      "grade": 2,
+      "id": "u9577"
+    },
+    {
+      "kanji": "鳥",
+      "grade": 2,
+      "id": "u9ce5"
+    },
+    {
+      "kanji": "朝",
+      "grade": 2,
+      "id": "u671d"
+    },
+    {
+      "kanji": "直",
+      "grade": 2,
+      "id": "u76f4"
+    },
+    {
+      "kanji": "通",
+      "grade": 2,
+      "id": "u901a"
+    },
+    {
+      "kanji": "弟",
+      "grade": 2,
+      "id": "u5f1f"
+    },
+    {
+      "kanji": "店",
+      "grade": 2,
+      "id": "u5e97"
+    },
+    {
+      "kanji": "点",
+      "grade": 2,
+      "id": "u70b9"
+    },
+    {
+      "kanji": "電",
+      "grade": 2,
+      "id": "u96fb"
+    },
+    {
+      "kanji": "刀",
+      "grade": 2,
+      "id": "u5200"
+    },
+    {
+      "kanji": "冬",
+      "grade": 2,
+      "id": "u51ac"
+    },
+    {
+      "kanji": "当",
+      "grade": 2,
+      "id": "u5f53"
+    },
+    {
+      "kanji": "東",
+      "grade": 2,
+      "id": "u6771"
+    },
+    {
+      "kanji": "答",
+      "grade": 2,
+      "id": "u7b54"
+    },
+    {
+      "kanji": "頭",
+      "grade": 2,
+      "id": "u982d"
+    },
+    {
+      "kanji": "同",
+      "grade": 2,
+      "id": "u540c"
+    },
+    {
+      "kanji": "道",
+      "grade": 2,
+      "id": "u9053"
+    },
+    {
+      "kanji": "読",
+      "grade": 2,
+      "id": "u8aad"
+    },
+    {
+      "kanji": "内",
+      "grade": 2,
+      "id": "u5185"
+    },
+    {
+      "kanji": "南",
+      "grade": 2,
+      "id": "u5357"
+    },
+    {
+      "kanji": "肉",
+      "grade": 2,
+      "id": "u8089"
+    },
+    {
+      "kanji": "馬",
+      "grade": 2,
+      "id": "u99ac"
+    },
+    {
+      "kanji": "売",
+      "grade": 2,
+      "id": "u58f2"
+    },
+    {
+      "kanji": "買",
+      "grade": 2,
+      "id": "u8cb7"
+    },
+    {
+      "kanji": "麦",
+      "grade": 2,
+      "id": "u9ea6"
+    },
+    {
+      "kanji": "半",
+      "grade": 2,
+      "id": "u534a"
+    },
+    {
+      "kanji": "番",
+      "grade": 2,
+      "id": "u756a"
+    },
+    {
+      "kanji": "父",
+      "grade": 2,
+      "id": "u7236"
+    },
+    {
+      "kanji": "風",
+      "grade": 2,
+      "id": "u98a8"
+    },
+    {
+      "kanji": "分",
+      "grade": 2,
+      "id": "u5206"
+    },
+    {
+      "kanji": "聞",
+      "grade": 2,
+      "id": "u805e"
+    },
+    {
+      "kanji": "米",
+      "grade": 2,
+      "id": "u7c73"
+    },
+    {
+      "kanji": "歩",
+      "grade": 2,
+      "id": "u6b69"
+    },
+    {
+      "kanji": "母",
+      "grade": 2,
+      "id": "u6bcd"
+    },
+    {
+      "kanji": "方",
+      "grade": 2,
+      "id": "u65b9"
+    },
+    {
+      "kanji": "北",
+      "grade": 2,
+      "id": "u5317"
+    },
+    {
+      "kanji": "毎",
+      "grade": 2,
+      "id": "u6bce"
+    },
+    {
+      "kanji": "妹",
+      "grade": 2,
+      "id": "u59b9"
+    },
+    {
+      "kanji": "万",
+      "grade": 2,
+      "id": "u4e07"
+    },
+    {
+      "kanji": "明",
+      "grade": 2,
+      "id": "u660e"
+    },
+    {
+      "kanji": "鳴",
+      "grade": 2,
+      "id": "u9cf4"
+    },
+    {
+      "kanji": "毛",
+      "grade": 2,
+      "id": "u6bdb"
+    },
+    {
+      "kanji": "門",
+      "grade": 2,
+      "id": "u9580"
+    },
+    {
+      "kanji": "夜",
+      "grade": 2,
+      "id": "u591c"
+    },
+    {
+      "kanji": "野",
+      "grade": 2,
+      "id": "u91ce"
+    },
+    {
+      "kanji": "友",
+      "grade": 2,
+      "id": "u53cb"
+    },
+    {
+      "kanji": "用",
+      "grade": 2,
+      "id": "u7528"
+    },
+    {
+      "kanji": "曜",
+      "grade": 2,
+      "id": "u66dc"
+    },
+    {
+      "kanji": "来",
+      "grade": 2,
+      "id": "u6765"
+    },
+    {
+      "kanji": "里",
+      "grade": 2,
+      "id": "u91cc"
+    },
+    {
+      "kanji": "理",
+      "grade": 2,
+      "id": "u7406"
+    },
+    {
+      "kanji": "話",
+      "grade": 2,
+      "id": "u8a71"
+    },
+    {
+      "kanji": "悪",
+      "grade": 3,
+      "id": "u60aa"
+    },
+    {
+      "kanji": "安",
+      "grade": 3,
+      "id": "u5b89"
+    },
+    {
+      "kanji": "暗",
+      "grade": 3,
+      "id": "u6697"
+    },
+    {
+      "kanji": "医",
+      "grade": 3,
+      "id": "u533b"
+    },
+    {
+      "kanji": "委",
+      "grade": 3,
+      "id": "u59d4"
+    },
+    {
+      "kanji": "意",
+      "grade": 3,
+      "id": "u610f"
+    },
+    {
+      "kanji": "育",
+      "grade": 3,
+      "id": "u80b2"
+    },
+    {
+      "kanji": "員",
+      "grade": 3,
+      "id": "u54e1"
+    },
+    {
+      "kanji": "院",
+      "grade": 3,
+      "id": "u9662"
+    },
+    {
+      "kanji": "飲",
+      "grade": 3,
+      "id": "u98f2"
+    },
+    {
+      "kanji": "運",
+      "grade": 3,
+      "id": "u904b"
+    },
+    {
+      "kanji": "泳",
+      "grade": 3,
+      "id": "u6cf3"
+    },
+    {
+      "kanji": "駅",
+      "grade": 3,
+      "id": "u99c5"
+    },
+    {
+      "kanji": "央",
+      "grade": 3,
+      "id": "u592e"
+    },
+    {
+      "kanji": "横",
+      "grade": 3,
+      "id": "u6a2a"
+    },
+    {
+      "kanji": "屋",
+      "grade": 3,
+      "id": "u5c4b"
+    },
+    {
+      "kanji": "温",
+      "grade": 3,
+      "id": "u6e29"
+    },
+    {
+      "kanji": "化",
+      "grade": 3,
+      "id": "u5316"
+    },
+    {
+      "kanji": "荷",
+      "grade": 3,
+      "id": "u8377"
+    },
+    {
+      "kanji": "界",
+      "grade": 3,
+      "id": "u754c"
+    },
+    {
+      "kanji": "開",
+      "grade": 3,
+      "id": "u958b"
+    },
+    {
+      "kanji": "階",
+      "grade": 3,
+      "id": "u968e"
+    },
+    {
+      "kanji": "寒",
+      "grade": 3,
+      "id": "u5bd2"
+    },
+    {
+      "kanji": "感",
+      "grade": 3,
+      "id": "u611f"
+    },
+    {
+      "kanji": "漢",
+      "grade": 3,
+      "id": "u6f22"
+    },
+    {
+      "kanji": "館",
+      "grade": 3,
+      "id": "u9928"
+    },
+    {
+      "kanji": "岸",
+      "grade": 3,
+      "id": "u5cb8"
+    },
+    {
+      "kanji": "起",
+      "grade": 3,
+      "id": "u8d77"
+    },
+    {
+      "kanji": "期",
+      "grade": 3,
+      "id": "u671f"
+    },
+    {
+      "kanji": "客",
+      "grade": 3,
+      "id": "u5ba2"
+    },
+    {
+      "kanji": "究",
+      "grade": 3,
+      "id": "u7a76"
+    },
+    {
+      "kanji": "急",
+      "grade": 3,
+      "id": "u6025"
+    },
+    {
+      "kanji": "級",
+      "grade": 3,
+      "id": "u7d1a"
+    },
+    {
+      "kanji": "宮",
+      "grade": 3,
+      "id": "u5bae"
+    },
+    {
+      "kanji": "球",
+      "grade": 3,
+      "id": "u7403"
+    },
+    {
+      "kanji": "去",
+      "grade": 3,
+      "id": "u53bb"
+    },
+    {
+      "kanji": "橋",
+      "grade": 3,
+      "id": "u6a4b"
+    },
+    {
+      "kanji": "業",
+      "grade": 3,
+      "id": "u696d"
+    },
+    {
+      "kanji": "曲",
+      "grade": 3,
+      "id": "u66f2"
+    },
+    {
+      "kanji": "局",
+      "grade": 3,
+      "id": "u5c40"
+    },
+    {
+      "kanji": "銀",
+      "grade": 3,
+      "id": "u9280"
+    },
+    {
+      "kanji": "区",
+      "grade": 3,
+      "id": "u533a"
+    },
+    {
+      "kanji": "苦",
+      "grade": 3,
+      "id": "u82e6"
+    },
+    {
+      "kanji": "具",
+      "grade": 3,
+      "id": "u5177"
+    },
+    {
+      "kanji": "君",
+      "grade": 3,
+      "id": "u541b"
+    },
+    {
+      "kanji": "係",
+      "grade": 3,
+      "id": "u4fc2"
+    },
+    {
+      "kanji": "軽",
+      "grade": 3,
+      "id": "u8efd"
+    },
+    {
+      "kanji": "血",
+      "grade": 3,
+      "id": "u8840"
+    },
+    {
+      "kanji": "決",
+      "grade": 3,
+      "id": "u6c7a"
+    },
+    {
+      "kanji": "研",
+      "grade": 3,
+      "id": "u7814"
+    },
+    {
+      "kanji": "県",
+      "grade": 3,
+      "id": "u770c"
+    },
+    {
+      "kanji": "庫",
+      "grade": 3,
+      "id": "u5eab"
+    },
+    {
+      "kanji": "湖",
+      "grade": 3,
+      "id": "u6e56"
+    },
+    {
+      "kanji": "向",
+      "grade": 3,
+      "id": "u5411"
+    },
+    {
+      "kanji": "幸",
+      "grade": 3,
+      "id": "u5e78"
+    },
+    {
+      "kanji": "港",
+      "grade": 3,
+      "id": "u6e2f"
+    },
+    {
+      "kanji": "号",
+      "grade": 3,
+      "id": "u53f7"
+    },
+    {
+      "kanji": "根",
+      "grade": 3,
+      "id": "u6839"
+    },
+    {
+      "kanji": "祭",
+      "grade": 3,
+      "id": "u796d"
+    },
+    {
+      "kanji": "皿",
+      "grade": 3,
+      "id": "u76bf"
+    },
+    {
+      "kanji": "仕",
+      "grade": 3,
+      "id": "u4ed5"
+    },
+    {
+      "kanji": "死",
+      "grade": 3,
+      "id": "u6b7b"
+    },
+    {
+      "kanji": "使",
+      "grade": 3,
+      "id": "u4f7f"
+    },
+    {
+      "kanji": "始",
+      "grade": 3,
+      "id": "u59cb"
+    },
+    {
+      "kanji": "指",
+      "grade": 3,
+      "id": "u6307"
+    },
+    {
+      "kanji": "歯",
+      "grade": 3,
+      "id": "u6b6f"
+    },
+    {
+      "kanji": "詩",
+      "grade": 3,
+      "id": "u8a69"
+    },
+    {
+      "kanji": "次",
+      "grade": 3,
+      "id": "u6b21"
+    },
+    {
+      "kanji": "事",
+      "grade": 3,
+      "id": "u4e8b"
+    },
+    {
+      "kanji": "持",
+      "grade": 3,
+      "id": "u6301"
+    },
+    {
+      "kanji": "式",
+      "grade": 3,
+      "id": "u5f0f"
+    },
+    {
+      "kanji": "実",
+      "grade": 3,
+      "id": "u5b9f"
+    },
+    {
+      "kanji": "写",
+      "grade": 3,
+      "id": "u5199"
+    },
+    {
+      "kanji": "者",
+      "grade": 3,
+      "id": "u8005"
+    },
+    {
+      "kanji": "主",
+      "grade": 3,
+      "id": "u4e3b"
+    },
+    {
+      "kanji": "守",
+      "grade": 3,
+      "id": "u5b88"
+    },
+    {
+      "kanji": "取",
+      "grade": 3,
+      "id": "u53d6"
+    },
+    {
+      "kanji": "酒",
+      "grade": 3,
+      "id": "u9152"
+    },
+    {
+      "kanji": "受",
+      "grade": 3,
+      "id": "u53d7"
+    },
+    {
+      "kanji": "州",
+      "grade": 3,
+      "id": "u5dde"
+    },
+    {
+      "kanji": "拾",
+      "grade": 3,
+      "id": "u62fe"
+    },
+    {
+      "kanji": "終",
+      "grade": 3,
+      "id": "u7d42"
+    },
+    {
+      "kanji": "習",
+      "grade": 3,
+      "id": "u7fd2"
+    },
+    {
+      "kanji": "集",
+      "grade": 3,
+      "id": "u96c6"
+    },
+    {
+      "kanji": "住",
+      "grade": 3,
+      "id": "u4f4f"
+    },
+    {
+      "kanji": "重",
+      "grade": 3,
+      "id": "u91cd"
+    },
+    {
+      "kanji": "宿",
+      "grade": 3,
+      "id": "u5bbf"
+    },
+    {
+      "kanji": "所",
+      "grade": 3,
+      "id": "u6240"
+    },
+    {
+      "kanji": "暑",
+      "grade": 3,
+      "id": "u6691"
+    },
+    {
+      "kanji": "助",
+      "grade": 3,
+      "id": "u52a9"
+    },
+    {
+      "kanji": "昭",
+      "grade": 3,
+      "id": "u662d"
+    },
+    {
+      "kanji": "消",
+      "grade": 3,
+      "id": "u6d88"
+    },
+    {
+      "kanji": "商",
+      "grade": 3,
+      "id": "u5546"
+    },
+    {
+      "kanji": "章",
+      "grade": 3,
+      "id": "u7ae0"
+    },
+    {
+      "kanji": "勝",
+      "grade": 3,
+      "id": "u52dd"
+    },
+    {
+      "kanji": "乗",
+      "grade": 3,
+      "id": "u4e57"
+    },
+    {
+      "kanji": "植",
+      "grade": 3,
+      "id": "u690d"
+    },
+    {
+      "kanji": "申",
+      "grade": 3,
+      "id": "u7533"
+    },
+    {
+      "kanji": "身",
+      "grade": 3,
+      "id": "u8eab"
+    },
+    {
+      "kanji": "神",
+      "grade": 3,
+      "id": "u795e"
+    },
+    {
+      "kanji": "真",
+      "grade": 3,
+      "id": "u771f"
+    },
+    {
+      "kanji": "深",
+      "grade": 3,
+      "id": "u6df1"
+    },
+    {
+      "kanji": "進",
+      "grade": 3,
+      "id": "u9032"
+    },
+    {
+      "kanji": "世",
+      "grade": 3,
+      "id": "u4e16"
+    },
+    {
+      "kanji": "整",
+      "grade": 3,
+      "id": "u6574"
+    },
+    {
+      "kanji": "昔",
+      "grade": 3,
+      "id": "u6614"
+    },
+    {
+      "kanji": "全",
+      "grade": 3,
+      "id": "u5168"
+    },
+    {
+      "kanji": "相",
+      "grade": 3,
+      "id": "u76f8"
+    },
+    {
+      "kanji": "送",
+      "grade": 3,
+      "id": "u9001"
+    },
+    {
+      "kanji": "想",
+      "grade": 3,
+      "id": "u60f3"
+    },
+    {
+      "kanji": "息",
+      "grade": 3,
+      "id": "u606f"
+    },
+    {
+      "kanji": "速",
+      "grade": 3,
+      "id": "u901f"
+    },
+    {
+      "kanji": "族",
+      "grade": 3,
+      "id": "u65cf"
+    },
+    {
+      "kanji": "他",
+      "grade": 3,
+      "id": "u4ed6"
+    },
+    {
+      "kanji": "打",
+      "grade": 3,
+      "id": "u6253"
+    },
+    {
+      "kanji": "対",
+      "grade": 3,
+      "id": "u5bfe"
+    },
+    {
+      "kanji": "待",
+      "grade": 3,
+      "id": "u5f85"
+    },
+    {
+      "kanji": "代",
+      "grade": 3,
+      "id": "u4ee3"
+    },
+    {
+      "kanji": "第",
+      "grade": 3,
+      "id": "u7b2c"
+    },
+    {
+      "kanji": "題",
+      "grade": 3,
+      "id": "u984c"
+    },
+    {
+      "kanji": "炭",
+      "grade": 3,
+      "id": "u70ad"
+    },
+    {
+      "kanji": "短",
+      "grade": 3,
+      "id": "u77ed"
+    },
+    {
+      "kanji": "談",
+      "grade": 3,
+      "id": "u8ac7"
+    },
+    {
+      "kanji": "着",
+      "grade": 3,
+      "id": "u7740"
+    },
+    {
+      "kanji": "注",
+      "grade": 3,
+      "id": "u6ce8"
+    },
+    {
+      "kanji": "柱",
+      "grade": 3,
+      "id": "u67f1"
+    },
+    {
+      "kanji": "丁",
+      "grade": 3,
+      "id": "u4e01"
+    },
+    {
+      "kanji": "帳",
+      "grade": 3,
+      "id": "u5e33"
+    },
+    {
+      "kanji": "調",
+      "grade": 3,
+      "id": "u8abf"
+    },
+    {
+      "kanji": "追",
+      "grade": 3,
+      "id": "u8ffd"
+    },
+    {
+      "kanji": "定",
+      "grade": 3,
+      "id": "u5b9a"
+    },
+    {
+      "kanji": "庭",
+      "grade": 3,
+      "id": "u5ead"
+    },
+    {
+      "kanji": "笛",
+      "grade": 3,
+      "id": "u7b1b"
+    },
+    {
+      "kanji": "鉄",
+      "grade": 3,
+      "id": "u9244"
+    },
+    {
+      "kanji": "転",
+      "grade": 3,
+      "id": "u8ee2"
+    },
+    {
+      "kanji": "都",
+      "grade": 3,
+      "id": "u90fd"
+    },
+    {
+      "kanji": "度",
+      "grade": 3,
+      "id": "u5ea6"
+    },
+    {
+      "kanji": "投",
+      "grade": 3,
+      "id": "u6295"
+    },
+    {
+      "kanji": "豆",
+      "grade": 3,
+      "id": "u8c46"
+    },
+    {
+      "kanji": "島",
+      "grade": 3,
+      "id": "u5cf6"
+    },
+    {
+      "kanji": "湯",
+      "grade": 3,
+      "id": "u6e6f"
+    },
+    {
+      "kanji": "登",
+      "grade": 3,
+      "id": "u767b"
+    },
+    {
+      "kanji": "等",
+      "grade": 3,
+      "id": "u7b49"
+    },
+    {
+      "kanji": "動",
+      "grade": 3,
+      "id": "u52d5"
+    },
+    {
+      "kanji": "童",
+      "grade": 3,
+      "id": "u7ae5"
+    },
+    {
+      "kanji": "農",
+      "grade": 3,
+      "id": "u8fb2"
+    },
+    {
+      "kanji": "波",
+      "grade": 3,
+      "id": "u6ce2"
+    },
+    {
+      "kanji": "配",
+      "grade": 3,
+      "id": "u914d"
+    },
+    {
+      "kanji": "倍",
+      "grade": 3,
+      "id": "u500d"
+    },
+    {
+      "kanji": "箱",
+      "grade": 3,
+      "id": "u7bb1"
+    },
+    {
+      "kanji": "畑",
+      "grade": 3,
+      "id": "u7551"
+    },
+    {
+      "kanji": "発",
+      "grade": 3,
+      "id": "u767a"
+    },
+    {
+      "kanji": "反",
+      "grade": 3,
+      "id": "u53cd"
+    },
+    {
+      "kanji": "坂",
+      "grade": 3,
+      "id": "u5742"
+    },
+    {
+      "kanji": "板",
+      "grade": 3,
+      "id": "u677f"
+    },
+    {
+      "kanji": "皮",
+      "grade": 3,
+      "id": "u76ae"
+    },
+    {
+      "kanji": "悲",
+      "grade": 3,
+      "id": "u60b2"
+    },
+    {
+      "kanji": "美",
+      "grade": 3,
+      "id": "u7f8e"
+    },
+    {
+      "kanji": "鼻",
+      "grade": 3,
+      "id": "u9f3b"
+    },
+    {
+      "kanji": "筆",
+      "grade": 3,
+      "id": "u7b46"
+    },
+    {
+      "kanji": "氷",
+      "grade": 3,
+      "id": "u6c37"
+    },
+    {
+      "kanji": "表",
+      "grade": 3,
+      "id": "u8868"
+    },
+    {
+      "kanji": "秒",
+      "grade": 3,
+      "id": "u79d2"
+    },
+    {
+      "kanji": "病",
+      "grade": 3,
+      "id": "u75c5"
+    },
+    {
+      "kanji": "品",
+      "grade": 3,
+      "id": "u54c1"
+    },
+    {
+      "kanji": "負",
+      "grade": 3,
+      "id": "u8ca0"
+    },
+    {
+      "kanji": "部",
+      "grade": 3,
+      "id": "u90e8"
+    },
+    {
+      "kanji": "服",
+      "grade": 3,
+      "id": "u670d"
+    },
+    {
+      "kanji": "福",
+      "grade": 3,
+      "id": "u798f"
+    },
+    {
+      "kanji": "物",
+      "grade": 3,
+      "id": "u7269"
+    },
+    {
+      "kanji": "平",
+      "grade": 3,
+      "id": "u5e73"
+    },
+    {
+      "kanji": "返",
+      "grade": 3,
+      "id": "u8fd4"
+    },
+    {
+      "kanji": "勉",
+      "grade": 3,
+      "id": "u52c9"
+    },
+    {
+      "kanji": "放",
+      "grade": 3,
+      "id": "u653e"
+    },
+    {
+      "kanji": "味",
+      "grade": 3,
+      "id": "u5473"
+    },
+    {
+      "kanji": "命",
+      "grade": 3,
+      "id": "u547d"
+    },
+    {
+      "kanji": "面",
+      "grade": 3,
+      "id": "u9762"
+    },
+    {
+      "kanji": "問",
+      "grade": 3,
+      "id": "u554f"
+    },
+    {
+      "kanji": "役",
+      "grade": 3,
+      "id": "u5f79"
+    },
+    {
+      "kanji": "薬",
+      "grade": 3,
+      "id": "u85ac"
+    },
+    {
+      "kanji": "由",
+      "grade": 3,
+      "id": "u7531"
+    },
+    {
+      "kanji": "油",
+      "grade": 3,
+      "id": "u6cb9"
+    },
+    {
+      "kanji": "有",
+      "grade": 3,
+      "id": "u6709"
+    },
+    {
+      "kanji": "遊",
+      "grade": 3,
+      "id": "u904a"
+    },
+    {
+      "kanji": "予",
+      "grade": 3,
+      "id": "u4e88"
+    },
+    {
+      "kanji": "羊",
+      "grade": 3,
+      "id": "u7f8a"
+    },
+    {
+      "kanji": "洋",
+      "grade": 3,
+      "id": "u6d0b"
+    },
+    {
+      "kanji": "葉",
+      "grade": 3,
+      "id": "u8449"
+    },
+    {
+      "kanji": "陽",
+      "grade": 3,
+      "id": "u967d"
+    },
+    {
+      "kanji": "様",
+      "grade": 3,
+      "id": "u69d8"
+    },
+    {
+      "kanji": "落",
+      "grade": 3,
+      "id": "u843d"
+    },
+    {
+      "kanji": "流",
+      "grade": 3,
+      "id": "u6d41"
+    },
+    {
+      "kanji": "旅",
+      "grade": 3,
+      "id": "u65c5"
+    },
+    {
+      "kanji": "両",
+      "grade": 3,
+      "id": "u4e21"
+    },
+    {
+      "kanji": "緑",
+      "grade": 3,
+      "id": "u7dd1"
+    },
+    {
+      "kanji": "礼",
+      "grade": 3,
+      "id": "u793c"
+    },
+    {
+      "kanji": "列",
+      "grade": 3,
+      "id": "u5217"
+    },
+    {
+      "kanji": "練",
+      "grade": 3,
+      "id": "u7df4"
+    },
+    {
+      "kanji": "路",
+      "grade": 3,
+      "id": "u8def"
+    },
+    {
+      "kanji": "和",
+      "grade": 3,
+      "id": "u548c"
+    }
+  ]
+}
