@@ -46,7 +46,7 @@ function clear(){app.classList.remove("settingsview");document.body.classList.re
 function tile(s,txt,fn,disabled=false){const b=btn('',fn,'tile');b.disabled=disabled;const im=el('img');im.src=s.image;im.alt='';b.append(im,el('span',txt));return b}
 let menuOpened=false;
 const worldNames={w01:'自然',w02:'学校',w03:'家'};
-function badgeImage(id,locked=false){const im=el('img',undefined,'worldbadge'+(locked?' lockedbadge':''));im.src='assets/badges/'+id+(id==='w03'?'.png':'.svg');im.alt=worldNames[id]+'のバッジ';return im}
+function badgeImage(id,locked=false){const im=el('img',undefined,'worldbadge'+(locked?' lockedbadge':''));im.src='assets/badges/'+id+'.png';im.alt=worldNames[id]+'のバッジ';return im}
 function home(){activeArea=null;menuOpened=false;reviewing=false;selectedItem=null;clear();document.body.classList.add('titlepage');const h=el('section',undefined,'titlehero');const im=el('img',undefined,'titlebackground');im.src='assets/title-background.webp';im.alt='漢字マスター ～１～３年生の漢字～';h.append(im,btn('はじめる  ▶',worlds,'primary titlestart'));app.append(h)}
 function backHome(){menuOpened?(activeArea?areaEntry(activeArea):worlds()):home()}
 function operationImage(icon){const im=el('img',undefined,'operationicon');im.src='assets/icons/'+icon+'.png';im.alt='';return im}
