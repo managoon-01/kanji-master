@@ -79,3 +79,10 @@ body.stagemap:has(.stagecanvas.w03) #app{width:min(100%,calc((100dvh - 88px)*1.3
 
 body.stagemap:has(.stagecanvas.w04) #app{width:min(100%,calc((100dvh - 88px)*1.333333))}
 .stagecanvas.w04{aspect-ratio:4/3}
+
+body.stagemap:has(.stagecanvas.w05) #app{width:min(100%,calc((100dvh - 88px)*1.333333))}.stagecanvas.w05{aspect-ratio:4/3}.stagecanvas.w05 .stageentry{width:18%;height:11%;background:transparent;border:2px solid transparent;box-shadow:none;justify-content:flex-end;padding:0;overflow:visible}.stagecanvas.w05 .stageentry small{background:#fff9df;color:#513616;border:1px solid #ad864c;border-radius:12px;padding:2px 8px;transform:translateY(55%);font-size:clamp(10px,1.3vw,16px)}.stagecanvas.w05 .stageentry.next{border-color:#50a84f;box-shadow:0 0 10px #74c94d}.stagecanvas.w05 .stageentry.cleared{border-color:#e7b52c}.stagecanvas.w05 .stageentry.locked,.stagecanvas.w05 .stageentry.excluded{background:#3335;filter:grayscale(.8);opacity:1}
+
+/* WORLD 05: keep four-character word inside existing card */
+.matchcard{container-type:inline-size;flex-shrink:0}
+.matchcard .fit-word{font-size:min(1em,calc(100cqw / var(--glyphs,1)));white-space:nowrap;max-width:100%;letter-spacing:0;flex-shrink:0}
+.matchcard small.ruby{font-size:min(.48em,calc(100cqw / var(--glyphs,1)));white-space:nowrap;max-width:100%;letter-spacing:0;flex-shrink:0}
