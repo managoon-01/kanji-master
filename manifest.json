@@ -230,5 +230,21 @@
       512,
       512
     ]
+  },
+  {
+    "source": "WORLD03 approved map 2",
+    "path": "assets/maps/stage-map-w03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD03 approved medal",
+    "path": "assets/badges/w03.png",
+    "size": [
+      512,
+      468
+    ]
   }
 ]
