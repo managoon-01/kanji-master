@@ -1,0 +1,234 @@
+[
+  {
+    "source": "漢字マスターVer.0.9素材/01_マップ背景/01.png",
+    "path": "assets/maps/world-map.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/01_マップ背景/02.png",
+    "path": "assets/maps/area-nature.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/01_マップ背景/03.png",
+    "path": "assets/maps/area-life.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/01_マップ背景/04.png",
+    "path": "assets/maps/area-story.webp",
+    "size": [
+      1670,
+      942
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/01_マップ背景/05.png",
+    "path": "assets/maps/area-season.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/01_マップ背景/06.png",
+    "path": "assets/maps/area-secret.webp",
+    "size": [
+      1670,
+      942
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/01_マップ背景/07.png",
+    "path": "assets/maps/stage-map-w01.webp",
+    "size": [
+      1670,
+      941
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/01_マップ背景/08.png",
+    "path": "assets/maps/stage-map-w02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/02_自分の家背景/01.png",
+    "path": "assets/home/house.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/02_自分の家背景/02.png",
+    "path": "assets/home/shop.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/02_自分の家背景/03.png",
+    "path": "assets/home/collection.webp",
+    "size": [
+      1670,
+      941
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/02_自分の家背景/04.png",
+    "path": "assets/home/medals.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/02_自分の家背景/05.png",
+    "path": "assets/home/garden.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/01.png",
+    "path": "assets/icons/adventure.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/02.png",
+    "path": "assets/icons/home.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/03.png",
+    "path": "assets/icons/review.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/04.png",
+    "path": "assets/icons/records.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/05.png",
+    "path": "assets/icons/shop.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/06.png",
+    "path": "assets/icons/collection.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/07.png",
+    "path": "assets/icons/medal.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/08.png",
+    "path": "assets/icons/garden.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/09.png",
+    "path": "assets/icons/settings.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/10.png",
+    "path": "assets/icons/back.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/11.png",
+    "path": "assets/icons/close.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/12.png",
+    "path": "assets/icons/sound-on.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/13.png",
+    "path": "assets/icons/sound-off.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/14.png",
+    "path": "assets/icons/hint.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/15.png",
+    "path": "assets/icons/star.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "漢字マスターVer.0.9素材/03_アイコン/16.png",
+    "path": "assets/icons/locked.png",
+    "size": [
+      512,
+      512
+    ]
+  }
+]
