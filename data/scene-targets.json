@@ -8392,6 +8392,729 @@
           ]
         }
       ]
+    },
+    {
+      "id": "w09-01",
+      "title": "田植え",
+      "image": "assets/scenes/w09-01.webp",
+      "targets": [
+        {
+          "wordId": "u7530-田",
+          "word": "田",
+          "reading": "た",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.4510568181818182,
+              "y": 0.23015151515151513,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.4510568181818182,
+            "y": 0.23015151515151513,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.4900568181818182,
+            "y": 0.26515151515151514
+          }
+        },
+        {
+          "wordId": "u6c34-水",
+          "word": "水",
+          "reading": "みず",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.820375,
+              "y": 0.8456818181818182,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.820375,
+            "y": 0.8456818181818182,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.859375,
+            "y": 0.8806818181818182
+          }
+        },
+        {
+          "wordId": "u690d-植える",
+          "word": "植える",
+          "reading": "うえる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5362840909090909,
+              "y": 0.7547727272727273,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.5362840909090909,
+            "y": 0.7547727272727273,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.5752840909090909,
+            "y": 0.7897727272727273
+          }
+        },
+        {
+          "wordId": "u571f-土",
+          "word": "土",
+          "reading": "つち",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.26071590909090914,
+              "y": 0.874090909090909,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.26071590909090914,
+            "y": 0.874090909090909,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.2997159090909091,
+            "y": 0.9090909090909091
+          }
+        },
+        {
+          "wordId": "u8fb2-農家",
+          "word": "農家",
+          "reading": "のうか",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "米や野菜などを育てることを仕事にしている人や家。",
+          "clueRuby": "米[こめ]や野菜[やさい]などを育[そだ]てることを仕事[しごと]にしている人[ひと]や家[いえ]。",
+          "choices": [
+            "農家",
+            "売店",
+            "学校"
+          ]
+        },
+        {
+          "wordId": "u7530-水田",
+          "word": "水田",
+          "reading": "すいでん",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "水をはって、米になる稲を育てる田んぼ。",
+          "clueRuby": "水[みず]をはって、米[こめ]になる稲[いね]を育[そだ]てる田[た]んぼ。",
+          "choices": [
+            "畑",
+            "水田",
+            "池"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w09-02",
+      "title": "畑の収穫",
+      "image": "assets/scenes/w09-02.webp",
+      "targets": [
+        {
+          "wordId": "u7551-畑",
+          "word": "畑",
+          "reading": "はたけ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.4411136363636364,
+              "y": 0.24719696969696972,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.4411136363636364,
+            "y": 0.24719696969696972,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.48011363636363635,
+            "y": 0.2821969696969697
+          }
+        },
+        {
+          "wordId": "u9ea6-麦",
+          "word": "麦",
+          "reading": "むぎ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.882875,
+              "y": 0.16575757575757574,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.882875,
+            "y": 0.16575757575757574,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.921875,
+            "y": 0.20075757575757575
+          }
+        },
+        {
+          "wordId": "u8c46-大豆",
+          "word": "大豆",
+          "reading": "だいず",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.760715909090909,
+              "y": 0.7964393939393939,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.760715909090909,
+            "y": 0.7964393939393939,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.7997159090909091,
+            "y": 0.8314393939393939
+          }
+        },
+        {
+          "wordId": "u6839-大根",
+          "word": "大根",
+          "reading": "だいこん",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.23088636363636364,
+              "y": 0.8362121212121212,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.23088636363636364,
+            "y": 0.8362121212121212,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.26988636363636365,
+            "y": 0.8712121212121212
+          }
+        },
+        {
+          "wordId": "u5b9f-実",
+          "word": "実",
+          "reading": "み",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.3913977272727273,
+              "y": 0.45553030303030306,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.3913977272727273,
+            "y": 0.45553030303030306,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.4303977272727273,
+            "y": 0.49053030303030304
+          }
+        },
+        {
+          "wordId": "u53d6-取る",
+          "word": "取る",
+          "reading": "とる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.24082954545454546,
+              "y": 0.6562878787878788,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.24082954545454546,
+            "y": 0.6562878787878788,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.27982954545454547,
+            "y": 0.6912878787878788
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09-03",
+      "title": "農家の仕事",
+      "image": "assets/scenes/w09-03.webp",
+      "targets": [
+        {
+          "wordId": "u4ed5-仕分け",
+          "word": "仕分け",
+          "reading": "しわけ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.25219318181818184,
+              "y": 0.6051515151515151,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.25219318181818184,
+            "y": 0.6051515151515151,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.2911931818181818,
+            "y": 0.6401515151515151
+          }
+        },
+        {
+          "wordId": "u4f5c-作る",
+          "word": "作る",
+          "reading": "つくる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6413977272727273,
+              "y": 0.3456818181818182,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.6413977272727273,
+            "y": 0.3456818181818182,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.6803977272727273,
+            "y": 0.3806818181818182
+          }
+        },
+        {
+          "wordId": "u904b-運ぶ",
+          "word": "運ぶ",
+          "reading": "はこぶ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8729318181818182,
+              "y": 0.6165151515151515,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.8729318181818182,
+            "y": 0.6165151515151515,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.9119318181818182,
+            "y": 0.6515151515151515
+          }
+        },
+        {
+          "wordId": "u4e8b-仕事",
+          "word": "仕事",
+          "reading": "しごと",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "人が働いて行うこと。農家の人が野菜を育てることなど。",
+          "clueRuby": "人[ひと]が働[はたら]いて行[おこな]うこと。農家[のうか]の人[ひと]が野菜[やさい]を育[そだ]てることなど。",
+          "choices": [
+            "生活",
+            "運動",
+            "仕事"
+          ]
+        },
+        {
+          "wordId": "u7528-用事",
+          "word": "用事",
+          "reading": "ようじ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "しなければならないことや、何かをするための用。",
+          "clueRuby": "しなければならないことや、何[なに]かをするための用[よう]。",
+          "choices": [
+            "用事",
+            "休み",
+            "遊び"
+          ]
+        },
+        {
+          "wordId": "u6d3b-生活",
+          "word": "生活",
+          "reading": "せいかつ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "ごはんを食べたり、働いたり、ねむったりする毎日のくらし。",
+          "clueRuby": "ごはんを食[た]べたり、働[はたら]いたり、ねむったりする毎日[まいにち]のくらし。",
+          "choices": [
+            "仕事",
+            "生活",
+            "出荷"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w09-04",
+      "title": "野菜を洗う",
+      "image": "assets/scenes/w09-04.webp",
+      "targets": [
+        {
+          "wordId": "u6c34-水道",
+          "word": "水道",
+          "reading": "すいどう",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.18259090909090908,
+              "y": 0.43659090909090914,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.18259090909090908,
+            "y": 0.43659090909090914,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.2215909090909091,
+            "y": 0.4715909090909091
+          }
+        },
+        {
+          "wordId": "u76ae-皮",
+          "word": "皮",
+          "reading": "かわ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6215113636363636,
+              "y": 0.4877272727272727,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.6215113636363636,
+            "y": 0.4877272727272727,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.6605113636363636,
+            "y": 0.5227272727272727
+          }
+        },
+        {
+          "wordId": "u8449-葉っぱ",
+          "word": "葉っぱ",
+          "reading": "はっぱ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.4709431818181818,
+              "y": 0.7566666666666666,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.4709431818181818,
+            "y": 0.7566666666666666,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.5099431818181818,
+            "y": 0.7916666666666666
+          }
+        },
+        {
+          "wordId": "u5206-分ける",
+          "word": "分ける",
+          "reading": "わける",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.42122727272727273,
+              "y": 0.5066666666666666,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.42122727272727273,
+            "y": 0.5066666666666666,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.4602272727272727,
+            "y": 0.5416666666666666
+          }
+        },
+        {
+          "wordId": "u5207-切る",
+          "word": "切る",
+          "reading": "きる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8019090909090909,
+              "y": 0.7282575757575758,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.8019090909090909,
+            "y": 0.7282575757575758,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8409090909090909,
+            "y": 0.7632575757575758
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09-05",
+      "title": "収穫の出荷",
+      "image": "assets/scenes/w09-05.webp",
+      "targets": [
+        {
+          "wordId": "u7bb1-木箱",
+          "word": "木箱",
+          "reading": "きばこ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.29196590909090914,
+              "y": 0.7377272727272727,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.29196590909090914,
+            "y": 0.7377272727272727,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.3309659090909091,
+            "y": 0.7727272727272727
+          }
+        },
+        {
+          "wordId": "u8377-出荷",
+          "word": "出荷",
+          "reading": "しゅっか",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6811704545454546,
+              "y": 0.3059090909090909,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.6811704545454546,
+            "y": 0.3059090909090909,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.7201704545454546,
+            "y": 0.3409090909090909
+          }
+        },
+        {
+          "wordId": "u54c1-品物",
+          "word": "品物",
+          "reading": "しなもの",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.1612840909090909,
+              "y": 0.31727272727272726,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.1612840909090909,
+            "y": 0.31727272727272726,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.2002840909090909,
+            "y": 0.3522727272727273
+          }
+        },
+        {
+          "wordId": "u9001-送る",
+          "word": "送る",
+          "reading": "おくる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8615681818181817,
+              "y": 0.19606060606060605,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.8615681818181817,
+            "y": 0.19606060606060605,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.9005681818181818,
+            "y": 0.23106060606060605
+          }
+        },
+        {
+          "wordId": "u58f2-売店",
+          "word": "売店",
+          "reading": "ばいてん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.17122727272727273,
+              "y": 0.1846969696969697,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.17122727272727273,
+            "y": 0.1846969696969697,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.21022727272727273,
+            "y": 0.2196969696969697
+          }
+        },
+        {
+          "wordId": "u5546-商う",
+          "word": "商う",
+          "reading": "あきなう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "野菜や道具などの品物を売って、商売をすること。",
+          "clueRuby": "野菜[やさい]や道具[どうぐ]などの品物[しなもの]を売[う]って、商売[しょうばい]をすること。",
+          "choices": [
+            "作る",
+            "運ぶ",
+            "商う"
+          ]
+        }
+      ]
     }
   ]
 }
