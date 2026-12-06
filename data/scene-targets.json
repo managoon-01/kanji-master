@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world08_integration_candidate",
+  "status": "world09_integration_candidate",
   "stages": [
     {
       "id": "w01-01",
@@ -6782,6 +6782,971 @@
             "他",
             "荷物",
             "出荷"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w08-01",
+      "title": "開会式",
+      "image": "assets/scenes/w08-01.webp",
+      "targets": [
+        {
+          "wordId": "u7d44-組",
+          "word": "組",
+          "reading": "くみ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.09730555555555556,
+              "y": 0.5119814814814815,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.09730555555555556,
+            "y": 0.5119814814814815,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.14930555555555555,
+            "y": 0.5439814814814815
+          }
+        },
+        {
+          "wordId": "u5217-列",
+          "word": "列",
+          "reading": "れつ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6476527777777777,
+              "y": 0.6879074074074074,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.6476527777777777,
+            "y": 0.6879074074074074,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.6996527777777778,
+            "y": 0.7199074074074074
+          }
+        },
+        {
+          "wordId": "u524d-前",
+          "word": "前",
+          "reading": "まえ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5782083333333333,
+              "y": 0.5142962962962963,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.5782083333333333,
+            "y": 0.5142962962962963,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.6302083333333334,
+            "y": 0.5462962962962963
+          }
+        },
+        {
+          "wordId": "u5f8c-後ろ",
+          "word": "後ろ",
+          "reading": "うしろ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.7986944444444444,
+              "y": 0.9078148148148147,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.7986944444444444,
+            "y": 0.9078148148148147,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.8506944444444444,
+            "y": 0.9398148148148148
+          }
+        },
+        {
+          "wordId": "u8a00-言う",
+          "word": "言う",
+          "reading": "いう",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.4289027777777778,
+              "y": 0.40781481481481485,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.4289027777777778,
+            "y": 0.40781481481481485,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.4809027777777778,
+            "y": 0.4398148148148148
+          }
+        },
+        {
+          "wordId": "u5f0f-式",
+          "word": "式",
+          "reading": "しき",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "入学式や運動会の開会式のように、決まったやり方で行う行事。",
+          "clueRuby": "入学式[にゅうがくしき]や運動会[うんどうかい]の開会式[かいかいしき]のように、決[き]まったやり方[かた]で行[おこな]う行事[ぎょうじ]。",
+          "choices": [
+            "列",
+            "式",
+            "組"
+          ]
+        },
+        {
+          "wordId": "u59cb-開始",
+          "word": "開始",
+          "reading": "かいし",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "行事や競技などが始まること。",
+          "clueRuby": "行事[ぎょうじ]や競技[きょうぎ]などが始[はじ]まること。",
+          "choices": [
+            "開始",
+            "式",
+            "運動"
+          ]
+        },
+        {
+          "wordId": "u59cb-始める",
+          "word": "始める",
+          "reading": "はじめる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "今までしていなかったことを、これからすること。",
+          "clueRuby": "今[いま]までしていなかったことを、これからすること。",
+          "choices": [
+            "言う",
+            "数える",
+            "始める"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w08-02",
+      "title": "かけっこ",
+      "image": "assets/scenes/w08-02.webp",
+      "targets": [
+        {
+          "wordId": "u8d70-競走",
+          "word": "競走",
+          "reading": "きょうそう",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.1181388888888889,
+              "y": 0.2596666666666667,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.1181388888888889,
+            "y": 0.2596666666666667,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.1701388888888889,
+            "y": 0.2916666666666667
+          }
+        },
+        {
+          "wordId": "u8d70-走る",
+          "word": "走る",
+          "reading": "はしる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.13897222222222222,
+              "y": 0.6092037037037037,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.13897222222222222,
+            "y": 0.6092037037037037,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.1909722222222222,
+            "y": 0.6412037037037037
+          }
+        },
+        {
+          "wordId": "u901f-速い",
+          "word": "速い",
+          "reading": "はやい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5782083333333333,
+              "y": 0.5004074074074074,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.5782083333333333,
+            "y": 0.5004074074074074,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.6302083333333334,
+            "y": 0.5324074074074074
+          }
+        },
+        {
+          "wordId": "u52dd-勝つ",
+          "word": "勝つ",
+          "reading": "かつ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.3577222222222222,
+              "y": 0.48883333333333334,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.3577222222222222,
+            "y": 0.48883333333333334,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.4097222222222222,
+            "y": 0.5208333333333334
+          }
+        },
+        {
+          "wordId": "u8ca0-負ける",
+          "word": "負ける",
+          "reading": "まける",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.027861111111111107,
+              "y": 0.46105555555555555,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.027861111111111107,
+            "y": 0.46105555555555555,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.0798611111111111,
+            "y": 0.4930555555555556
+          }
+        },
+        {
+          "wordId": "u904b-運動",
+          "word": "運動",
+          "reading": "うんどう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "走ったり、体操をしたりして、体を動かすこと。",
+          "clueRuby": "走[はし]ったり、体操[たいそう]をしたりして、体[からだ]を動[うご]かすこと。",
+          "choices": [
+            "競走",
+            "運動",
+            "記録"
+          ]
+        },
+        {
+          "wordId": "u7df4-練習",
+          "word": "練習",
+          "reading": "れんしゅう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "上手にできるようになるために、何度もくり返して行うこと。",
+          "clueRuby": "上手[じょうず]にできるようになるために、何度[なんど]もくり返[かえ]して行[おこな]うこと。",
+          "choices": [
+            "練習",
+            "開始",
+            "競走"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w08-03",
+      "title": "玉入れ",
+      "image": "assets/scenes/w08-03.webp",
+      "targets": [
+        {
+          "wordId": "u7389-玉",
+          "word": "玉",
+          "reading": "たま",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.32994444444444443,
+              "y": 0.09531481481481482,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.32994444444444443,
+            "y": 0.09531481481481482,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.3819444444444444,
+            "y": 0.12731481481481483
+          }
+        },
+        {
+          "wordId": "u6295-投げる",
+          "word": "投げる",
+          "reading": "なげる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.17195833333333335,
+              "y": 0.2943888888888889,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.17195833333333335,
+            "y": 0.2943888888888889,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.22395833333333334,
+            "y": 0.3263888888888889
+          }
+        },
+        {
+          "wordId": "u8d64-赤",
+          "word": "赤",
+          "reading": "あか",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.057375,
+              "y": 0.43559259259259264,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.057375,
+            "y": 0.43559259259259264,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.109375,
+            "y": 0.4675925925925926
+          }
+        },
+        {
+          "wordId": "u767d-白",
+          "word": "白",
+          "reading": "しろ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8473055555555555,
+              "y": 0.4217037037037037,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.8473055555555555,
+            "y": 0.4217037037037037,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.8993055555555556,
+            "y": 0.4537037037037037
+          }
+        },
+        {
+          "wordId": "u6570-数える",
+          "word": "数える",
+          "reading": "かぞえる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8490416666666666,
+              "y": 0.6485555555555556,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.8490416666666666,
+            "y": 0.6485555555555556,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.9010416666666666,
+            "y": 0.6805555555555556
+          }
+        },
+        {
+          "wordId": "u4e94-五つ",
+          "word": "五つ",
+          "reading": "いつつ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.213625,
+              "y": 0.9055,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.213625,
+            "y": 0.9055,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.265625,
+            "y": 0.9375
+          }
+        },
+        {
+          "wordId": "u516d-六つ",
+          "word": "六つ",
+          "reading": "むっつ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6875833333333333,
+              "y": 0.9055,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.6875833333333333,
+            "y": 0.9055,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.7395833333333334,
+            "y": 0.9375
+          }
+        },
+        {
+          "wordId": "u904b-運ぶ",
+          "word": "運ぶ",
+          "reading": "はこぶ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.40806944444444443,
+              "y": 0.45411111111111113,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.40806944444444443,
+            "y": 0.45411111111111113,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.4600694444444444,
+            "y": 0.4861111111111111
+          }
+        },
+        {
+          "wordId": "u52d5-動く",
+          "word": "動く",
+          "reading": "うごく",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6476527777777777,
+              "y": 0.5536481481481481,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.6476527777777777,
+            "y": 0.5536481481481481,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.6996527777777778,
+            "y": 0.5856481481481481
+          }
+        },
+        {
+          "wordId": "u7403-球",
+          "word": "球",
+          "reading": "たま",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "ボールのように、どこから見ても丸い形をしたもの。",
+          "clueRuby": "ボールのように、どこから見[み]ても丸[まる]い形[かたち]をしたもの。",
+          "choices": [
+            "列",
+            "点",
+            "球"
+          ]
+        },
+        {
+          "wordId": "u7403-球技",
+          "word": "球技",
+          "reading": "きゅうぎ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "サッカーやバレーボールなど、ボールを使って行う競技。",
+          "clueRuby": "サッカーやバレーボールなど、ボールを使[つか]って行[おこな]う競技[きょうぎ]。",
+          "choices": [
+            "運動会",
+            "球技",
+            "競走"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w08-04",
+      "title": "応援席",
+      "image": "assets/scenes/w08-04.webp",
+      "targets": [
+        {
+          "wordId": "u58f0-声",
+          "word": "声",
+          "reading": "こえ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.0712638888888889,
+              "y": 0.5166111111111111,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.0712638888888889,
+            "y": 0.5166111111111111,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.1232638888888889,
+            "y": 0.5486111111111112
+          }
+        },
+        {
+          "wordId": "u6b4c-歌",
+          "word": "歌",
+          "reading": "うた",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.1476527777777778,
+              "y": 0.3777222222222222,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.1476527777777778,
+            "y": 0.3777222222222222,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.1996527777777778,
+            "y": 0.4097222222222222
+          }
+        },
+        {
+          "wordId": "u7b1b-笛",
+          "word": "笛",
+          "reading": "ふえ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.3577222222222222,
+              "y": 0.3152222222222222,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.3577222222222222,
+            "y": 0.3152222222222222,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.4097222222222222,
+            "y": 0.3472222222222222
+          }
+        },
+        {
+          "wordId": "u97f3-音",
+          "word": "音",
+          "reading": "おと",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6077222222222222,
+              "y": 0.6879074074074074,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.6077222222222222,
+            "y": 0.6879074074074074,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.6597222222222222,
+            "y": 0.7199074074074074
+          }
+        },
+        {
+          "wordId": "u6c17-元気",
+          "word": "元気",
+          "reading": "げんき",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8525138888888888,
+              "y": 0.6207777777777778,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.8525138888888888,
+            "y": 0.6207777777777778,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.9045138888888888,
+            "y": 0.6527777777777778
+          }
+        },
+        {
+          "wordId": "u5f37-強い",
+          "word": "強い",
+          "reading": "つよい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "力が大きかったり、かんたんには負けなかったりすること。",
+          "clueRuby": "力[ちから]が大[おお]きかったり、かんたんには負[ま]けなかったりすること。",
+          "choices": [
+            "強い",
+            "速い",
+            "弱い"
+          ]
+        },
+        {
+          "wordId": "u5f31-弱い",
+          "word": "弱い",
+          "reading": "よわい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "力が小さいこと。",
+          "clueRuby": "力[ちから]が小[ちい]さいこと。",
+          "choices": [
+            "元気",
+            "強い",
+            "弱い"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w08-05",
+      "title": "競技の記録",
+      "image": "assets/scenes/w08-05.webp",
+      "targets": [
+        {
+          "wordId": "u79d2-秒",
+          "word": "秒",
+          "reading": "びょう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.15806944444444446,
+              "y": 0.5953148148148147,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.15806944444444446,
+            "y": 0.5953148148148147,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.21006944444444445,
+            "y": 0.6273148148148148
+          }
+        },
+        {
+          "wordId": "u70b9-点",
+          "word": "点",
+          "reading": "てん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.2396666666666667,
+              "y": 0.24809259259259261,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.2396666666666667,
+            "y": 0.24809259259259261,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.2916666666666667,
+            "y": 0.2800925925925926
+          }
+        },
+        {
+          "wordId": "u56de-回る",
+          "word": "回る",
+          "reading": "まわる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6875833333333333,
+              "y": 0.43559259259259264,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.6875833333333333,
+            "y": 0.43559259259259264,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.7395833333333334,
+            "y": 0.4675925925925926
+          }
+        },
+        {
+          "wordId": "u8a18-記録",
+          "word": "記録",
+          "reading": "きろく",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.45841666666666664,
+              "y": 0.8499444444444444,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.45841666666666664,
+            "y": 0.8499444444444444,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.5104166666666666,
+            "y": 0.8819444444444444
+          }
+        },
+        {
+          "wordId": "u4e03-七つ",
+          "word": "七つ",
+          "reading": "ななつ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.3594583333333333,
+              "y": 0.3337407407407408,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.3594583333333333,
+            "y": 0.3337407407407408,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.4114583333333333,
+            "y": 0.36574074074074076
+          }
+        },
+        {
+          "wordId": "u4e5d-九つ",
+          "word": "九つ",
+          "reading": "ここのつ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.16675,
+              "y": 0.3337407407407408,
+              "width": 0.104,
+              "height": 0.064
+            }
+          ],
+          "region": {
+            "x": 0.16675,
+            "y": 0.3337407407407408,
+            "width": 0.104,
+            "height": 0.064
+          },
+          "framePosition": {
+            "x": 0.21875,
+            "y": 0.36574074074074076
+          }
+        },
+        {
+          "wordId": "u500d-二倍",
+          "word": "二倍",
+          "reading": "にばい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "もとの数と同じ数を、もう一つ分合わせた数。たとえば、3に対する6。",
+          "clueRuby": "もとの数[かず]と同[おな]じ数[かず]を、もう一[ひと]つ分[ぶん]合[あ]わせた数[かず]。たとえば、3に対[たい]する6。",
+          "choices": [
+            "七つ",
+            "二倍",
+            "九つ"
           ]
         }
       ]
