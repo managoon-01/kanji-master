@@ -358,5 +358,53 @@
       1448,
       1086
     ]
+  },
+  {
+    "source": "WORLD 04 approved assets",
+    "path": "assets/scenes/w10-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 04 approved assets",
+    "path": "assets/scenes/w10-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 04 approved assets",
+    "path": "assets/scenes/w10-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 04 approved assets",
+    "path": "assets/scenes/w10-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 04 approved assets",
+    "path": "assets/maps/stage-map-w10.webp",
+    "size": [
+      1671,
+      941
+    ]
+  },
+  {
+    "source": "WORLD 04 approved assets",
+    "path": "assets/badges/w10.png",
+    "size": [
+      768,
+      768
+    ]
   }
 ]

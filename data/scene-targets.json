@@ -7750,6 +7750,648 @@
           ]
         }
       ]
+    },
+    {
+      "id": "w10-01",
+      "title": "星が見える夜",
+      "image": "assets/scenes/w10-01.webp",
+      "targets": [
+        {
+          "wordId": "u591c-夜空",
+          "word": "夜空",
+          "reading": "よぞら",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5717954545454546,
+              "y": 0.3153787878787879,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.5717954545454546,
+            "y": 0.3153787878787879,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.6107954545454546,
+            "y": 0.3503787878787879
+          }
+        },
+        {
+          "wordId": "u661f-星",
+          "word": "星",
+          "reading": "ほし",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.101625,
+              "y": 0.11462121212121212,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.101625,
+            "y": 0.11462121212121212,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.140625,
+            "y": 0.14962121212121213
+          }
+        },
+        {
+          "wordId": "u6708-月",
+          "word": "月",
+          "reading": "つき",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.851625,
+              "y": 0.11462121212121212,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.851625,
+            "y": 0.11462121212121212,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.890625,
+            "y": 0.14962121212121213
+          }
+        },
+        {
+          "wordId": "u6697-暗い",
+          "word": "暗い",
+          "reading": "くらい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.08031818181818182,
+              "y": 0.6259848484848485,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.08031818181818182,
+            "y": 0.6259848484848485,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.11931818181818182,
+            "y": 0.6609848484848485
+          }
+        },
+        {
+          "wordId": "u6d41-流星",
+          "word": "流星",
+          "reading": "りゅうせい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.3913977272727273,
+              "y": 0.14492424242424243,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.3913977272727273,
+            "y": 0.14492424242424243,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.4303977272727273,
+            "y": 0.17992424242424243
+          }
+        },
+        {
+          "wordId": "u5149-月光",
+          "word": "月光",
+          "reading": "げっこう",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8118522727272727,
+              "y": 0.8153787878787878,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.8118522727272727,
+            "y": 0.8153787878787878,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8508522727272727,
+            "y": 0.8503787878787878
+          }
+        },
+        {
+          "wordId": "u5929-天気",
+          "word": "天気",
+          "reading": "てんき",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "晴れ、くもり、雨など、そのときの空の様子のこと。",
+          "clueRuby": "晴[は]れ、くもり、雨[あめ]など、そのときの空[そら]の様子[ようす]のこと。",
+          "choices": [
+            "夜空",
+            "天気",
+            "月光"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w10-02",
+      "title": "月の観察",
+      "image": "assets/scenes/w10-02.webp",
+      "targets": [
+        {
+          "wordId": "u6708-満月",
+          "word": "満月",
+          "reading": "まんげつ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8317386363636363,
+              "y": 0.09568181818181817,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.8317386363636363,
+            "y": 0.09568181818181817,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8707386363636364,
+            "y": 0.13068181818181818
+          }
+        },
+        {
+          "wordId": "u5f62-形",
+          "word": "形",
+          "reading": "かたち",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.7209431818181817,
+              "y": 0.8153787878787878,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.7209431818181817,
+            "y": 0.8153787878787878,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.7599431818181818,
+            "y": 0.8503787878787878
+          }
+        },
+        {
+          "wordId": "u4e38-丸",
+          "word": "丸",
+          "reading": "まる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5618522727272727,
+              "y": 0.6051515151515151,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.5618522727272727,
+            "y": 0.6051515151515151,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.6008522727272727,
+            "y": 0.6401515151515151
+          }
+        },
+        {
+          "wordId": "u534a-半月",
+          "word": "半月",
+          "reading": "はんげつ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8004886363636363,
+              "y": 0.6165151515151515,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.8004886363636363,
+            "y": 0.6165151515151515,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8394886363636364,
+            "y": 0.6515151515151515
+          }
+        },
+        {
+          "wordId": "u5915-夕日",
+          "word": "夕日",
+          "reading": "ゆうひ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.06043181818181818,
+              "y": 0.4536363636363636,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.06043181818181818,
+            "y": 0.4536363636363636,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.09943181818181818,
+            "y": 0.48863636363636365
+          }
+        },
+        {
+          "wordId": "u7a7a-空気",
+          "word": "空気",
+          "reading": "くうき",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "わたしたちのまわりにあり、息をするときにすったりはいたりするもの。",
+          "clueRuby": "わたしたちのまわりにあり、息[いき]をするときにすったりはいたりするもの。",
+          "choices": [
+            "空気",
+            "夕日",
+            "月光"
+          ]
+        },
+        {
+          "wordId": "u76f8-相談",
+          "word": "相談",
+          "reading": "そうだん",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "こまったことや、どうしたらよいか分からないことを、人と話し合うこと。",
+          "clueRuby": "こまったことや、どうしたらよいか分[わ]からないことを、人[ひと]と話[はな]し合[あ]うこと。",
+          "choices": [
+            "観察",
+            "記録",
+            "相談"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w10-03",
+      "title": "星座の地図",
+      "image": "assets/scenes/w10-03.webp",
+      "targets": [
+        {
+          "wordId": "u661f-星座",
+          "word": "星座",
+          "reading": "せいざ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.26071590909090914,
+              "y": 0.16575757575757574,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.26071590909090914,
+            "y": 0.16575757575757574,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.2997159090909091,
+            "y": 0.20075757575757575
+          }
+        },
+        {
+          "wordId": "u56f3-図形",
+          "word": "図形",
+          "reading": "ずけい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.461,
+              "y": 0.8646212121212121,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.461,
+            "y": 0.8646212121212121,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.5,
+            "y": 0.8996212121212122
+          }
+        },
+        {
+          "wordId": "u7dda-線",
+          "word": "線",
+          "reading": "せん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6215113636363636,
+              "y": 0.8646212121212121,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.6215113636363636,
+            "y": 0.8646212121212121,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.6605113636363636,
+            "y": 0.8996212121212122
+          }
+        },
+        {
+          "wordId": "u70b9-点",
+          "word": "点",
+          "reading": "てん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5320227272727273,
+              "y": 0.5672727272727273,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.5320227272727273,
+            "y": 0.5672727272727273,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.5710227272727273,
+            "y": 0.6022727272727273
+          }
+        },
+        {
+          "wordId": "u65b9-方角",
+          "word": "方角",
+          "reading": "ほうがく",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "東・西・南・北などの向きのこと。",
+          "clueRuby": "東[ひがし]・西[にし]・南[みなみ]・北[きた]などの向[む]きのこと。",
+          "choices": [
+            "図形",
+            "方角",
+            "星座"
+          ]
+        },
+        {
+          "wordId": "u5317-北風",
+          "word": "北風",
+          "reading": "きたかぜ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "北の方からふいてくる風のこと。",
+          "clueRuby": "北[きた]の方[ほう]からふいてくる風[かぜ]のこと。",
+          "choices": [
+            "北風",
+            "南風",
+            "夜空"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w10-04",
+      "title": "朝までの空",
+      "image": "assets/scenes/w10-04.webp",
+      "targets": [
+        {
+          "wordId": "u65e5-日の出",
+          "word": "日の出",
+          "reading": "ひので",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6911136363636363,
+              "y": 0.4252272727272727,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.6911136363636363,
+            "y": 0.4252272727272727,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.7301136363636364,
+            "y": 0.4602272727272727
+          }
+        },
+        {
+          "wordId": "u967d-太陽",
+          "word": "太陽",
+          "reading": "たいよう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8416818181818182,
+              "y": 0.29454545454545455,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.8416818181818182,
+            "y": 0.29454545454545455,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8806818181818182,
+            "y": 0.32954545454545453
+          }
+        },
+        {
+          "wordId": "u660e-明るい",
+          "word": "明るい",
+          "reading": "あかるい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8715113636363636,
+              "y": 0.8248484848484848,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.8715113636363636,
+            "y": 0.8248484848484848,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.9105113636363636,
+            "y": 0.8598484848484849
+          }
+        },
+        {
+          "wordId": "u6691-暑い",
+          "word": "暑い",
+          "reading": "あつい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.49225,
+              "y": 0.4536363636363636,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.49225,
+            "y": 0.4536363636363636,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.53125,
+            "y": 0.48863636363636365
+          }
+        },
+        {
+          "wordId": "u671d-早朝",
+          "word": "早朝",
+          "reading": "そうちょう",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "朝の、とても早い時間のこと。",
+          "clueRuby": "朝[あさ]の、とても早[はや]い時間[じかん]のこと。",
+          "choices": [
+            "夕日",
+            "夜空",
+            "早朝"
+          ]
+        },
+        {
+          "wordId": "u65e9-早い",
+          "word": "早い",
+          "reading": "はやい",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "いつもより前の時こくに、何かをすること。",
+          "clueRuby": "いつもより前[まえ]の時[じ]こくに、何[なに]かをすること。",
+          "choices": [
+            "明るい",
+            "早い",
+            "暑い"
+          ]
+        },
+        {
+          "wordId": "u6642-時間",
+          "word": "時間",
+          "reading": "じかん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "何かを始めてから終わるまでの、時の長さのこと。",
+          "clueRuby": "何[なに]かを始[はじ]めてから終[お]わるまでの、時[とき]の長[なが]さのこと。",
+          "choices": [
+            "時間",
+            "太陽",
+            "日の出"
+          ]
+        }
+      ]
     }
   ]
 }
