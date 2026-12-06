@@ -116,3 +116,7 @@ body.stagemap:has(.stagecanvas.w05) #app{width:min(100%,calc((100dvh - 88px)*1.3
 .room-medals .medaldisplay .medalribbon:before,.room-medals .medaldisplay .medalribbon:after{background:linear-gradient(#f7e2ac,#bd9140)}
 .room-medals .unearned .medalribbon{--ribbon:#aeb0b4;background:linear-gradient(#e6e7e9,#b9bbc0);border-color:#85878c;color:#383a40;filter:none;opacity:1}
 .room-medals .unearned .medalribbon:before,.room-medals .unearned .medalribbon:after{background:linear-gradient(#d7d9dd,#92959b)}
+
+/* WORLD 08: preserve approved compact frame dimensions */
+.learning #app.shopping-learning{--card-w:var(--shopping-w,48px);--card-h:var(--shopping-h,32px)}
+.learning #app.shopping-learning .matchcard{font-size:clamp(9px,2.5cqw,24px);padding:1px}

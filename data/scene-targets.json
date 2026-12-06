@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world06_integration_candidate",
+  "status": "world08_integration_candidate",
   "stages": [
     {
       "id": "w01-01",
@@ -5814,6 +5814,974 @@
             "第一回",
             "定員",
             "出発"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w07-01",
+      "title": "八百屋",
+      "image": "assets/scenes/w07-01.webp",
+      "targets": [
+        {
+          "wordId": "u5e97-店員",
+          "word": "店員",
+          "reading": "てんいん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8291666666666667,
+              "y": 0.35555555555555557,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.8291666666666667,
+            "y": 0.35555555555555557,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8704166666666666,
+            "y": 0.39055555555555554
+          }
+        },
+        {
+          "wordId": "u8cb7-買う",
+          "word": "買う",
+          "reading": "かう",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.26916666666666667,
+              "y": 0.44555555555555554,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.26916666666666667,
+            "y": 0.44555555555555554,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.3104166666666667,
+            "y": 0.48055555555555557
+          }
+        },
+        {
+          "wordId": "u58f2-売る",
+          "word": "売る",
+          "reading": "うる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5591666666666667,
+              "y": 0.44555555555555554,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.5591666666666667,
+            "y": 0.44555555555555554,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.6004166666666667,
+            "y": 0.48055555555555557
+          }
+        },
+        {
+          "wordId": "u54c1-品物",
+          "word": "品物",
+          "reading": "しなもの",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.7691666666666667,
+              "y": 0.7255555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.7691666666666667,
+            "y": 0.7255555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8104166666666667,
+            "y": 0.7605555555555555
+          }
+        },
+        {
+          "wordId": "u91ce-野菜",
+          "word": "野菜",
+          "reading": "やさい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.13916666666666666,
+              "y": 0.7955555555555556,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.13916666666666666,
+            "y": 0.7955555555555556,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.18041666666666667,
+            "y": 0.8305555555555556
+          }
+        },
+        {
+          "wordId": "u6709-有名",
+          "word": "有名",
+          "reading": "ゆうめい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "たくさんの人に知られていること。",
+          "clueRuby": "たくさんの人[ひと]に知[し]られていること。",
+          "choices": [
+            "品物",
+            "有名",
+            "野菜"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w07-02",
+      "title": "お金を払う",
+      "image": "assets/scenes/w07-02.webp",
+      "targets": [
+        {
+          "wordId": "u516b-八つ",
+          "word": "八つ",
+          "reading": "やっつ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5691666666666667,
+              "y": 0.18555555555555556,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.5691666666666667,
+            "y": 0.18555555555555556,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.6104166666666667,
+            "y": 0.22055555555555556
+          }
+        },
+        {
+          "wordId": "u534a-半分",
+          "word": "半分",
+          "reading": "はんぶん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.39916666666666667,
+              "y": 0.19555555555555557,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.39916666666666667,
+            "y": 0.19555555555555557,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.4404166666666667,
+            "y": 0.23055555555555557
+          }
+        },
+        {
+          "wordId": "u4e07-一万",
+          "word": "一万",
+          "reading": "いちまん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.42916666666666664,
+              "y": 0.47555555555555556,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.42916666666666664,
+            "y": 0.47555555555555556,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.47041666666666665,
+            "y": 0.5105555555555555
+          }
+        },
+        {
+          "wordId": "u91d1-お金",
+          "word": "お金",
+          "reading": "おかね",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.25916666666666666,
+              "y": 0.4955555555555556,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.25916666666666666,
+            "y": 0.4955555555555556,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.30041666666666667,
+            "y": 0.5305555555555556
+          }
+        },
+        {
+          "wordId": "u5186-五円",
+          "word": "五円",
+          "reading": "ごえん",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6891666666666667,
+              "y": 0.7655555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.6891666666666667,
+            "y": 0.7655555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.7304166666666667,
+            "y": 0.8005555555555556
+          }
+        },
+        {
+          "wordId": "u5341-十",
+          "word": "十",
+          "reading": "じゅう",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.7791666666666667,
+              "y": 0.7655555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.7791666666666667,
+            "y": 0.7655555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8204166666666667,
+            "y": 0.8005555555555556
+          }
+        },
+        {
+          "wordId": "u767e-百",
+          "word": "百",
+          "reading": "ひゃく",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.8691666666666666,
+              "y": 0.7655555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.8691666666666666,
+            "y": 0.7655555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.9104166666666667,
+            "y": 0.8005555555555556
+          }
+        },
+        {
+          "wordId": "u5343-千",
+          "word": "千",
+          "reading": "せん",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.7791666666666667,
+              "y": 0.9055555555555556,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.7791666666666667,
+            "y": 0.9055555555555556,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8204166666666667,
+            "y": 0.9405555555555556
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07-03",
+      "title": "商店街",
+      "image": "assets/scenes/w07-03.webp",
+      "targets": [
+        {
+          "wordId": "u5e97-店",
+          "word": "店",
+          "reading": "みせ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.14916666666666667,
+              "y": 0.13555555555555557,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.14916666666666667,
+            "y": 0.13555555555555557,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.19041666666666668,
+            "y": 0.17055555555555554
+          }
+        },
+        {
+          "wordId": "u5546-商店",
+          "word": "商店",
+          "reading": "しょうてん",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5191666666666667,
+              "y": 0.21555555555555556,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.5191666666666667,
+            "y": 0.21555555555555556,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.5604166666666667,
+            "y": 0.25055555555555553
+          }
+        },
+        {
+          "wordId": "u54e1-店員",
+          "word": "店員",
+          "reading": "てんいん",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.14916666666666667,
+              "y": 0.44555555555555554,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.14916666666666667,
+            "y": 0.44555555555555554,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.19041666666666668,
+            "y": 0.48055555555555557
+          }
+        },
+        {
+          "wordId": "u5ba2-客",
+          "word": "客",
+          "reading": "きゃく",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.4191666666666667,
+              "y": 0.6055555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.4191666666666667,
+            "y": 0.6055555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.46041666666666664,
+            "y": 0.6405555555555555
+          }
+        },
+        {
+          "wordId": "u9ad8-高い",
+          "word": "高い",
+          "reading": "たかい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.2891666666666667,
+              "y": 0.7155555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.2891666666666667,
+            "y": 0.7155555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.3304166666666667,
+            "y": 0.7505555555555555
+          }
+        },
+        {
+          "wordId": "u5b89-安い",
+          "word": "安い",
+          "reading": "やすい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.11916666666666667,
+              "y": 0.7655555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.11916666666666667,
+            "y": 0.7655555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.16041666666666668,
+            "y": 0.8005555555555556
+          }
+        },
+        {
+          "wordId": "u793e-会社",
+          "word": "会社",
+          "reading": "かいしゃ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "品物を作ったり、売ったりする仕事を、みんなで行う組織。",
+          "clueRuby": "品物[しなもの]を作[つく]ったり、売[う]ったりする仕事[しごと]を、みんなで行[おこな]う組織[そしき]。",
+          "choices": [
+            "会社",
+            "店員",
+            "場所"
+          ]
+        },
+        {
+          "wordId": "u5834-場所",
+          "word": "場所",
+          "reading": "ばしょ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "人や物があるところ。または、何かをするところ。",
+          "clueRuby": "人[ひと]や物[もの]があるところ。または、何[なに]かをするところ。",
+          "choices": [
+            "商店",
+            "会社",
+            "場所"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w07-04",
+      "title": "文房具売り場",
+      "image": "assets/scenes/w07-04.webp",
+      "targets": [
+        {
+          "wordId": "u5177-文房具",
+          "word": "文房具",
+          "reading": "ぶんぼうぐ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.4691666666666667,
+              "y": 0.08555555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.4691666666666667,
+            "y": 0.08555555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.5104166666666666,
+            "y": 0.12055555555555555
+          }
+        },
+        {
+          "wordId": "u5177-道具",
+          "word": "道具",
+          "reading": "どうぐ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5916666666666667,
+              "y": 0.3,
+              "width": 0.0825,
+              "height": 0.07111111111111111
+            }
+          ],
+          "region": {
+            "x": 0.5916666666666667,
+            "y": 0.3,
+            "width": 0.0825,
+            "height": 0.07111111111111111
+          },
+          "framePosition": {
+            "x": 0.6329166666666667,
+            "y": 0.33555555555555555
+          }
+        },
+        {
+          "wordId": "u7b46-筆",
+          "word": "筆",
+          "reading": "ふで",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.08916666666666667,
+              "y": 0.38555555555555554,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.08916666666666667,
+            "y": 0.38555555555555554,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.13041666666666665,
+            "y": 0.42055555555555557
+          }
+        },
+        {
+          "wordId": "u7cf8-糸",
+          "word": "糸",
+          "reading": "いと",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.7991666666666667,
+              "y": 0.39555555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.7991666666666667,
+            "y": 0.39555555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8404166666666667,
+            "y": 0.4305555555555556
+          }
+        },
+        {
+          "wordId": "u8272-色",
+          "word": "色",
+          "reading": "いろ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.2991666666666667,
+              "y": 0.40555555555555556,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.2991666666666667,
+            "y": 0.40555555555555556,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.34041666666666665,
+            "y": 0.44055555555555553
+          }
+        },
+        {
+          "wordId": "u77ed-短い",
+          "word": "短い",
+          "reading": "みじかい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5,
+              "y": 0.47444444444444445,
+              "width": 0.0825,
+              "height": 0.07111111111111111
+            }
+          ],
+          "region": {
+            "x": 0.5,
+            "y": 0.47444444444444445,
+            "width": 0.0825,
+            "height": 0.07111111111111111
+          },
+          "framePosition": {
+            "x": 0.54125,
+            "y": 0.51
+          }
+        },
+        {
+          "wordId": "u7d19-紙",
+          "word": "紙",
+          "reading": "かみ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.20916666666666667,
+              "y": 0.7455555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.20916666666666667,
+            "y": 0.7455555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.2504166666666667,
+            "y": 0.7805555555555556
+          }
+        },
+        {
+          "wordId": "u753b-画用紙",
+          "word": "画用紙",
+          "reading": "がようし",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.7491666666666666,
+              "y": 0.7455555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.7491666666666666,
+            "y": 0.7455555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.7904166666666667,
+            "y": 0.7805555555555556
+          }
+        },
+        {
+          "wordId": "u5e33-手帳",
+          "word": "手帳",
+          "reading": "てちょう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.4691666666666667,
+              "y": 0.7555555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.4691666666666667,
+            "y": 0.7555555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.5104166666666666,
+            "y": 0.7905555555555556
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07-05",
+      "title": "買い物の帰り",
+      "image": "assets/scenes/w07-05.webp",
+      "targets": [
+        {
+          "wordId": "u8377-荷物",
+          "word": "荷物",
+          "reading": "にもつ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.15916666666666668,
+              "y": 0.5155555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.15916666666666668,
+            "y": 0.5155555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.20041666666666666,
+            "y": 0.5505555555555556
+          }
+        },
+        {
+          "wordId": "u6301-持つ",
+          "word": "持つ",
+          "reading": "もつ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.30916666666666665,
+              "y": 0.5155555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.30916666666666665,
+            "y": 0.5155555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.35041666666666665,
+            "y": 0.5505555555555556
+          }
+        },
+        {
+          "wordId": "u8efd-軽い",
+          "word": "軽い",
+          "reading": "かるい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.7091666666666666,
+              "y": 0.6455555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.7091666666666666,
+            "y": 0.6455555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.7504166666666666,
+            "y": 0.6805555555555556
+          }
+        },
+        {
+          "wordId": "u91cd-重い",
+          "word": "重い",
+          "reading": "おもい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.2991666666666667,
+              "y": 0.7255555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.2991666666666667,
+            "y": 0.7255555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.34041666666666665,
+            "y": 0.7605555555555555
+          }
+        },
+        {
+          "wordId": "u5e30-帰る",
+          "word": "帰る",
+          "reading": "かえる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5491666666666667,
+              "y": 0.8755555555555555,
+              "width": 0.0825,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.5491666666666667,
+            "y": 0.8755555555555555,
+            "width": 0.0825,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.5904166666666667,
+            "y": 0.9105555555555556
+          }
+        },
+        {
+          "wordId": "u8377-出荷",
+          "word": "出荷",
+          "reading": "しゅっか",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "作った品物などを、お店や買った人のところへ送り出すこと。",
+          "clueRuby": "作[つく]った品物[しなもの]などを、お店[みせ]や買[か]った人[ひと]のところへ送[おく]り出[だ]すこと。",
+          "choices": [
+            "荷物",
+            "出荷",
+            "帰る"
+          ]
+        },
+        {
+          "wordId": "u4ed6-他",
+          "word": "他",
+          "reading": "ほか",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "今、話している人や物とは別の人や物のこと。",
+          "clueRuby": "今[いま]、話[はな]している人[ひと]や物[もの]とは別[べつ]の人[ひと]や物[もの]のこと。",
+          "choices": [
+            "他",
+            "荷物",
+            "出荷"
           ]
         }
       ]

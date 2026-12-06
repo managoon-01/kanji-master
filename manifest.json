@@ -246,5 +246,61 @@
       512,
       468
     ]
+  },
+  {
+    "source": "WORLD 08 approved assets",
+    "path": "assets/maps/stage-map-w07.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "WORLD 08 approved assets",
+    "path": "assets/badges/w07.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "source": "WORLD 08 approved assets",
+    "path": "assets/scenes/w07-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 08 approved assets",
+    "path": "assets/scenes/w07-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 08 approved assets",
+    "path": "assets/scenes/w07-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 08 approved assets",
+    "path": "assets/scenes/w07-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 08 approved assets",
+    "path": "assets/scenes/w07-05.webp",
+    "size": [
+      1448,
+      1086
+    ]
   }
 ]
