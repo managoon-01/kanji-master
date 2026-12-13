@@ -462,5 +462,53 @@
       768,
       702
     ]
+  },
+  {
+    "source": "a_detailed_colorful_colored_pencil_style_illustra.png",
+    "path": "assets/scenes/w21-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_detailed_colored_pencil_style_spring_nature_illu.png",
+    "path": "assets/scenes/w21-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_colored_pencil_illustration_in_a_warm_friendly.png",
+    "path": "assets/scenes/w21-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_detailed_colored_pencil_illustration_for_stage.png",
+    "path": "assets/scenes/w21-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "image(20261213-034558).webp",
+    "path": "assets/maps/stage-map-w21.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "a_detailed_colorful_emblem_medal_illustration_on.png",
+    "path": "assets/badges/w21.png",
+    "size": [
+      768,
+      758
+    ]
   }
 ]

@@ -14,3 +14,5 @@ WORLD 09 運動会：内部ID w08、5ステージ40問追加。
 WORLD 04 夜空：内部ID w10、4ステージ27問追加。
 
 WORLD 10 田畑：内部ID w09、5ステージ29問追加。
+
+WORLD 11 春: 4 stages / 28 questions; existing storage key retained.

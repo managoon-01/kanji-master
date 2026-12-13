@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world09_integration_candidate",
+  "status": "world11_integration_candidate",
   "stages": [
     {
       "id": "w01-01",
@@ -9112,6 +9112,630 @@
             "作る",
             "運ぶ",
             "商う"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w21-01",
+      "title": "桜の公園",
+      "image": "assets/scenes/w21-01.webp",
+      "targets": [
+        {
+          "wordId": "u6625-春",
+          "word": "春",
+          "reading": "はる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.391,
+              "y": 0.155,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.391,
+            "y": 0.155,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.43,
+            "y": 0.19
+          }
+        },
+        {
+          "wordId": "u5712-公園",
+          "word": "公園",
+          "reading": "こうえん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.48100000000000004,
+              "y": 0.41500000000000004,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.48100000000000004,
+            "y": 0.41500000000000004,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.52,
+            "y": 0.45
+          }
+        },
+        {
+          "wordId": "u82b1-花",
+          "word": "花",
+          "reading": "はな",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.151,
+              "y": 0.745,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.151,
+            "y": 0.745,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.19,
+            "y": 0.78
+          }
+        },
+        {
+          "wordId": "u6728-木",
+          "word": "木",
+          "reading": "き",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.881,
+              "y": 0.515,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.881,
+            "y": 0.515,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.92,
+            "y": 0.55
+          }
+        },
+        {
+          "wordId": "u6625-春分",
+          "word": "春分",
+          "reading": "しゅんぶん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "昼と夜の長さが、ほとんど同じになる春の日。",
+          "clueRuby": "昼[ひる]と夜[よる]の長[なが]さが、ほとんど同[おな]じになる春[はる]の日[ひ]。",
+          "choices": [
+            "春分",
+            "公園",
+            "春休み"
+          ]
+        },
+        {
+          "wordId": "u516c-公共",
+          "word": "公共",
+          "reading": "こうきょう",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "一人だけのものではなく、みんなのためのものであること。",
+          "clueRuby": "一人[ひとり]だけのものではなく、みんなのためのものであること。",
+          "choices": [
+            "特色",
+            "公共",
+            "公園"
+          ]
+        },
+        {
+          "wordId": "u8272-特色",
+          "word": "特色",
+          "reading": "とくしょく",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "ほかのものとはちがう、そのものならではのところ。",
+          "clueRuby": "ほかのものとはちがう、そのものならではのところ。",
+          "choices": [
+            "公共",
+            "茶色",
+            "特色"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w21-02",
+      "title": "春の虫",
+      "image": "assets/scenes/w21-02.webp",
+      "targets": [
+        {
+          "wordId": "u866b-昆虫",
+          "word": "昆虫",
+          "reading": "こんちゅう",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.401,
+              "y": 0.525,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.401,
+            "y": 0.525,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.44,
+            "y": 0.56
+          }
+        },
+        {
+          "wordId": "u7fbd-羽",
+          "word": "羽",
+          "reading": "はね",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.11099999999999999,
+              "y": 0.31499999999999995,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.11099999999999999,
+            "y": 0.31499999999999995,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.15,
+            "y": 0.35
+          }
+        },
+        {
+          "wordId": "u8349-草",
+          "word": "草",
+          "reading": "くさ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.851,
+              "y": 0.855,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.851,
+            "y": 0.855,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.89,
+            "y": 0.89
+          }
+        },
+        {
+          "wordId": "u52d5-動く",
+          "word": "動く",
+          "reading": "うごく",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.581,
+              "y": 0.645,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.581,
+            "y": 0.645,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.62,
+            "y": 0.68
+          }
+        },
+        {
+          "wordId": "u7fbd-羽毛",
+          "word": "羽毛",
+          "reading": "うもう",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "鳥の体をおおっている、やわらかい羽。",
+          "clueRuby": "鳥[とり]の体[からだ]をおおっている、やわらかい羽[はね]。",
+          "choices": [
+            "羽毛",
+            "昆虫",
+            "草"
+          ]
+        },
+        {
+          "wordId": "u6e29-温かい",
+          "word": "温かい",
+          "reading": "あたたかい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "手でさわったときなどに、ほどよいぬくもりを感じること。",
+          "clueRuby": "手[て]でさわったときなどに、ほどよいぬくもりを感[かん]じること。",
+          "choices": [
+            "新しい",
+            "温かい",
+            "動く"
+          ]
+        },
+        {
+          "wordId": "u5149-光",
+          "word": "光",
+          "reading": "ひかり",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "太陽や電気などから出て、まわりを明るくするもの。",
+          "clueRuby": "太陽[たいよう]や電気[でんき]などから出[で]て、まわりを明[あか]るくするもの。",
+          "choices": [
+            "光",
+            "草",
+            "羽"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w21-03",
+      "title": "入学の日",
+      "image": "assets/scenes/w21-03.webp",
+      "targets": [
+        {
+          "wordId": "u5165-入る",
+          "word": "入る",
+          "reading": "はいる",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.6509999999999999,
+              "y": 0.46499999999999997,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.6509999999999999,
+            "y": 0.46499999999999997,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.69,
+            "y": 0.5
+          }
+        },
+        {
+          "wordId": "u6821-学校",
+          "word": "学校",
+          "reading": "がっこう",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.621,
+              "y": 0.215,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.621,
+            "y": 0.215,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.66,
+            "y": 0.25
+          }
+        },
+        {
+          "wordId": "u5f0f-入学式",
+          "word": "入学式",
+          "reading": "にゅうがくしき",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.821,
+              "y": 0.44499999999999995,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.821,
+            "y": 0.44499999999999995,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.86,
+            "y": 0.48
+          }
+        },
+        {
+          "wordId": "u5b66-学ぶ",
+          "word": "学ぶ",
+          "reading": "まなぶ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "教えてもらったり、自分で調べたりして、知っていることやできることをふやすこと。",
+          "clueRuby": "教[おし]えてもらったり、自分[じぶん]で調[しら]べたりして、知[し]っていることやできることをふやすこと。",
+          "choices": [
+            "入る",
+            "動く",
+            "学ぶ"
+          ]
+        },
+        {
+          "wordId": "u65b0-新聞",
+          "word": "新聞",
+          "reading": "しんぶん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "世の中で起きたことなどを、文字や写真で知らせるもの。",
+          "clueRuby": "世[よ]の中[なか]で起[お]きたことなどを、文字[もじ]や写真[しゃしん]で知[し]らせるもの。",
+          "choices": [
+            "新聞",
+            "名前",
+            "学校"
+          ]
+        },
+        {
+          "wordId": "u540d-名前",
+          "word": "名前",
+          "reading": "なまえ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "人や物などを、ほかのものと区別するためのよび方。",
+          "clueRuby": "人[ひと]や物[もの]などを、ほかのものと区別[くべつ]するためのよび方[かた]。",
+          "choices": [
+            "学校",
+            "名前",
+            "新聞"
+          ]
+        },
+        {
+          "wordId": "u65b0-新しい",
+          "word": "新しい",
+          "reading": "あたらしい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "できたばかりだったり、まだあまり使っていなかったりすること。",
+          "clueRuby": "できたばかりだったり、まだあまり使[つか]っていなかったりすること。",
+          "choices": [
+            "温かい",
+            "動く",
+            "新しい"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w21-04",
+      "title": "花見のお弁当",
+      "image": "assets/scenes/w21-04.webp",
+      "targets": [
+        {
+          "wordId": "u98df-食事",
+          "word": "食事",
+          "reading": "しょくじ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.391,
+              "y": 0.5549999999999999,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.391,
+            "y": 0.5549999999999999,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.43,
+            "y": 0.59
+          }
+        },
+        {
+          "wordId": "u8336-お茶",
+          "word": "お茶",
+          "reading": "おちゃ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.521,
+              "y": 0.645,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.521,
+            "y": 0.645,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.56,
+            "y": 0.68
+          }
+        },
+        {
+          "wordId": "u8336-茶色",
+          "word": "茶色",
+          "reading": "ちゃいろ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.016,
+              "y": 0.31499999999999995,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.016,
+            "y": 0.31499999999999995,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.055,
+            "y": 0.35
+          }
+        },
+        {
+          "wordId": "u7c73-米",
+          "word": "米",
+          "reading": "こめ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.211,
+              "y": 0.815,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.211,
+            "y": 0.815,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.25,
+            "y": 0.85
+          }
+        },
+        {
+          "wordId": "u76bf-皿",
+          "word": "皿",
+          "reading": "さら",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.5609999999999999,
+              "y": 0.885,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.5609999999999999,
+            "y": 0.885,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.6,
+            "y": 0.92
+          }
+        },
+        {
+          "wordId": "u53cb-友人",
+          "word": "友人",
+          "reading": "ゆうじん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "いっしょに遊んだり、話したりする友だちのこと。",
+          "clueRuby": "いっしょに遊[あそ]んだり、話[はな]したりする友[とも]だちのこと。",
+          "choices": [
+            "家族",
+            "友人",
+            "食事"
+          ]
+        },
+        {
+          "wordId": "u5bb6-家族",
+          "word": "家族",
+          "reading": "かぞく",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "親やきょうだいなど、家族としてつながっている人たち。",
+          "clueRuby": "親[おや]やきょうだいなど、家族[かぞく]としてつながっている人[ひと]たち。",
+          "choices": [
+            "家族",
+            "友人",
+            "食事"
           ]
         }
       ]
