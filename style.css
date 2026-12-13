@@ -131,3 +131,9 @@ body.stagemap:has(.stagecanvas.w05) #app{width:min(100%,calc((100dvh - 88px)*1.3
 @media(max-width:600px){.mapentry:has(.area-medal-count){gap:1px;padding:2px 5px}.area-crown{top:-12px;right:-5px}}
 
 /* Spring map uses standard stage buttons. */
+
+/* Ver.1.1 STEP 01: secret globe collection only */
+.room-medals .globe-slot{width:23%;background:transparent;border:0;box-shadow:none;padding:0;min-height:0;cursor:pointer}.room-medals .globe-slot .medalart{overflow:visible}.globe-slot .globe-image{height:100%;width:100%;min-height:0;min-width:0;object-fit:contain;filter:drop-shadow(0 .25cqw .3cqw #0009)}.globe-slot .globe-image.globe-locked,.globe-detail .globe-locked{filter:grayscale(1) brightness(.52);opacity:.62}.globe-slot .medal-lock{width:20%;height:auto}.room-medals .globe-slot:focus-visible{outline:3px solid #ffe4a2;outline-offset:2px}.globe-award{background:radial-gradient(ellipse at 50% 46%,#4a4537,#172538 65%);color:#fff6df;border:1px solid #b89b61;padding:clamp(10px,2vh,24px)}.globe-award h1,.globe-award h2{color:#ffe6a8}.globe-award p{margin:.35em 0}.globe-award .globe-image,.globe-detail .globe-image{display:block;width:min(62vw,38vh,340px);height:min(62vw,38vh,340px);object-fit:contain;margin:8px auto;filter:drop-shadow(0 0 15px #ffe2a766)}.globe-award .globe-image{animation:globeReveal .8s ease-out both}.globe-detail .globe-image.globe-locked{filter:grayscale(1) brightness(.5);opacity:.65}@keyframes globeReveal{from{opacity:0;transform:scale(.82)}to{opacity:1;transform:scale(1)}}@media(prefers-reduced-motion:reduce){.globe-award .globe-image{animation:none}}
+
+/* STEP 01 revision: keep secret collection heading on one line. */
+.room-medals .medalheading.globe-heading{font-size:2.8cqw;white-space:nowrap;letter-spacing:.02em}

@@ -654,5 +654,45 @@
       768,
       720
     ]
+  },
+  {
+    "source": "王国の輝き_魔法のスノードーム.png",
+    "path": "assets/globes/w25.png",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "source": "輝くアトランティス宮殿スノーグローブ.png",
+    "path": "assets/globes/w26.png",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "source": "a_highly_detailed_glossy_fantasy_snow_globe_sty.png",
+    "path": "assets/globes/w27.png",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "source": "a_highly_detailed_ornate_fantasy_illustration_of.png",
+    "path": "assets/globes/w28.png",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "source": "a_highly_detailed_glossy_fantasy_sweets_kingdom.png",
+    "path": "assets/globes/w29.png",
+    "size": [
+      1024,
+      1024
+    ]
   }
 ]
