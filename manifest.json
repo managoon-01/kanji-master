@@ -694,5 +694,45 @@
       1024,
       1024
     ]
+  },
+  {
+    "source": "image(4).png",
+    "path": "assets/globes/area-nature.png",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "source": "image(20261213-134144).webp",
+    "path": "assets/globes/area-life.png",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "source": "image(5).png",
+    "path": "assets/globes/area-season.png",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "source": "image(20261213-134612).webp",
+    "path": "assets/globes/area-story.png",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "source": "image(20261213-134851).webp",
+    "path": "assets/globes/area-secret.png",
+    "size": [
+      1024,
+      1024
+    ]
   }
 ]
