@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world11_integration_candidate",
+  "status": "world12_integration_candidate",
   "stages": [
     {
       "id": "w01-01",
@@ -9736,6 +9736,608 @@
             "家族",
             "友人",
             "食事"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w22-01",
+      "title": "祭りの準備",
+      "image": "assets/scenes/w22-01.webp",
+      "targets": [
+        {
+          "wordId": "u4f5c-工作",
+          "word": "工作",
+          "reading": "こうさく",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.201,
+              "y": 0.695,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.201,
+            "y": 0.695,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.24,
+            "y": 0.73
+          }
+        },
+        {
+          "wordId": "u96c6-集める",
+          "word": "集める",
+          "reading": "あつめる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.761,
+              "y": 0.655,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.761,
+            "y": 0.655,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8,
+            "y": 0.69
+          }
+        },
+        {
+          "wordId": "u592a-太い",
+          "word": "太い",
+          "reading": "ふとい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.781,
+              "y": 0.865,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.781,
+            "y": 0.865,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.82,
+            "y": 0.9
+          }
+        },
+        {
+          "wordId": "u796d-祭り",
+          "word": "祭り",
+          "reading": "まつり",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "みんなで集まって、おいわいをしたり、楽しんだりする行事。",
+          "clueRuby": "みんなで集[あつ]まって、おいわいをしたり、楽[たの]しんだりする行事[ぎょうじ]。",
+          "choices": [
+            "運動会",
+            "祭り",
+            "遠足"
+          ]
+        },
+        {
+          "wordId": "u7528-用いる",
+          "word": "用いる",
+          "reading": "もちいる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "道具などを、何かをするために使うこと。",
+          "clueRuby": "道具[どうぐ]などを、何[なに]かをするために使[つか]うこと。",
+          "choices": [
+            "集める",
+            "運ぶ",
+            "用いる"
+          ]
+        },
+        {
+          "wordId": "u610f-意見",
+          "word": "意見",
+          "reading": "いけん",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "あることについて、自分がどう思うかという考え。",
+          "clueRuby": "あることについて、自分[じぶん]がどう思[おも]うかという考[かんが]え。",
+          "choices": [
+            "意見",
+            "計画",
+            "約束"
+          ]
+        },
+        {
+          "wordId": "u5f79-役",
+          "word": "役",
+          "reading": "やく",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "みんなで何かをするときに、自分が受け持つ仕事。",
+          "clueRuby": "みんなで何[なに]かをするときに、自分[じぶん]が受[う]け持[も]つ仕事[しごと]。",
+          "choices": [
+            "順番",
+            "役",
+            "名前"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w22-02",
+      "title": "屋台の食べ物",
+      "image": "assets/scenes/w22-02.webp",
+      "targets": [
+        {
+          "wordId": "u5c4b-屋根",
+          "word": "屋根",
+          "reading": "やね",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.471,
+              "y": 0.185,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.471,
+            "y": 0.185,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.51,
+            "y": 0.22
+          }
+        },
+        {
+          "wordId": "u98df-食べ物",
+          "word": "食べ物",
+          "reading": "たべもの",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.181,
+              "y": 0.705,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.181,
+            "y": 0.705,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.22,
+            "y": 0.74
+          }
+        },
+        {
+          "wordId": "u6c37-氷",
+          "word": "氷",
+          "reading": "こおり",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.371,
+              "y": 0.655,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.371,
+            "y": 0.655,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.41,
+            "y": 0.69
+          }
+        },
+        {
+          "wordId": "u5186-円形",
+          "word": "円形",
+          "reading": "えんけい",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.541,
+              "y": 0.715,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.541,
+            "y": 0.715,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.58,
+            "y": 0.75
+          }
+        },
+        {
+          "wordId": "u5473-味見",
+          "word": "味見",
+          "reading": "あじみ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "食べ物を少し口に入れて、どんなあじかをたしかめること。",
+          "clueRuby": "食[た]べ物[もの]を少[すこ]し口[くち]に入[い]れて、どんなあじかをたしかめること。",
+          "choices": [
+            "食事",
+            "味見",
+            "売買"
+          ]
+        },
+        {
+          "wordId": "u8cb7-売買",
+          "word": "売買",
+          "reading": "ばいばい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "品物をうったり、買ったりすること。",
+          "clueRuby": "品物[しなもの]をうったり、買[か]ったりすること。",
+          "choices": [
+            "工作",
+            "食事",
+            "売買"
+          ]
+        },
+        {
+          "wordId": "u4ee3-代金",
+          "word": "代金",
+          "reading": "だいきん",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "品物を買ったときに、お店にわたすお金。",
+          "clueRuby": "品物[しなもの]を買[か]ったときに、お店[みせ]にわたすお金[かね]。",
+          "choices": [
+            "代金",
+            "おつり",
+            "おこづかい"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w22-03",
+      "title": "祭りの遊び",
+      "image": "assets/scenes/w22-03.webp",
+      "targets": [
+        {
+          "wordId": "u91d1-金色",
+          "word": "金色",
+          "reading": "きんいろ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.251,
+              "y": 0.145,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.251,
+            "y": 0.145,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.29,
+            "y": 0.18
+          }
+        },
+        {
+          "wordId": "u9b5a-金魚",
+          "word": "金魚",
+          "reading": "きんぎょ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.311,
+              "y": 0.845,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.311,
+            "y": 0.845,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.35,
+            "y": 0.88
+          }
+        },
+        {
+          "wordId": "u7403-球",
+          "word": "球",
+          "reading": "たま",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.841,
+              "y": 0.535,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.841,
+            "y": 0.535,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.88,
+            "y": 0.57
+          }
+        },
+        {
+          "wordId": "u904a-遊び",
+          "word": "遊び",
+          "reading": "あそび",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "楽しむために、ゲームやおにごっこなどをすること。",
+          "clueRuby": "楽[たの]しむために、ゲームやおにごっこなどをすること。",
+          "choices": [
+            "用事",
+            "遊び",
+            "仕事"
+          ]
+        },
+        {
+          "wordId": "u56de-一回",
+          "word": "一回",
+          "reading": "いっかい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "同じことを一度だけすること。",
+          "clueRuby": "同[おな]じことを一度[いちど]だけすること。",
+          "choices": [
+            "一回",
+            "二回",
+            "三回"
+          ]
+        },
+        {
+          "wordId": "u70b9-点数",
+          "word": "点数",
+          "reading": "てんすう",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "ゲームなどで、もらったポイントの合計を表す数。",
+          "clueRuby": "ゲームなどで、もらったポイントの合計[ごうけい]を表[あらわ]す数[かず]。",
+          "choices": [
+            "人数",
+            "回数",
+            "点数"
+          ]
+        },
+        {
+          "wordId": "u52dd-勝負",
+          "word": "勝負",
+          "reading": "しょうぶ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "どちらがかつかを決めるために、力やわざをきそうこと。",
+          "clueRuby": "どちらがかつかを決[き]めるために、力[ちから]やわざをきそうこと。",
+          "choices": [
+            "勝負",
+            "練習",
+            "相談"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w22-04",
+      "title": "花火の夜",
+      "image": "assets/scenes/w22-04.webp",
+      "targets": [
+        {
+          "wordId": "u82b1-花火",
+          "word": "花火",
+          "reading": "はなび",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.541,
+              "y": 0.165,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.541,
+            "y": 0.165,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.58,
+            "y": 0.2
+          }
+        },
+        {
+          "wordId": "u591c-夜空",
+          "word": "夜空",
+          "reading": "よぞら",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.301,
+              "y": 0.065,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.301,
+            "y": 0.065,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.34,
+            "y": 0.1
+          }
+        },
+        {
+          "wordId": "u5149-光る",
+          "word": "光る",
+          "reading": "ひかる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.066,
+              "y": 0.145,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.066,
+            "y": 0.145,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.105,
+            "y": 0.18
+          }
+        },
+        {
+          "wordId": "u6253-打つ",
+          "word": "打つ",
+          "reading": "うつ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.841,
+              "y": 0.535,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.841,
+            "y": 0.535,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.88,
+            "y": 0.57
+          }
+        },
+        {
+          "wordId": "u706b-火",
+          "word": "火",
+          "reading": "ひ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "木やろうそくなどがもえるときに出る、明るくて熱いもの。",
+          "clueRuby": "木[き]やろうそくなどがもえるときに出[で]る、明[あか]るくて熱[あつ]いもの。",
+          "choices": [
+            "水",
+            "火",
+            "氷"
+          ]
+        },
+        {
+          "wordId": "u97f3-音楽",
+          "word": "音楽",
+          "reading": "おんがく",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "歌や楽器の音を組み合わせて楽しむもの。",
+          "clueRuby": "歌[うた]や楽器[がっき]の音[おと]を組[く]み合[あ]わせて楽[たの]しむもの。",
+          "choices": [
+            "音楽",
+            "工作",
+            "読書"
+          ]
+        },
+        {
+          "wordId": "u590f-夏",
+          "word": "夏",
+          "reading": "なつ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "一年の中で、春の次にくる、暑いきせつ。",
+          "clueRuby": "一年[いちねん]の中[なか]で、春[はる]の次[つぎ]にくる、暑[あつ]いきせつ。",
+          "choices": [
+            "春",
+            "夏",
+            "秋"
           ]
         }
       ]

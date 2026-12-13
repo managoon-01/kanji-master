@@ -91,7 +91,7 @@
     "source": "漢字マスターVer.0.9素材/02_自分の家背景/04.png",
     "path": "assets/home/medals.webp",
     "size": [
-      1672,
+      1671,
       941
     ]
   },
@@ -509,6 +509,54 @@
     "size": [
       768,
       758
+    ]
+  },
+  {
+    "source": "夏祭り準備_笑顔の境内.png",
+    "path": "assets/scenes/w22-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_vibrant_detailed_anime_style_illustration_of_a.png",
+    "path": "assets/scenes/w22-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_vibrant_warm_detailed_anime_style_illustration.png",
+    "path": "assets/scenes/w22-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "夏祭りの夜空を彩る大花火.png",
+    "path": "assets/scenes/w22-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "image(20261213-052258).webp",
+    "path": "assets/maps/stage-map-w22.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "a_highly_detailed_polished_colorful_emblem_badge.png",
+    "path": "assets/badges/w22.png",
+    "size": [
+      695,
+      768
     ]
   }
 ]
