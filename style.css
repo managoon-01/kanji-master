@@ -130,9 +130,4 @@ body.stagemap:has(.stagecanvas.w05) #app{width:min(100%,calc((100dvh - 88px)*1.3
 .mapentry .area-complete-label{color:#674611;font-size:.55em;line-height:1.1}
 @media(max-width:600px){.mapentry:has(.area-medal-count){gap:1px;padding:2px 5px}.area-crown{top:-12px;right:-5px}}
 
-/* Spring map: existing illustrated numbers remain visible. */
-.stagecanvas.w21 .stageentry{width:17%;height:29%;max-width:none;border-radius:50%;background:transparent;border:3px solid transparent;box-shadow:none;justify-content:flex-end;padding:0;overflow:visible}
-.stagecanvas.w21 .stageentry small{background:#fff9df;color:#513616;border:1px solid #ad864c;border-radius:12px;padding:2px 8px;font-size:clamp(10px,1.3vw,16px)}
-.stagecanvas.w21 .stageentry.next{border-color:#50a84f;box-shadow:0 0 10px #74c94d}
-.stagecanvas.w21 .stageentry.cleared{border-color:#e7b52c;box-shadow:0 0 8px #ffe6a0}
-.stagecanvas.w21 .stageentry.locked,.stagecanvas.w21 .stageentry.excluded{background:#3336;opacity:1}
+/* Spring map uses standard stage buttons. */
