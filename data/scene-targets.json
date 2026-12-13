@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world12_integration_candidate",
+  "status": "world13_integration_candidate",
   "stages": [
     {
       "id": "w01-01",
@@ -10338,6 +10338,608 @@
             "春",
             "夏",
             "秋"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w23-01",
+      "title": "紅葉の山",
+      "image": "assets/scenes/w23-01.webp",
+      "targets": [
+        {
+          "wordId": "u8d64-赤い",
+          "word": "赤い",
+          "reading": "あかい",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.241,
+              "y": 0.135,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.241,
+            "y": 0.135,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.28,
+            "y": 0.17
+          }
+        },
+        {
+          "wordId": "u9ec4-黄色",
+          "word": "黄色",
+          "reading": "きいろ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.791,
+              "y": 0.135,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.791,
+            "y": 0.135,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.83,
+            "y": 0.17
+          }
+        },
+        {
+          "wordId": "u5c71-山道",
+          "word": "山道",
+          "reading": "やまみち",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.421,
+              "y": 0.845,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.421,
+            "y": 0.845,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.46,
+            "y": 0.88
+          }
+        },
+        {
+          "wordId": "u6797-林",
+          "word": "林",
+          "reading": "はやし",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.091,
+              "y": 0.315,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.091,
+            "y": 0.315,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.13,
+            "y": 0.35
+          }
+        },
+        {
+          "wordId": "u79cb-秋",
+          "word": "秋",
+          "reading": "あき",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "夏の次にくる、少しずつすずしくなるきせつ。",
+          "clueRuby": "夏[なつ]の次[つぎ]にくる、少[すこ]しずつすずしくなるきせつ。",
+          "choices": [
+            "春",
+            "秋",
+            "冬"
+          ]
+        },
+        {
+          "wordId": "u8449-紅葉",
+          "word": "紅葉",
+          "reading": "こうよう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "秋になって、木の葉が赤や黄色に色づくこと。",
+          "clueRuby": "秋[あき]になって、木[き]の葉[は]が赤[あか]や黄色[きいろ]に色[いろ]づくこと。",
+          "choices": [
+            "新緑",
+            "落葉",
+            "紅葉"
+          ]
+        },
+        {
+          "wordId": "u7f8e-美しい",
+          "word": "美しい",
+          "reading": "うつくしい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "見たり聞いたりしたときに、きれいだと感じることば。",
+          "clueRuby": "見[み]たり聞[き]いたりしたときに、きれいだと感[かん]じることば。",
+          "choices": [
+            "美しい",
+            "新しい",
+            "楽しい"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w23-02",
+      "title": "木の実拾い",
+      "image": "assets/scenes/w23-02.webp",
+      "targets": [
+        {
+          "wordId": "u5b9f-木の実",
+          "word": "木の実",
+          "reading": "きのみ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.751,
+              "y": 0.865,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.751,
+            "y": 0.865,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.79,
+            "y": 0.9
+          }
+        },
+        {
+          "wordId": "u62fe-拾う",
+          "word": "拾う",
+          "reading": "ひろう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.331,
+              "y": 0.735,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.331,
+            "y": 0.735,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.37,
+            "y": 0.77
+          }
+        },
+        {
+          "wordId": "u7bb1-箱",
+          "word": "箱",
+          "reading": "はこ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.611,
+              "y": 0.675,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.611,
+            "y": 0.675,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.65,
+            "y": 0.71
+          }
+        },
+        {
+          "wordId": "u843d-落ち葉",
+          "word": "落ち葉",
+          "reading": "おちば",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.421,
+              "y": 0.905,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.421,
+            "y": 0.905,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.46,
+            "y": 0.94
+          }
+        },
+        {
+          "wordId": "u5c0f-小さい",
+          "word": "小さい",
+          "reading": "ちいさい",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "ものの大きさが、大きくないこと。",
+          "clueRuby": "ものの大[おお]きさが、大[おお]きくないこと。",
+          "choices": [
+            "長い",
+            "小さい",
+            "高い"
+          ]
+        },
+        {
+          "wordId": "u591a-多い",
+          "word": "多い",
+          "reading": "おおい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "数やりょうが、たくさんあること。",
+          "clueRuby": "数[かず]やりょうが、たくさんあること。",
+          "choices": [
+            "少ない",
+            "短い",
+            "多い"
+          ]
+        },
+        {
+          "wordId": "u5c11-少ない",
+          "word": "少ない",
+          "reading": "すくない",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "数やりょうが、あまりないこと。",
+          "clueRuby": "数[かず]やりょうが、あまりないこと。",
+          "choices": [
+            "少ない",
+            "多い",
+            "細い"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w23-03",
+      "title": "秋の読書",
+      "image": "assets/scenes/w23-03.webp",
+      "targets": [
+        {
+          "wordId": "u8aad-読む",
+          "word": "読む",
+          "reading": "よむ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.141,
+              "y": 0.615,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.141,
+            "y": 0.615,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.18,
+            "y": 0.65
+          }
+        },
+        {
+          "wordId": "u672c-本",
+          "word": "本",
+          "reading": "ほん",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.611,
+              "y": 0.725,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.611,
+            "y": 0.725,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.65,
+            "y": 0.76
+          }
+        },
+        {
+          "wordId": "u66f8-図書",
+          "word": "図書",
+          "reading": "としょ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "図書室などにある、読むための本のこと。",
+          "clueRuby": "図書室[としょしつ]などにある、読[よ]むための本[ほん]のこと。",
+          "choices": [
+            "図工",
+            "図書",
+            "書道"
+          ]
+        },
+        {
+          "wordId": "u6587-作文",
+          "word": "作文",
+          "reading": "さくぶん",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "自分がしたことや思ったことなどを、文章に書いたもの。",
+          "clueRuby": "自分[じぶん]がしたことや思[おも]ったことなどを、文章[ぶんしょう]に書[か]いたもの。",
+          "choices": [
+            "日付",
+            "手紙",
+            "作文"
+          ]
+        },
+        {
+          "wordId": "u8a69-詩",
+          "word": "詩",
+          "reading": "し",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "感じたことや思ったことを、ことばのひびきやリズムを工夫して表したもの。",
+          "clueRuby": "感[かん]じたことや思[おも]ったことを、ことばのひびきやリズムを工夫[くふう]して表[あらわ]したもの。",
+          "choices": [
+            "詩",
+            "地図",
+            "手紙"
+          ]
+        },
+        {
+          "wordId": "u611f-感想",
+          "word": "感想",
+          "reading": "かんそう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "本を読んだり、何かを見たりして、自分が感じたことや思ったこと。",
+          "clueRuby": "本[ほん]を読[よ]んだり、何[なに]かを見[み]たりして、自分[じぶん]が感[かん]じたことや思[おも]ったこと。",
+          "choices": [
+            "予想",
+            "感想",
+            "約束"
+          ]
+        },
+        {
+          "wordId": "u662d-昭和",
+          "word": "昭和",
+          "reading": "しょうわ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "大正の次で、平成の前の時代の名前。",
+          "clueRuby": "大正[たいしょう]の次[つぎ]で、平成[へいせい]の前[まえ]の時代[じだい]の名前[なまえ]。",
+          "choices": [
+            "明治",
+            "平成",
+            "昭和"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w23-04",
+      "title": "秋の収穫",
+      "image": "assets/scenes/w23-04.webp",
+      "targets": [
+        {
+          "wordId": "u7551-畑",
+          "word": "畑",
+          "reading": "はたけ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.191,
+              "y": 0.665,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.191,
+            "y": 0.665,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.23,
+            "y": 0.7
+          }
+        },
+        {
+          "wordId": "u7c73-米",
+          "word": "米",
+          "reading": "こめ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.421,
+              "y": 0.785,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.421,
+            "y": 0.785,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.46,
+            "y": 0.82
+          }
+        },
+        {
+          "wordId": "u8c46-豆",
+          "word": "豆",
+          "reading": "まめ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.701,
+              "y": 0.835,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.701,
+            "y": 0.835,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.74,
+            "y": 0.87
+          }
+        },
+        {
+          "wordId": "u53d6-取る",
+          "word": "取る",
+          "reading": "とる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.831,
+              "y": 0.325,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.831,
+            "y": 0.325,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.87,
+            "y": 0.36
+          }
+        },
+        {
+          "wordId": "u8fb2-農家",
+          "word": "農家",
+          "reading": "のうか",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "米や野菜などを育てることを仕事にしている家や人。",
+          "clueRuby": "米[こめ]や野菜[やさい]などを育[そだ]てることを仕事[しごと]にしている家[いえ]や人[ひと]。",
+          "choices": [
+            "農家",
+            "商店",
+            "大工"
+          ]
+        },
+        {
+          "wordId": "u9ea6-麦茶",
+          "word": "麦茶",
+          "reading": "むぎちゃ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "麦をいって、水やお湯で作る飲み物。",
+          "clueRuby": "麦[むぎ]をいって、水[みず]やお湯[ゆ]で作[つく]る飲[の]み物[もの]。",
+          "choices": [
+            "牛乳",
+            "麦茶",
+            "水"
+          ]
+        },
+        {
+          "wordId": "u5e83-広い",
+          "word": "広い",
+          "reading": "ひろい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "場所の大きさにゆとりがあり、せまくないこと。",
+          "clueRuby": "場所[ばしょ]の大[おお]きさにゆとりがあり、せまくないこと。",
+          "choices": [
+            "深い",
+            "高い",
+            "広い"
           ]
         }
       ]

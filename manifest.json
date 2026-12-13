@@ -558,5 +558,53 @@
       695,
       768
     ]
+  },
+  {
+    "source": "秋彩山道の家族ハイキング.png",
+    "path": "assets/scenes/w23-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "秋の森で木の実集め.png",
+    "path": "assets/scenes/w23-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_vivid_highly_detailed_anime_style_illustration.png",
+    "path": "assets/scenes/w23-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_richly_detailed_warm_golden_hour_anime_style_i.png",
+    "path": "assets/scenes/w23-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_richly_detailed_warm_cinematic_anime_style_aut.png",
+    "path": "assets/maps/stage-map-w23.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "秋彩の黄金紋章メダル.png",
+    "path": "assets/badges/w23.png",
+    "size": [
+      768,
+      768
+    ]
   }
 ]
