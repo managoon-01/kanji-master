@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world13_integration_candidate",
+  "status": "world14_integration_candidate",
   "stages": [
     {
       "id": "w01-01",
@@ -10940,6 +10940,608 @@
             "深い",
             "高い",
             "広い"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w24-01",
+      "title": "雪の朝",
+      "image": "assets/scenes/w24-01.webp",
+      "targets": [
+        {
+          "wordId": "u96ea-雪",
+          "word": "雪",
+          "reading": "ゆき",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.651,
+              "y": 0.875,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.651,
+            "y": 0.875,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.69,
+            "y": 0.91
+          }
+        },
+        {
+          "wordId": "u767d-白鳥",
+          "word": "白鳥",
+          "reading": "はくちょう",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.831,
+              "y": 0.565,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.831,
+            "y": 0.565,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.87,
+            "y": 0.6
+          }
+        },
+        {
+          "wordId": "u72ac-犬",
+          "word": "犬",
+          "reading": "いぬ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.421,
+              "y": 0.725,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.421,
+            "y": 0.725,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.46,
+            "y": 0.76
+          }
+        },
+        {
+          "wordId": "u51ac-冬眠",
+          "word": "冬眠",
+          "reading": "とうみん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "寒いきせつに、動物が長い間ねむるようにしてすごすこと。",
+          "clueRuby": "寒[さむ]いきせつに、動物[どうぶつ]が長[なが]い間[あいだ]ねむるようにしてすごすこと。",
+          "choices": [
+            "昼寝",
+            "冬眠",
+            "早起き"
+          ]
+        },
+        {
+          "wordId": "u5bd2-寒い",
+          "word": "寒い",
+          "reading": "さむい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "気温が低く、体が冷えるように感じること。",
+          "clueRuby": "気温[きおん]が低[ひく]く、体[からだ]が冷[ひ]えるように感[かん]じること。",
+          "choices": [
+            "寒い",
+            "暑い",
+            "明るい"
+          ]
+        },
+        {
+          "wordId": "u671d-早朝",
+          "word": "早朝",
+          "reading": "そうちょう",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "朝の中でも、とくに早い時間のこと。",
+          "clueRuby": "朝[あさ]の中[なか]でも、とくに早[はや]い時間[じかん]のこと。",
+          "choices": [
+            "正午",
+            "夕方",
+            "早朝"
+          ]
+        },
+        {
+          "wordId": "u7a7a-空気",
+          "word": "空気",
+          "reading": "くうき",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "目には見えないけれど、まわりにあり、いきをするときに体に入るもの。",
+          "clueRuby": "目[め]には見[み]えないけれど、まわりにあり、いきをするときに体[からだ]に入[はい]るもの。",
+          "choices": [
+            "水",
+            "空気",
+            "光"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w24-02",
+      "title": "雪遊び",
+      "image": "assets/scenes/w24-02.webp",
+      "targets": [
+        {
+          "wordId": "u6c37-氷",
+          "word": "氷",
+          "reading": "こおり",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.801,
+              "y": 0.845,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.801,
+            "y": 0.845,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.84,
+            "y": 0.88
+          }
+        },
+        {
+          "wordId": "u7389-雪玉",
+          "word": "雪玉",
+          "reading": "ゆきだま",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.161,
+              "y": 0.675,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.161,
+            "y": 0.675,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.2,
+            "y": 0.71
+          }
+        },
+        {
+          "wordId": "u4f5c-作る",
+          "word": "作る",
+          "reading": "つくる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.281,
+              "y": 0.345,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.281,
+            "y": 0.345,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.32,
+            "y": 0.38
+          }
+        },
+        {
+          "wordId": "u8db3-足あと",
+          "word": "足あと",
+          "reading": "あしあと",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.331,
+              "y": 0.795,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.331,
+            "y": 0.795,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.37,
+            "y": 0.83
+          }
+        },
+        {
+          "wordId": "u5f15-引く",
+          "word": "引く",
+          "reading": "ひく",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.651,
+              "y": 0.555,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.651,
+            "y": 0.555,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.69,
+            "y": 0.59
+          }
+        },
+        {
+          "wordId": "u624b-手",
+          "word": "手",
+          "reading": "て",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "うでの先にあり、指を使ってものを持ったりするところ。",
+          "clueRuby": "うでの先[さき]にあり、指[ゆび]を使[つか]ってものを持[も]ったりするところ。",
+          "choices": [
+            "足",
+            "手",
+            "耳"
+          ]
+        },
+        {
+          "wordId": "u904a-遊ぶ",
+          "word": "遊ぶ",
+          "reading": "あそぶ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "ゲームをしたり、友だちと楽しくすごしたりすること。",
+          "clueRuby": "ゲームをしたり、友[とも]だちと楽[たの]しくすごしたりすること。",
+          "choices": [
+            "働く",
+            "休む",
+            "遊ぶ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w24-03",
+      "title": "暖かい部屋",
+      "image": "assets/scenes/w24-03.webp",
+      "targets": [
+        {
+          "wordId": "u8336-茶",
+          "word": "茶",
+          "reading": "ちゃ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.361,
+              "y": 0.575,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.361,
+            "y": 0.575,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.4,
+            "y": 0.61
+          }
+        },
+        {
+          "wordId": "u70ad-炭",
+          "word": "炭",
+          "reading": "すみ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.036,
+              "y": 0.615,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.036,
+            "y": 0.615,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.075,
+            "y": 0.65
+          }
+        },
+        {
+          "wordId": "u706b-火",
+          "word": "火",
+          "reading": "ひ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.071,
+              "y": 0.405,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.071,
+            "y": 0.405,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.11,
+            "y": 0.44
+          }
+        },
+        {
+          "wordId": "u8a71-話す",
+          "word": "話す",
+          "reading": "はなす",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.621,
+              "y": 0.405,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.621,
+            "y": 0.405,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.66,
+            "y": 0.44
+          }
+        },
+        {
+          "wordId": "u6e29-温度",
+          "word": "温度",
+          "reading": "おんど",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "もののあたたかさや冷たさを、数で表したもの。",
+          "clueRuby": "もののあたたかさや冷[つめ]たさを、数[かず]で表[あらわ]したもの。",
+          "choices": [
+            "長さ",
+            "温度",
+            "重さ"
+          ]
+        },
+        {
+          "wordId": "u6e6f-熱湯",
+          "word": "熱湯",
+          "reading": "ねっとう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "とても熱いお湯のこと。",
+          "clueRuby": "とても熱[あつ]いお湯[ゆ]のこと。",
+          "choices": [
+            "熱湯",
+            "冷水",
+            "牛乳"
+          ]
+        },
+        {
+          "wordId": "u670d-洋服",
+          "word": "洋服",
+          "reading": "ようふく",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "シャツやズボン、セーターなどの着るもの。",
+          "clueRuby": "シャツやズボン、セーターなどの着[き]るもの。",
+          "choices": [
+            "和服",
+            "手袋",
+            "洋服"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w24-04",
+      "title": "正月の家",
+      "image": "assets/scenes/w24-04.webp",
+      "targets": [
+        {
+          "wordId": "u793c-礼",
+          "word": "礼",
+          "reading": "れい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.191,
+              "y": 0.635,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.191,
+            "y": 0.635,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.23,
+            "y": 0.67
+          }
+        },
+        {
+          "wordId": "u5199-写真",
+          "word": "写真",
+          "reading": "しゃしん",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.811,
+              "y": 0.745,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.811,
+            "y": 0.745,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.85,
+            "y": 0.78
+          }
+        },
+        {
+          "wordId": "u6b63-正月",
+          "word": "正月",
+          "reading": "しょうがつ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "新しい年の始まりをお祝いする時期。",
+          "clueRuby": "新[あたら]しい年[とし]の始[はじ]まりをお祝[いわ]いする時期[じき]。",
+          "choices": [
+            "七夕",
+            "正月",
+            "節分"
+          ]
+        },
+        {
+          "wordId": "u6708-一月",
+          "word": "一月",
+          "reading": "いちがつ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "一年の中で、いちばん初めの月。",
+          "clueRuby": "一年[いちねん]の中[なか]で、いちばん初[はじ]めの月[つき]。",
+          "choices": [
+            "十二月",
+            "二月",
+            "一月"
+          ]
+        },
+        {
+          "wordId": "u5e74-一年",
+          "word": "一年",
+          "reading": "いちねん",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "十二か月分の長さのこと。",
+          "clueRuby": "十二[じゅうに]か月[げつ]分[ぶん]の長[なが]さのこと。",
+          "choices": [
+            "一年",
+            "一日",
+            "一週間"
+          ]
+        },
+        {
+          "wordId": "u65b0-新しい",
+          "word": "新しい",
+          "reading": "あたらしい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "できたばかりだったり、今まで使っていなかったりするものを表すことば。",
+          "clueRuby": "できたばかりだったり、今[いま]まで使[つか]っていなかったりするものを表[あらわ]すことば。",
+          "choices": [
+            "古い",
+            "新しい",
+            "正しい"
+          ]
+        },
+        {
+          "wordId": "u798f-福",
+          "word": "福",
+          "reading": "ふく",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "幸せや、よいことがあること。",
+          "clueRuby": "幸[しあわ]せや、よいことがあること。",
+          "choices": [
+            "夢",
+            "力",
+            "福"
           ]
         }
       ]

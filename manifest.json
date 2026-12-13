@@ -606,5 +606,53 @@
       768,
       768
     ]
+  },
+  {
+    "source": "雪景色の湖畔と三羽の白鳥.png",
+    "path": "assets/scenes/w24-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "雪遊びの冬景色と手作り雪だるま.png",
+    "path": "assets/scenes/w24-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_cozy_detailed_felt_and_wool_needle_felt_fabric.png",
+    "path": "assets/scenes/w24-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_warm_detailed_wool_felt_needle_felted_scene_of.png",
+    "path": "assets/scenes/w24-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_highly_detailed_colorful_cinematic_winter_land.png",
+    "path": "assets/maps/stage-map-w24.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "a_highly_detailed_illustrated_emblem_medal_badge.png",
+    "path": "assets/badges/w24.png",
+    "size": [
+      768,
+      720
+    ]
   }
 ]
