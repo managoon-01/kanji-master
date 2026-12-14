@@ -734,5 +734,45 @@
       1024,
       1024
     ]
+  },
+  {
+    "source": "image(20261213-144020).webp",
+    "path": "assets/review/review-room.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "image(6).png",
+    "path": "assets/review/note01.png",
+    "size": [
+      720,
+      960
+    ]
+  },
+  {
+    "source": "image(20261213-144959).webp",
+    "path": "assets/review/note02.png",
+    "size": [
+      720,
+      960
+    ]
+  },
+  {
+    "source": "エメラルド革装飾の二枚札ノート.png",
+    "path": "assets/review/note03.png",
+    "size": [
+      720,
+      960
+    ]
+  },
+  {
+    "source": "紫水晶の金装飾パズル帳.png",
+    "path": "assets/review/note04.png",
+    "size": [
+      720,
+      960
+    ]
   }
 ]
