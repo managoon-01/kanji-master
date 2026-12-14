@@ -774,5 +774,37 @@
       720,
       960
     ]
+  },
+  {
+    "source": "a_highly_detailed_realistic_digital_illustration.png",
+    "path": "assets/review/open-note01.png",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_highly_detailed_realistic_illustrated_open_book.png",
+    "path": "assets/review/open-note02.png",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_clean_high_detail_illustration_of_an_open_ornat.png",
+    "path": "assets/review/open-note03.png",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "a_highly_detailed_illustration_of_an_open_book_wit.png",
+    "path": "assets/review/open-note04.png",
+    "size": [
+      1448,
+      1086
+    ]
   }
 ]
