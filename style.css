@@ -172,3 +172,111 @@ body[data-size=large] .nb-page{font-size:21px}body[data-size=xl] .nb-page{font-s
 
 /* STEP 06: NOTE 01 mastery and progressive hints */
 .nb-hint-clue{display:block;margin-top:5px}.nb-mastered{background:#e7ead0;border:1px solid #a8b48a;border-radius:9px;color:#426544;padding:8px;max-width:100%;font-size:.9em}.nb-mastered p{margin:4px 0}.mastery-summary{background:#fff1d5;border:1px solid #b79a65;border-radius:12px;padding:14px;margin:12px 0;color:#60462b}.mastery-summary h2{margin:0 0 8px}.mastery-bar{display:flex;gap:2px;height:14px;border-radius:7px;overflow:hidden;background:#e7d7b6}.mastery-bar span{flex-basis:0}.mastery-level-1{background:#a36a66}.mastery-level-2{background:#bc9b59}.mastery-level-3{background:#91b699}.mastery-level-4{background:#427b58}.mastery-legend{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0}.mastery-legend span{padding:4px 8px;border-radius:6px;color:#fff;font-size:.85em}.mastery-legend .mastery-level-2,.mastery-legend .mastery-level-3{color:#392b1c}.mastery-summary details summary{cursor:pointer;font-weight:bold}.mastery-summary .tablewrap{max-width:100%;overflow:auto}
+/* STEP 07: blue and gold self-assessment flashcards. */
+.n2-mode summary{color:#28527c}.nb-spread .n2-flash{width:100%;min-height:220px;padding:16px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(145deg,#fffdf5,#f7e9c8);border:2px solid #ba9657;outline:1px solid #d6ba83;outline-offset:-7px;border-radius:12px;color:#28527c;box-shadow:0 5px 12px #48382028;overflow-wrap:anywhere}.n2-side{color:#8b6b3e;font-size:.75em}.n2-main{font-size:clamp(25px,4vw,54px);font-weight:bold;line-height:1.35;max-width:100%;white-space:normal}.n2-target{border-bottom:3px solid #ba9657}.n2-large{font-size:clamp(54px,8vw,88px)}.n2-context{font-size:clamp(14px,1.6vw,20px);line-height:1.6;color:#765333;max-width:100%}.n2-ratings button{flex:1;min-width:0}.n2-ratings .n2-again{background:#ead4a8;font-weight:bold}.n2-result{background:#fff8e9;border:1px solid #bca16d;border-radius:9px;padding:8px;width:100%}.n2-known-result{background:#e2ead6;color:#416e56}.n2-again-result{background:#ead9b5}.n2-history progress{width:min(100%,420px);accent-color:#28527c}.n2-history{border-color:#7899b5}.n2-history .tablewrap{overflow:auto}body[data-animation=on] .n2-turn{animation:n2flip .24s ease-out}@keyframes n2flip{from{transform:perspective(700px) rotateY(-75deg);opacity:.45}to{transform:none;opacity:1}}body[data-size=large] .n2-main{font-size:clamp(32px,5vw,65px)}body[data-size=xl] .n2-main{font-size:clamp(40px,6vw,77px)}body[data-size=large] .n2-context{font-size:21px}body[data-size=xl] .n2-context{font-size:24px}@media(max-width:700px),(max-height:520px){.nb-spread .n2-flash{min-height:180px;padding:12px;gap:8px}.n2-main{font-size:clamp(24px,7vw,44px)}.n2-large{font-size:64px}}
+
+/* STEP 07 Rev.01: stable review room and stable flashcard footprint. */
+body.reviewroom{--review-nav-h:80px;justify-content:flex-start;overflow-anchor:none}
+body.reviewroom #app{margin:0 auto}
+.reviewscene,.reviewdetail{min-height:calc(100dvh - var(--review-nav-h));background-position:center top;background-size:max(100%,calc((100dvh - var(--review-nav-h))*1.333333)) auto;background-repeat:no-repeat;background-color:#39281e;overflow:clip}
+.reviewnav{height:var(--review-nav-h);grid-template-rows:minmax(0,1fr)}
+.reviewnav .mapnavbutton{min-height:0}
+.reviewnav .mapnavbutton img{width:clamp(24px,4vw,36px)}
+/* Only the book opens; no translation/scale of the room, HUD or nav. */
+body[data-animation=on] .reviewopen{animation:reviewBookOnlyOpen .28s ease-out both;transform-origin:center center}
+@keyframes reviewBookOnlyOpen{from{opacity:.35;transform:perspective(1000px) rotateY(-24deg)}to{opacity:1;transform:none}}
+@media(min-width:701px) and (min-height:521px){.nb-spread{padding:clamp(28px,7vh,68px) 10% clamp(45px,11vh,106px);min-height:min(64vw,620px,calc(100dvh - var(--review-nav-h) - 85px))}}
+.n2-question .nb-page{gap:6px}
+.nb-spread.n2-question .n2-flash{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto;align-items:stretch;justify-content:stretch;min-height:190px;padding:12px 10px;gap:0}
+.n2-face{grid-area:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.n2-face.n2-concealed,.n2-question .nb-hint.n2-concealed{visibility:hidden;pointer-events:none}
+.n2-question .n2-ratings[hidden],.n2-question .n2-controls button[hidden]{display:flex!important;visibility:hidden;pointer-events:none}
+.n2-question .n2-controls button{flex:1;min-width:0}
+.n2-question .n2-main{font-size:clamp(23px,3.5vw,46px);line-height:1.25}
+.n2-question .n2-large{font-size:clamp(44px,6vw,70px)}
+.n2-question .n2-context{font-size:clamp(14px,1.55vw,18px);line-height:1.4}
+.n2-question .nb-feedback{font-size:.8em;min-height:2.7em;line-height:1.35}
+body[data-size=large] .n2-question .n2-main{font-size:clamp(29px,4.1vw,55px)}
+body[data-size=xl] .n2-question .n2-main{font-size:clamp(34px,4.8vw,64px)}
+body[data-size=large] .n2-question .n2-context{font-size:20px}
+body[data-size=xl] .n2-question .n2-context{font-size:22px}
+@media(max-width:700px) and (orientation:portrait){body.reviewroom{--review-nav-h:68px}.reviewnav .mapnavbutton img{width:26px}.n2-question .nb-page{padding:7px 8px;gap:4px}.n2-question .nb-left h2{font-size:18px}.n2-question .nb-left .nb-clue{font-size:16px;line-height:1.3}.n2-question .nb-left .nb-desc{font-size:13px;line-height:1.25}.n2-question .nb-left .reviewdetailnumber{display:none}.n2-question .nb-left .nb-elapsed{font-size:12px}.n2-question .nb-feedback{min-height:2.7em}.n2-question .n2-main{font-size:clamp(24px,6vw,38px)}.n2-question .n2-large{font-size:50px}.nb-spread.n2-question .n2-flash{min-height:155px;padding:10px 8px}.n2-question .n2-context{font-size:14px}.n2-question .nb-left .nb-options button{min-height:40px}}
+@media(max-height:520px) and (orientation:landscape){body.reviewroom{--review-nav-h:50px}.reviewnav .mapnavbutton img{width:22px}.nb-spread.n2-question{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:5px;gap:5px}.n2-question .nb-page{padding:5px;gap:3px;justify-content:center}.n2-question .nb-left h2{font-size:18px}.n2-question .nb-desc,.n2-question .nb-elapsed,.n2-question .nb-feedback{font-size:12px;line-height:1.2}.n2-question .nb-clue{font-size:15px;line-height:1.25}.n2-question .reviewdetailnumber{display:none}.nb-spread.n2-question .n2-flash{min-height:140px;padding:8px;}.n2-question .n2-face{gap:3px}.n2-question .n2-main{font-size:clamp(20px,3.1vw,32px)}.n2-question .n2-large{font-size:43px}.n2-question .n2-context{font-size:13px;line-height:1.25}.n2-question button:not(.n2-flash){min-height:38px;padding:4px 6px}.n2-question .nb-hint{font-size:12px;padding:3px}}
+@media(min-width:701px) and (min-height:521px){.nb-spread{min-height:min(64vw,620px,calc(100dvh - var(--review-nav-h) - 100px))}}
+@media(max-width:700px) and (orientation:portrait) and (max-height:650px){.nb-spread.n2-question{padding:5px;gap:4px}.n2-question .nb-left{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3px;padding:5px;align-items:center}.n2-question .nb-left h2{grid-column:1/-1;font-size:16px}.n2-question .nb-left>.nb-desc{display:none}.n2-question .nb-left .nb-progress,.n2-question .nb-left .nb-elapsed{font-size:12px}.n2-question .nb-left progress{grid-column:1/-1;height:7px;width:100%}.n2-question .nb-left .nb-clue,.n2-question .nb-left .nb-hint,.n2-question .nb-left .n2-controls,.n2-question .nb-left .nb-feedback{grid-column:1/-1}.n2-question .nb-left .nb-clue{font-size:14px}.n2-question .nb-left .nb-feedback{font-size:12px;min-height:1.35em}.n2-question .nb-left .nb-options button{min-height:36px;padding:3px;font-size:14px}.n2-question .nb-right{padding:5px;gap:4px}.nb-spread.n2-question .n2-flash{min-height:135px;padding:8px 6px}.n2-question .n2-face{gap:3px}.n2-question .n2-context{font-size:13px;line-height:1.25}.n2-question .n2-main{font-size:23px;line-height:1.2}.n2-question .n2-large{font-size:44px}.n2-question .n2-ratings button{min-height:40px;padding:4px;font-size:15px}}
+/* Keep the room and navigation stationary even when a small display needs to scroll its contents. */
+.reviewscene,.reviewdetail{height:calc(100dvh - var(--review-nav-h));overflow-x:hidden;overflow-y:auto;scrollbar-gutter:stable}
+.reviewscene>.reviewhud,.reviewscene>.nb-spread,.reviewscene>.reviewprompt,.reviewscene>.reviewlegacy{flex-shrink:0}
+@media(max-width:700px) and (orientation:portrait) and (max-height:650px){.reviewscene:has(.n2-question){padding:4px 6px;gap:3px}.n2-question .nb-left{gap:2px}.n2-question .nb-right{gap:3px}.n2-question .nb-left .nb-clue{line-height:1.15}}
+@media(min-width:701px) and (min-height:521px){.n2-question:has(.nb-art[src]) .nb-page{background:transparent;box-shadow:none}}
+
+/* STEP 07 Rev.02: fixed 16:9 room, centered 4:3 panel, independent reading controls. */
+.reviewscene,.reviewdetail{background-size:cover;background-position:center center;scrollbar-gutter:auto}
+.nb-card-unit{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0;max-width:100%}
+.nb-spread .nb-speaker{display:inline-grid;place-items:center;flex:none;min-width:38px;min-height:38px;width:38px;height:38px;padding:4px;background:transparent;border:1px solid #c8af7e;border-radius:50%;box-shadow:none}
+.nb-speaker .operationicon{width:26px;height:26px;object-fit:contain;margin:0}
+.nb-meaning-options{gap:8px;align-items:start}.nb-meaning-options .nb-card{touch-action:manipulation;cursor:pointer;min-height:58px;font-size:clamp(20px,2.4vw,32px);padding:7px 9px}
+.nb-meaning-question .nb-right{gap:12px}.nb-meaning-question .nb-clue{font-size:clamp(18px,2vw,26px);line-height:1.65}.nb-question .nb-feedback:empty{min-height:0}.nb-question .nb-feedback{font-size:.85em}
+.n2-speech-row{display:flex;justify-content:center;min-height:38px;width:100%;flex-shrink:0}.n2-question .n2-speech-row .nb-speaker{flex:none}
+@media(min-width:701px) and (min-height:521px){
+ body.reviewroom #app{width:min(100%,1200px,calc((100dvh - var(--review-nav-h))*16/9))}
+ .reviewscene,.reviewdetail{height:auto;min-height:0;aspect-ratio:16/9;container-type:size;overflow:hidden;padding:8px 12px;gap:4px}
+ .reviewscene>.reviewhud{position:relative;z-index:2;flex:0 0 44px;min-height:44px}.reviewhud h1{font-size:clamp(16px,2vw,24px)}
+ .reviewscene>.nb-spread{width:min(100%,calc((100cqh - 52px)*4/3));aspect-ratio:4/3;height:auto;min-height:0;margin:auto;flex:0 0 auto;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:4%;padding:5.5cqh 10cqh 9cqh;align-items:stretch;overflow:hidden}
+ .nb-spread .nb-page{background:transparent;box-shadow:none;padding:5px 7px;gap:7px;overflow:auto;min-height:0;justify-content:safe center;scrollbar-width:thin;scrollbar-color:#bca16d transparent}
+ .nb-page>*{flex-shrink:0;max-width:100%}.nb-page h2{font-size:clamp(18px,2.05vw,28px)}.nb-page .reviewdetailnumber{font-size:12px}.nb-page .nb-desc{font-size:clamp(13px,1.45vw,17px)}.nb-page .nb-elapsed{font-size:12px}.nb-page .nb-progress{font-size:16px}.nb-page progress{height:8px}
+ .nb-spread button{min-height:38px;padding:6px 9px;font-size:clamp(13px,1.45vw,17px)}.nb-spread .nb-frame{min-height:28px;min-width:28px;padding:0;font-size:13px}.nb-spread .nb-card{font-size:clamp(22px,2.4vw,32px)}
+ .nb-spread .nb-picture{max-height:52%;width:100%;aspect-ratio:4/3;flex-shrink:1}.nb-picture img{height:100%;object-fit:fill}
+ .nb-spread.n2-question .n2-flash{min-height:170px;gap:0;padding:9px}.n2-question .n2-main{font-size:clamp(22px,3vw,40px)}.n2-question .n2-context{font-size:clamp(13px,1.3vw,17px)}.n2-question .nb-page{gap:5px}.n2-question .n2-large{font-size:clamp(40px,5vw,60px)}.n2-question .nb-feedback{min-height:2.7em}
+ .nb-spread:has(.nb-details[open]){min-height:0}.nb-details{padding:4px}.nb-details .nb-field{margin-top:3px}.nb-details summary{min-height:24px}
+}
+@media(max-width:700px) and (orientation:portrait),(max-height:520px){.reviewscene,.reviewdetail{background-size:cover;background-position:center center}.nb-spread{width:100%}.nb-meaning-options{gap:5px}.nb-spread .nb-meaning-options .nb-card{font-size:22px;min-height:44px;padding:5px 8px}.nb-spread .nb-speaker{min-width:32px;min-height:32px;width:32px;height:32px;padding:3px}.nb-speaker .operationicon{width:23px;height:23px}.n2-speech-row{min-height:32px}.n2-question .nb-page{gap:3px}}
+@media(max-height:520px) and (orientation:landscape){.nb-spread .nb-page{min-width:0}.nb-spread.nb-question{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5px;padding:5px}.nb-spread .nb-picture{max-width:240px}.nb-meaning-question .nb-clue{font-size:17px}.nb-meaning-question .nb-right{gap:5px}}
+
+@media(min-width:701px) and (min-height:521px){.nb-meaning-options{gap:5px}.nb-spread .nb-meaning-options .nb-card{font-size:clamp(19px,2.1vw,28px);padding:6px 7px}.nb-spread .nb-page .nb-clue{overflow-wrap:anywhere;max-width:100%}.nb-spread.n2-question .n2-flash{min-height:160px}.nb-spread .n2-ratings button{padding:5px 6px}}
+
+/* STEP 07 Rev.03: shared full-canvas open book, same 16:9 canvas as adventure/home. */
+.review-fullbook{background-color:#f5e5bf;border-color:#a68043}
+.review-fullbook::before{display:none}
+.review-fullbook .nb-spread{--note-color:#785330;background-color:#f5e5bf;filter:none;box-shadow:none}
+.review-fullbook .nb-page h2,.review-fullbook .nb-amount{color:#785330}
+@media (min-width:701px) and (min-height:521px){
+ body.reviewroom #app{width:min(100%,calc((100dvh - 88px)*1.777));max-width:none}
+ .reviewscene,.reviewdetail{width:100%;aspect-ratio:16/9;border:0;border-radius:0;min-height:0;height:auto;container-type:size;padding:1.5cqw 2cqw;gap:4px}
+ .reviewscene:not(.review-fullbook) .reviewhud{flex:0 0 auto}
+ .reviewscene:not(.review-fullbook) .reviewbooks{align-items:center;align-content:center;min-height:0;padding-top:0}
+ .reviewscene:not(.review-fullbook) .reviewcover{width:min(88%,calc(53cqh * .75));max-width:100%}
+ .review-fullbook{padding:0;gap:0;isolation:isolate;background-image:none!important}
+ .review-fullbook>.reviewhud{position:absolute;inset:1.7% 3% auto;width:auto;z-index:2;min-height:0;pointer-events:none}
+ .review-fullbook>.reviewhud button{pointer-events:auto}
+ .review-fullbook>.reviewhud h1{font-size:clamp(16px,1.8cqw,28px);box-shadow:none}
+ .review-fullbook>.nb-spread{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:16/9;min-height:0;max-width:none;margin:0;padding:9% 5% 4%;gap:5%;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);border:0;border-radius:0;overflow:hidden;align-items:stretch}
+ .review-fullbook .nb-art{object-fit:fill;display:block}
+ .review-fullbook .nb-page{background:transparent;box-shadow:none;min-height:0;padding:0 2%;gap:clamp(6px,1.15cqh,12px);overflow:auto;justify-content:safe center}
+ .review-fullbook .nb-page h2{font-size:clamp(20px,2.45cqw,40px)}
+ .review-fullbook .nb-page .nb-desc{font-size:clamp(15px,1.5cqw,24px)}
+ .review-fullbook .nb-page .nb-clue{font-size:clamp(20px,2.25cqw,34px);line-height:1.55}
+ .review-fullbook .nb-page .nb-progress{font-size:clamp(16px,1.65cqw,25px)}
+ .review-fullbook .nb-page .nb-elapsed{font-size:clamp(12px,1.2cqw,18px)}
+ .review-fullbook .nb-page button:not(.nb-card):not(.nb-frame):not(.n2-flash):not(.nb-speaker){font-size:clamp(15px,1.45cqw,22px);min-height:42px}
+ .review-fullbook .nb-spread .nb-card{font-size:clamp(24px,3cqw,44px);min-height:64px}
+ .review-fullbook .nb-picture{max-height:57%;width:auto;max-width:100%}
+ .review-fullbook .nb-spread.n2-question .n2-flash{min-height:clamp(160px,35cqh,360px)}
+ .review-fullbook .n2-question .n2-main{font-size:clamp(26px,3.5cqw,56px)}
+ .review-fullbook .n2-question .n2-large{font-size:clamp(48px,6cqw,90px)}
+ .review-fullbook .n2-question .n2-context{font-size:clamp(14px,1.5cqw,23px)}
+ body[data-size=large] .review-fullbook .nb-page .nb-clue{font-size:clamp(24px,2.7cqw,40px)}
+ body[data-size=xl] .review-fullbook .nb-page .nb-clue{font-size:clamp(28px,3cqw,46px)}
+ body[data-size=large] .review-fullbook .nb-spread .nb-card{font-size:clamp(28px,3.3cqw,50px)}
+ body[data-size=xl] .review-fullbook .nb-spread .nb-card{font-size:clamp(32px,3.6cqw,55px)}
+ body[data-size=large] .review-fullbook .n2-question .n2-main{font-size:clamp(32px,4cqw,66px)}
+ body[data-size=xl] .review-fullbook .n2-question .n2-main{font-size:clamp(40px,5cqw,80px)}
+ body[data-size=large] .review-fullbook .n2-question .n2-context{font-size:clamp(18px,1.8cqw,27px)}
+ body[data-size=xl] .review-fullbook .n2-question .n2-context{font-size:clamp(22px,2cqw,30px)}
+}
+/* Short landscape and portrait: common paper style, readable layout, no stretching. */
+@media(max-width:700px) and (orientation:portrait),(max-height:520px){
+ body.reviewroom #app{width:100%;max-width:none}
+ .review-fullbook .nb-spread{background-color:#f5e5bf;border-color:#b99a65}
+ .review-fullbook{background-image:none!important}
+}
