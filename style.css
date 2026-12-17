@@ -524,3 +524,85 @@ body.learning[data-size=xl] #app .cardtray .traycard{font-size:clamp(20px,4.4vw,
 .learning .matchcard:has(small.ruby:not([hidden])) .fit-word{font-size:min(1em,calc(92cqw / var(--glyphs,1)),60cqh)}
 .learning .matchcard small.ruby{font-size:min(.48em,calc(92cqw / var(--glyphs,1)),24cqh)}
 /* On older browsers without container units the runtime measurement also fits the text. */
+
+/* STEP 03-06: separate royal presentation, scoped to award screens only. */
+body.master-title-view{min-height:100dvh;background:#14263d;color:#fff3d0;display:grid;place-items:center}
+body.master-title-view>header{display:none}
+body.master-title-view>#app{width:min(100%,calc(100dvh * 16/9));max-width:1440px;padding:0;margin:auto}
+body.master-title-view #save-warning:not([hidden]){position:fixed;top:0;z-index:5;background:#fff6da;color:#713800;margin:0;padding:8px}
+.mt-stage{position:relative;isolation:isolate;aspect-ratio:16/9;min-height:0;container-type:size;background:radial-gradient(ellipse at 50% 48%,#324c69 0%,#1e354e 42%,#101b2d 100%);border:2px solid #bd9856;box-shadow:inset 0 0 0 6px #091728,inset 0 0 0 8px #a47d43;overflow:hidden}
+.mt-inner{position:absolute;inset:3.5% 3.5% 3%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.4cqh;min-height:0}
+.mt-inner h1{font-size:clamp(20px,4.8cqw,66px);color:#ffe3a1;letter-spacing:.04em;text-shadow:0 2px 4px #0008;margin:0;line-height:1.2}
+.mt-sub{font-size:clamp(12px,2.35cqw,30px);margin:0;line-height:1.3;color:#fff4d7}
+.mt-achievement{font-size:clamp(13px,2.55cqw,34px);font-weight:bold;color:#ffdfa1;margin:0;line-height:1.25}
+.mt-areas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.2cqw;width:96%;align-items:center;margin:1.5cqh 0}
+.mt-area{display:flex;flex-direction:column;align-items:center;gap:.5cqh;min-width:0;font-size:clamp(10px,2cqw,25px);background:linear-gradient(#ffffff09, #ffffff03);border:1px solid #a6844e88;border-radius:10px;padding:1cqh .3cqw}
+.mt-area small{color:#f8d488;font-size:.68em}
+.mt-globe{display:block;width:100%;height:31cqh;object-fit:contain;filter:drop-shadow(0 5px 7px #0008)}
+.mt-actions{display:flex;justify-content:center;align-items:center;gap:1.4cqw;width:100%;flex:none;margin-top:1cqh}
+.mt-actions button{min-height:44px;font-weight:bold;color:#291706;border:1px solid #c7a05d;border-radius:8px;line-height:1.2;font-size:clamp(13px,2.1cqw,27px);padding:1cqh 2.6cqw;background:linear-gradient(135deg,#ffe9b1,#cda35e);box-shadow:0 2px 6px #0005;white-space:nowrap}
+.mt-actions .mt-later{background:transparent;color:#f8e7bd;border-color:#bc9b65;box-shadow:none;font-size:clamp(12px,1.5cqw,20px)}
+.mt-actions button:not(:disabled):hover{border-color:#fff4ca}
+.mt-emblem-art{position:relative;flex:none;height:52cqh;width: min(65cqw,78cqh);display:grid;place-items:center;background:radial-gradient(ellipse,#fffae8 0%,#f2dbac 65%,#c99d66 100%);border:1px solid #eac777;border-radius:10px;box-shadow:0 0 5cqh #f2ce7780,inset 0 0 1.7cqh #ad77364d;overflow:hidden;animation:mt-emblem-arrive 1s ease-out both}
+.mt-emblem-art img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+@keyframes mt-emblem-arrive{from{opacity:.1;scale:.93;box-shadow:0 0 1cqh #f2ce7720}to{opacity:1;scale:1;box-shadow:0 0 5cqh #f2ce7780,inset 0 0 1.7cqh #ad77364d}}
+.mt-certificate .mt-inner{gap:1cqh;inset:1.8% 3.5%}
+.mt-certificate article.mt-certificate{width:min(94%,calc(85cqh * 1.5));flex:none;aspect-ratio:3/2;position:relative;container-type:inline-size;color:#452810;isolation:isolate;box-shadow:0 3px 14px #0008;text-align:center;animation:mt-paper-in .6s ease-out both}
+.mt-certificate-bg{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:contain;z-index:-1}
+/* Keep all writing inside the clear parchment above the castle. */
+.mt-certificate-copy{position:absolute;inset:21.5% 15% 32%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.32cqw;line-height:1.25;font-weight:bold;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.mt-certificate-copy>*,.mt-cert-body>div{flex:none;white-space:nowrap}
+.mt-cert-label{font-size:2.9cqw;letter-spacing:.2em;line-height:1.1}
+.mt-cert-title{font-size:5.3cqw;color:#7b451a;line-height:1.12;letter-spacing:.025em}
+.mt-cert-body{font-size:2.1cqw;line-height:1.24;letter-spacing:.02em}
+.mt-cert-total{font-size:1.8cqw;color:#643d20}
+.mt-cert-date{font-size:1.8cqw;margin-top:.1cqw}
+.mt-cert-seal{position:absolute;left:75%;top:59.5%;width:5.8%;aspect-ratio:1;border:2px solid #9e3f2e;color:#9e3f2e;border-radius:50%;display:grid;place-items:center;font-size:3.1cqw;font-weight:bold;opacity:.9;line-height:1}
+@keyframes mt-paper-in{from{opacity:.2;scale:.97}to{opacity:1;scale:1}}
+@media(max-width:700px) and (orientation:portrait){
+ body.master-title-view>#app{width:100%}
+ .mt-stage{aspect-ratio:auto;min-height:min(85dvh,620px);container-type:inline-size;display:flex;align-items:center}
+ .mt-inner,.mt-certificate .mt-inner{position:relative;inset:auto;width:100%;padding:20px 10px;gap:14px}
+ .mt-inner h1{font-size:clamp(25px,6.5vw,40px)}
+ .mt-areas{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .mt-area{padding:5px;font-size:15px;gap:2px}
+ .mt-globe{height:clamp(62px,23vw,120px)}
+ .mt-emblem-art{width:94%;height:auto;aspect-ratio:3/2}
+ .mt-emblem-art img{position:absolute;inset:0}
+ .mt-certificate article.mt-certificate{width:100%}
+ .mt-actions{margin-top:8px}
+ .mt-actions button{padding:9px 14px;font-size:15px}
+ .mt-sub,.mt-achievement{font-size:18px}
+}
+@media(max-height:440px) and (orientation:landscape){
+ .mt-actions button{min-height:32px;padding:2px 10px}
+}
+@media(prefers-reduced-motion:reduce){.mt-emblem-art,.mt-certificate article.mt-certificate{animation:none}}
+
+/* STEP 03-07: framed certificate hung above the chest; original house and frame artwork stay unchanged. */
+.room-house .mt-house-display{position:absolute;left:59.6%;top:20.8%;width:18.1%;aspect-ratio:1535/1024;z-index:2;isolation:isolate}
+.mt-house-frame{position:absolute;inset:0;pointer-events:none;filter:drop-shadow(0 .24cqw .18cqw #3e200f65)}
+.mt-house-mat{position:absolute;inset:14.1% 6.5% 13.5% 6.6%;background:#e2c794}
+.mt-house-frame article.mt-certificate{position:absolute;left:15.2%;top:15.2%;width:69.6%;aspect-ratio:3/2;container-type:inline-size;color:#452810;text-align:center;isolation:isolate;line-height:1.25}
+.mt-house-frame-art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:2;user-select:none;-webkit-user-drag:none}
+.room-house .mt-house-frame-hit{position:absolute;inset:0;z-index:3;width:100%;height:100%;min-height:44px;min-width:44px;padding:0;background:transparent;border:0;border-radius:4px;box-shadow:none;touch-action:manipulation}
+.room-house .mt-house-frame-hit:focus-visible{outline:3px solid #ffdd74;outline-offset:2px}
+.room-house .mt-house-frame-hit:active{background:#ffdf8a26}
+/* Show the paper itself as large as possible, rather than shrinking it inside the display frame. */
+.mt-house-viewer{box-sizing:border-box;margin:auto;width:min(96vw,calc((100dvh - 76px)*1.5),1280px);max-width:96vw;max-height:98dvh;border:0;padding:0;background:transparent;color:#fff4da;overflow:visible;outline:0}
+.mt-house-viewer[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.mt-house-viewer::backdrop{background:rgba(22,17,12,.86)}
+.mt-house-viewer article.mt-certificate{position:relative;flex:none;width:100%;aspect-ratio:3/2;isolation:isolate;container-type:inline-size;box-shadow:0 5px 26px #0009;color:#452810;text-align:center}
+.mt-house-viewer .mt-house-viewer-close{min-height:44px;flex:none;border:1px solid #bd9759;border-radius:8px;background:linear-gradient(#fff0cd,#e2ba78);color:#442b13;font-weight:bold;font-size:clamp(15px,2vw,22px);padding:5px 25px;box-shadow:0 2px 6px #0006;touch-action:manipulation}
+.mt-house-viewer .mt-house-viewer-close:focus-visible{outline:3px solid #ffdd74;outline-offset:3px}
+@media(max-height:360px) and (orientation:landscape){.mt-house-viewer{width:min(96vw,calc((100dvh - 56px)*1.5))}.mt-house-viewer[open]{gap:4px}.mt-house-viewer .mt-house-viewer-close{min-height:40px;padding:4px 18px}}
+
+/* STEP 03 Rev.01: size the adventure tray independently of tiny initial scene frames. */
+.learning #app .cardtray{--cw:clamp(60px,min(10.8vw,14.4vh),120px);--ch:clamp(40px,min(7.2vw,9.6vh),79px)}
+.learning #app .cardtray .traycard{font-size:clamp(20px,4.4vw,44px);padding:3px;font-weight:700}
+/* The JS fit is based on final card dimensions; these units provide a pre-fit fallback. */
+.learning #app .cardtray .traycard .fit-word{font-size:min(1em,calc(95cqw / var(--glyphs,1)),84cqh)}
+.learning #app .cardtray .traycard:has(small.ruby:not([hidden])) .fit-word{font-size:min(1em,calc(95cqw / var(--glyphs,1)),62cqh)}
+.learning .matchboard:not(.show-reading) .cluetext rt{display:none}
+.globe-award button.globe-world-button{color:#302313;background:#fff3d5;border-color:#d4b778;box-shadow:0 2px 5px #0006;font-weight:700}
+.globe-award button.globe-world-button:hover,.globe-award button.globe-world-button:focus-visible{color:#302313;background:#ffe0a1;border-color:#f2cb79}
