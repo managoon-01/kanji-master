@@ -117,9 +117,7 @@ body.stagemap:has(.stagecanvas.w05) #app{width:min(100%,calc((100dvh - 88px)*1.3
 .room-medals .unearned .medalribbon{--ribbon:#aeb0b4;background:linear-gradient(#e6e7e9,#b9bbc0);border-color:#85878c;color:#383a40;filter:none;opacity:1}
 .room-medals .unearned .medalribbon:before,.room-medals .unearned .medalribbon:after{background:linear-gradient(#d7d9dd,#92959b)}
 
-/* WORLD 08: preserve approved compact frame dimensions */
-.learning #app.shopping-learning{--card-w:var(--shopping-w,48px);--card-h:var(--shopping-h,32px)}
-.learning #app.shopping-learning .matchcard{font-size:clamp(9px,2.5cqw,24px);padding:1px}
+/* WORLD 15 Rev.02: all adventure answer frames use the common natural/life dimensions. */
 
 /* World overview only: one medal counter per area, no overlapping badges. */
 .mapentry .area-medal-count{display:flex;align-items:center;justify-content:center;gap:5px;font-size:.72em;line-height:1.1;color:inherit}
@@ -603,7 +601,7 @@ body.master-title-view #save-warning:not([hidden]){position:fixed;top:0;z-index:
 /* The JS fit is based on final card dimensions; these units provide a pre-fit fallback. */
 .learning #app .cardtray .traycard .fit-word{font-size:min(1em,calc(95cqw / var(--glyphs,1)),84cqh)}
 .learning #app .cardtray .traycard:has(small.ruby:not([hidden])) .fit-word{font-size:min(1em,calc(95cqw / var(--glyphs,1)),62cqh)}
-.learning .matchboard:not(.show-reading) .cluetext rt{display:none}
+/* Meaning prompts always retain their ruby, independent of card reading settings. */
 .globe-award button.globe-world-button{color:#302313;background:#fff3d5;border-color:#d4b778;box-shadow:0 2px 5px #0006;font-weight:700}
 .globe-award button.globe-world-button:hover,.globe-award button.globe-world-button:focus-visible{color:#302313;background:#ffe0a1;border-color:#f2cb79}
 
@@ -674,4 +672,20 @@ body.master-title-view #save-warning:not([hidden]){position:fixed;top:0;z-index:
   .room-medals .reward-detail-info h1{font-size:4.4cqw}
   .room-medals .reward-detail-number,.room-medals .reward-detail-condition,.room-medals .reward-detail-progress{font-size:clamp(9px,2cqw,13px)}
   .room-medals .reward-detail-status,.room-medals .reward-detail-close{font-size:clamp(10px,2.5cqw,15px)}
+}
+
+
+/* WORLD 15 Rev.02 — shared answer frames and flexible meaning rows. */
+.learning .matchboard .matchcard{width:var(--card-w);height:var(--card-h);max-height:none;flex-shrink:0}
+.learning .meaningarea{display:flex;flex-direction:column;gap:5px;overflow-y:auto;min-height:0}
+.learning .meaningarea h3{flex:0 0 auto}
+.learning .meaningrow{display:grid;grid-template-columns:minmax(0,1fr) var(--card-w);align-items:center;gap:8px;flex:1 0 auto;min-height:var(--card-h);padding:3px 2px}
+.learning .meaningrow .cluetext{min-width:0;font-size:clamp(15px,1.8vw,24px);line-height:1.6;overflow-wrap:anywhere;white-space:normal}
+.learning .meaningrow .meaningframe{justify-self:end;align-self:center}
+@media(max-width:650px) and (orientation:portrait), (max-height:420px){
+ .learning .matchboard{height:auto;container-type:inline-size}
+ .learning .picture,.learning .withmeanings .picture,.learning .picture.wide-scene,.learning .withmeanings .picture.wide-scene{width:100%;height:auto}
+ .learning .meaningarea{height:auto;max-height:none;overflow:visible;flex:none}
+ .learning .meaningrow{flex:0 0 auto}
+ .learning .meaningrow .cluetext{font-size:clamp(16px,3.4vw,22px)}
 }

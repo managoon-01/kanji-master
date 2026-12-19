@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world14_integration_candidate",
+  "status": "world15_integration_candidate",
   "stages": [
     {
       "id": "w01-01",
@@ -11542,6 +11542,887 @@
             "夢",
             "力",
             "福"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w11-01",
+      "title": "川から流れてきた桃",
+      "image": "assets/scenes/w11-01.webp",
+      "targets": [
+        {
+          "wordId": "u5ddd-川",
+          "word": "川",
+          "reading": "かわ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.741,
+              "y": 0.825,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.741,
+            "y": 0.825,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.78,
+            "y": 0.86
+          }
+        },
+        {
+          "wordId": "u5973-女の人",
+          "word": "女の人",
+          "reading": "おんなのひと",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.761,
+              "y": 0.455,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.761,
+            "y": 0.455,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.8,
+            "y": 0.49
+          }
+        },
+        {
+          "wordId": "u6751-村",
+          "word": "村",
+          "reading": "むら",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.201,
+              "y": 0.265,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.201,
+            "y": 0.265,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.24,
+            "y": 0.3
+          }
+        },
+        {
+          "wordId": "u4e0a-上流",
+          "word": "上流",
+          "reading": "じょうりゅう",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "川の水が流れてくる方。",
+          "clueRuby": "川[かわ]の水[みず]が流[なが]れてくる方[ほう]。",
+          "choices": [
+            "下流",
+            "上流",
+            "川原"
+          ]
+        },
+        {
+          "wordId": "u4e0b-下流",
+          "word": "下流",
+          "reading": "かりゅう",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "川の水が流れていく方。",
+          "clueRuby": "川[かわ]の水[みず]が流[なが]れていく方[ほう]。",
+          "choices": [
+            "下流",
+            "上流",
+            "川原"
+          ]
+        },
+        {
+          "wordId": "u663c-昼",
+          "word": "昼",
+          "reading": "ひる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "朝と夜の間の、明るい時間。",
+          "clueRuby": "朝[あさ]と夜[よる]の間[あいだ]の、明[あか]るい時間[じかん]。",
+          "choices": [
+            "夜",
+            "朝",
+            "昼"
+          ]
+        },
+        {
+          "wordId": "u6765-来る",
+          "word": "来る",
+          "reading": "くる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "こちらに向かって近づくこと。",
+          "clueRuby": "こちらに向[む]かって近[ちか]づくこと。",
+          "choices": [
+            "行く",
+            "来る",
+            "帰る"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w11-02",
+      "title": "桃太郎の誕生",
+      "image": "assets/scenes/w11-02.webp",
+      "targets": [
+        {
+          "wordId": "u7537-男の子",
+          "word": "男の子",
+          "reading": "おとこのこ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.281,
+              "y": 0.605,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.281,
+            "y": 0.605,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.32,
+            "y": 0.64
+          }
+        },
+        {
+          "wordId": "u5927-大きい",
+          "word": "大きい",
+          "reading": "おおきい",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.481,
+              "y": 0.755,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.481,
+            "y": 0.755,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.52,
+            "y": 0.79
+          }
+        },
+        {
+          "wordId": "u982d-頭",
+          "word": "頭",
+          "reading": "あたま",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.681,
+              "y": 0.345,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.681,
+            "y": 0.345,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.72,
+            "y": 0.38
+          }
+        },
+        {
+          "wordId": "u751f-生まれる",
+          "word": "生まれる",
+          "reading": "うまれる",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "新しい命がこの世に出てくること。",
+          "clueRuby": "新[あたら]しい命[いのち]がこの世[よ]に出[で]てくること。",
+          "choices": [
+            "育つ",
+            "生まれる",
+            "起きる"
+          ]
+        },
+        {
+          "wordId": "u5143-元気",
+          "word": "元気",
+          "reading": "げんき",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "体の調子がよく、いきいきしていること。",
+          "clueRuby": "体[からだ]の調子[ちょうし]がよく、いきいきしていること。",
+          "choices": [
+            "本気",
+            "天気",
+            "元気"
+          ]
+        },
+        {
+          "wordId": "u5fc3-心",
+          "word": "心",
+          "reading": "こころ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "うれしいと感じたり、何かを考えたりするところ。",
+          "clueRuby": "うれしいと感[かん]じたり、何[なに]かを考[かんが]えたりするところ。",
+          "choices": [
+            "心",
+            "体",
+            "頭"
+          ]
+        },
+        {
+          "wordId": "u601d-思う",
+          "word": "思う",
+          "reading": "おもう",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "心の中で何かを考えたり、感じたりすること。",
+          "clueRuby": "心[こころ]の中[なか]で何[なに]かを考[かんが]えたり、感[かん]じたりすること。",
+          "choices": [
+            "話す",
+            "聞く",
+            "思う"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w11-03",
+      "title": "旅立ちの日",
+      "image": "assets/scenes/w11-03.webp",
+      "targets": [
+        {
+          "wordId": "u5200-刀",
+          "word": "刀",
+          "reading": "かたな",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.611,
+              "y": 0.595,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.611,
+            "y": 0.595,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.65,
+            "y": 0.63
+          }
+        },
+        {
+          "wordId": "u9053-道",
+          "word": "道",
+          "reading": "みち",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.781,
+              "y": 0.755,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.781,
+            "y": 0.755,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.82,
+            "y": 0.79
+          }
+        },
+        {
+          "wordId": "u5bb6-家",
+          "word": "家",
+          "reading": "いえ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.181,
+              "y": 0.195,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.181,
+            "y": 0.195,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.22,
+            "y": 0.23
+          }
+        },
+        {
+          "wordId": "u65c5-旅",
+          "word": "旅",
+          "reading": "たび",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "いつもくらしている場所をはなれ、遠くへ出かけること。",
+          "clueRuby": "いつもくらしている場所[ばしょ]をはなれ、遠[とお]くへ出[で]かけること。",
+          "choices": [
+            "生活",
+            "旅",
+            "仕事"
+          ]
+        },
+        {
+          "wordId": "u884c-行く",
+          "word": "行く",
+          "reading": "いく",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "今いる場所から、別の場所へ向かうこと。",
+          "clueRuby": "今[いま]いる場所[ばしょ]から、別[べつ]の場所[ばしょ]へ向[む]かうこと。",
+          "choices": [
+            "行く",
+            "来る",
+            "止まる"
+          ]
+        },
+        {
+          "wordId": "u5916-外",
+          "word": "外",
+          "reading": "そと",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "建物や囲いなどの内側ではないところ。",
+          "clueRuby": "建物[たてもの]や囲[かこ]いなどの内側[うちがわ]ではないところ。",
+          "choices": [
+            "中",
+            "内",
+            "外"
+          ]
+        },
+        {
+          "wordId": "u4e3b-主人公",
+          "word": "主人公",
+          "reading": "しゅじんこう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "物語の中心となる人物。",
+          "clueRuby": "物語[ものがたり]の中心[ちゅうしん]となる人物[じんぶつ]。",
+          "choices": [
+            "作者",
+            "主人公",
+            "読者"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w11-04",
+      "title": "三びきの仲間",
+      "image": "assets/scenes/w11-04.webp",
+      "targets": [
+        {
+          "wordId": "u72ac-犬",
+          "word": "犬",
+          "reading": "いぬ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.091,
+              "y": 0.685,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.091,
+            "y": 0.685,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.13,
+            "y": 0.72
+          }
+        },
+        {
+          "wordId": "u4e09-三つ",
+          "word": "三つ",
+          "reading": "みっつ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.461,
+              "y": 0.89,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.461,
+            "y": 0.89,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.5,
+            "y": 0.925
+          }
+        },
+        {
+          "wordId": "u9ce5-鳥",
+          "word": "鳥",
+          "reading": "とり",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.801,
+              "y": 0.655,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.801,
+            "y": 0.655,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.84,
+            "y": 0.69
+          }
+        },
+        {
+          "wordId": "u529b-力",
+          "word": "力",
+          "reading": "ちから",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "物を動かしたり、何かをしたりするための働き。",
+          "clueRuby": "物[もの]を動[うご]かしたり、何[なに]かをしたりするための働[はたら]き。",
+          "choices": [
+            "音",
+            "力",
+            "色"
+          ]
+        },
+        {
+          "wordId": "u52a9-助ける",
+          "word": "助ける",
+          "reading": "たすける",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "困っている人などに手を貸すこと。",
+          "clueRuby": "困[こま]っている人[ひと]などに手[て]を貸[か]すこと。",
+          "choices": [
+            "助ける",
+            "見送る",
+            "待つ"
+          ]
+        },
+        {
+          "wordId": "u5408-合わせる",
+          "word": "合わせる",
+          "reading": "あわせる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "別々のものを一つにまとめること。",
+          "clueRuby": "別々[べつべつ]のものを一[ひと]つにまとめること。",
+          "choices": [
+            "分ける",
+            "切る",
+            "合わせる"
+          ]
+        },
+        {
+          "wordId": "u9032-進む",
+          "word": "進む",
+          "reading": "すすむ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "前に向かって動くこと。",
+          "clueRuby": "前[まえ]に向[む]かって動[うご]くこと。",
+          "choices": [
+            "止まる",
+            "進む",
+            "帰る"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w11-05",
+      "title": "鬼ヶ島での戦い",
+      "image": "assets/scenes/w11-05.webp",
+      "targets": [
+        {
+          "wordId": "u5cf6-島",
+          "word": "島",
+          "reading": "しま",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.141,
+              "y": 0.355,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.141,
+            "y": 0.355,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.18,
+            "y": 0.39
+          }
+        },
+        {
+          "wordId": "u9580-門",
+          "word": "門",
+          "reading": "もん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.331,
+              "y": 0.485,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.331,
+            "y": 0.485,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.37,
+            "y": 0.52
+          }
+        },
+        {
+          "wordId": "u5f13-弓",
+          "word": "弓",
+          "reading": "ゆみ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.781,
+              "y": 0.705,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.781,
+            "y": 0.705,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.82,
+            "y": 0.74
+          }
+        },
+        {
+          "wordId": "u77e2-矢",
+          "word": "矢",
+          "reading": "や",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.881,
+              "y": 0.875,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.881,
+            "y": 0.875,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.92,
+            "y": 0.91
+          }
+        },
+        {
+          "wordId": "u5b88-守る",
+          "word": "守る",
+          "reading": "まもる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "大切なものがきずついたり、なくなったりしないようにすること。",
+          "clueRuby": "大切[たいせつ]なものがきずついたり、なくなったりしないようにすること。",
+          "choices": [
+            "守る",
+            "取る",
+            "こわす"
+          ]
+        },
+        {
+          "wordId": "u52dd-勝つ",
+          "word": "勝つ",
+          "reading": "かつ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "競争で相手よりよい結果を出すこと。",
+          "clueRuby": "競争[きょうそう]で相手[あいて]よりよい結果[けっか]を出[だ]すこと。",
+          "choices": [
+            "負ける",
+            "勝つ",
+            "休む"
+          ]
+        },
+        {
+          "wordId": "u8ffd-追う",
+          "word": "追う",
+          "reading": "おう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "先に行くものに追いつこうとして、その後をついていくこと。",
+          "clueRuby": "先[さき]に行[い]くものに追[お]いつこうとして、その後[あと]をついていくこと。",
+          "choices": [
+            "待つ",
+            "止まる",
+            "追う"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w11-06",
+      "title": "ふるさとへの帰り道",
+      "image": "assets/scenes/w11-06.webp",
+      "targets": [
+        {
+          "wordId": "u91d1-金",
+          "word": "金",
+          "reading": "きん",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.501,
+              "y": 0.785,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.501,
+            "y": 0.785,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.54,
+            "y": 0.82
+          }
+        },
+        {
+          "wordId": "u9280-銀",
+          "word": "銀",
+          "reading": "ぎん",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.701,
+              "y": 0.785,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.701,
+            "y": 0.785,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.74,
+            "y": 0.82
+          }
+        },
+        {
+          "wordId": "u91cc-里",
+          "word": "里",
+          "reading": "さと",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.181,
+              "y": 0.195,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.181,
+            "y": 0.195,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.22,
+            "y": 0.23
+          }
+        },
+        {
+          "wordId": "u5e78-幸せ",
+          "word": "幸せ",
+          "reading": "しあわせ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "うれしく、満ち足りた気持ちでいられること。",
+          "clueRuby": "うれしく、満[み]ち足[た]りた気持[きも]ちでいられること。",
+          "choices": [
+            "心配",
+            "幸せ",
+            "悲しみ"
+          ]
+        },
+        {
+          "wordId": "u5168-全部",
+          "word": "全部",
+          "reading": "ぜんぶ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "一つも残さず、すべてのもの。",
+          "clueRuby": "一[ひと]つも残[のこ]さず、すべてのもの。",
+          "choices": [
+            "全部",
+            "一部",
+            "半分"
+          ]
+        },
+        {
+          "wordId": "u5e30-帰る",
+          "word": "帰る",
+          "reading": "かえる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "もといた場所にもどること。",
+          "clueRuby": "もといた場所[ばしょ]にもどること。",
+          "choices": [
+            "進む",
+            "出る",
+            "帰る"
+          ]
+        },
+        {
+          "wordId": "u898b-見せる",
+          "word": "見せる",
+          "reading": "みせる",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "相手が見られるようにすること。",
+          "clueRuby": "相手[あいて]が見[み]られるようにすること。",
+          "choices": [
+            "見る",
+            "見せる",
+            "聞く"
           ]
         }
       ]

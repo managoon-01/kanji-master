@@ -814,5 +814,69 @@
       1600,
       900
     ]
+  },
+  {
+    "source": "WORLD 15 正式採用 exec-25bdb897-7054-4597-bcd6-a86e6777b80f.png",
+    "path": "assets/scenes/w11-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 15 正式採用 exec-cdf4ac33-adf7-4d25-8c89-8bc7413c7a41.png",
+    "path": "assets/scenes/w11-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 15 正式採用 exec-19c0cf90-a4a1-4b1e-a9a6-d6d805a45c65.png",
+    "path": "assets/scenes/w11-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 15 正式採用 exec-a71ba6ba-1ab6-4671-85f3-cd6e7fa15258.png",
+    "path": "assets/scenes/w11-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 15 正式採用 exec-64c62c96-a4cf-481d-b231-cafba09a0c8d.png",
+    "path": "assets/scenes/w11-05.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 15 正式採用 exec-210c8b5b-5033-4211-936f-d9ec738cb4da.png",
+    "path": "assets/scenes/w11-06.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 15 正式採用 exec-23160d61-76be-4208-9486-b9b0258d2dd9.png",
+    "path": "assets/maps/stage-map-w11.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "WORLD 15 正式採用 exec-eb44bf6e-dcbe-4c0c-a8f1-ca6d176683dc.png",
+    "path": "assets/badges/w11.png",
+    "size": [
+      768,
+      768
+    ]
   }
 ]
