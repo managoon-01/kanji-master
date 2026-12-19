@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world15_integration_candidate",
+  "status": "world16_integration_candidate",
   "stages": [
     {
       "id": "w01-01",
@@ -12423,6 +12423,865 @@
             "見る",
             "見せる",
             "聞く"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12-01",
+      "title": "かめを助ける",
+      "image": "assets/scenes/w12-01.webp",
+      "targets": [
+        {
+          "wordId": "u4eba-三人",
+          "word": "三人",
+          "reading": "さんにん",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.191,
+              "y": 0.425,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.191,
+            "y": 0.425,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.23,
+            "y": 0.46
+          }
+        },
+        {
+          "wordId": "u77f3-石",
+          "word": "石",
+          "reading": "いし",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.161,
+              "y": 0.855,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.161,
+            "y": 0.855,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.2,
+            "y": 0.89
+          }
+        },
+        {
+          "wordId": "u624b-手",
+          "word": "手",
+          "reading": "て",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.431,
+              "y": 0.445,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.431,
+            "y": 0.445,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.47,
+            "y": 0.48
+          }
+        },
+        {
+          "wordId": "u653e-放す",
+          "word": "放す",
+          "reading": "はなす",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "手でつかんだものを、自由にすること。",
+          "clueRuby": "手[て]でつかんだものを、自由[じゆう]にすること。",
+          "choices": [
+            "持つ",
+            "放す",
+            "集める"
+          ]
+        },
+        {
+          "wordId": "u52a9-助ける",
+          "word": "助ける",
+          "reading": "たすける",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "困っている人や生き物に、手を貸すこと。",
+          "clueRuby": "困[こま]っている人[ひと]や生[い]き物[もの]に、手[て]を貸[か]すこと。",
+          "choices": [
+            "助ける",
+            "待つ",
+            "見る"
+          ]
+        },
+        {
+          "wordId": "u547d-命",
+          "word": "命",
+          "reading": "いのち",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "人や動物に一つだけあり、なくなると生きていられなくなるもの。",
+          "clueRuby": "人[ひと]や動物[どうぶつ]に一[ひと]つだけあり、なくなると生[い]きていられなくなるもの。",
+          "choices": [
+            "心",
+            "体",
+            "命"
+          ]
+        },
+        {
+          "wordId": "u6b62-止める",
+          "word": "止める",
+          "reading": "とめる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "していることを、つづけないようにすること。",
+          "clueRuby": "していることを、つづけないようにすること。",
+          "choices": [
+            "始める",
+            "止める",
+            "進める"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12-02",
+      "title": "海の中を進む",
+      "image": "assets/scenes/w12-02.webp",
+      "targets": [
+        {
+          "wordId": "u6d77-海",
+          "word": "海",
+          "reading": "うみ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.631,
+              "y": 0.185,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.631,
+            "y": 0.185,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.67,
+            "y": 0.22
+          }
+        },
+        {
+          "wordId": "u9b5a-魚",
+          "word": "魚",
+          "reading": "さかな",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.821,
+              "y": 0.685,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.821,
+            "y": 0.685,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.86,
+            "y": 0.72
+          }
+        },
+        {
+          "wordId": "u4e57-乗る",
+          "word": "乗る",
+          "reading": "のる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.251,
+              "y": 0.495,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.251,
+            "y": 0.495,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.29,
+            "y": 0.53
+          }
+        },
+        {
+          "wordId": "u6ce2-波",
+          "word": "波",
+          "reading": "なみ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "海などで、水がもり上がったり下がったりする動き。",
+          "clueRuby": "海[うみ]などで、水[みず]がもり上[あ]がったり下[さ]がったりする動[うご]き。",
+          "choices": [
+            "波",
+            "岩",
+            "岸"
+          ]
+        },
+        {
+          "wordId": "u6df1-深い",
+          "word": "深い",
+          "reading": "ふかい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "水の上から底までのきょりが長い。",
+          "clueRuby": "水[みず]の上[うえ]から底[そこ]までのきょりが長[なが]い。",
+          "choices": [
+            "広い",
+            "高い",
+            "深い"
+          ]
+        },
+        {
+          "wordId": "u9032-進む",
+          "word": "進む",
+          "reading": "すすむ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "今いるところから、前へ動くこと。",
+          "clueRuby": "今[いま]いるところから、前[まえ]へ動[うご]くこと。",
+          "choices": [
+            "止まる",
+            "進む",
+            "休む"
+          ]
+        },
+        {
+          "wordId": "u5411-向かう",
+          "word": "向かう",
+          "reading": "むかう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "ある場所を目ざして行くこと。",
+          "clueRuby": "ある場所[ばしょ]を目[め]ざして行[い]くこと。",
+          "choices": [
+            "向かう",
+            "集める",
+            "泳ぐ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12-03",
+      "title": "りゅう宮城に着く",
+      "image": "assets/scenes/w12-03.webp",
+      "targets": [
+        {
+          "wordId": "u5bae-りゅう宮",
+          "word": "りゅう宮",
+          "reading": "りゅうぐう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.261,
+              "y": 0.115,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.261,
+            "y": 0.115,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.3,
+            "y": 0.15
+          }
+        },
+        {
+          "wordId": "u9580-門",
+          "word": "門",
+          "reading": "もん",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.251,
+              "y": 0.435,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.251,
+            "y": 0.435,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.29,
+            "y": 0.47
+          }
+        },
+        {
+          "wordId": "u67f1-柱",
+          "word": "柱",
+          "reading": "はしら",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.871,
+              "y": 0.505,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.871,
+            "y": 0.505,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.91,
+            "y": 0.54
+          }
+        },
+        {
+          "wordId": "u738b-王",
+          "word": "王",
+          "reading": "おう",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "昔、国を治めていた一番上の人。",
+          "clueRuby": "昔[むかし]、国[くに]を治[おさ]めていた一番[いちばん]上[うえ]の人[ひと]。",
+          "choices": [
+            "客",
+            "王",
+            "友人"
+          ]
+        },
+        {
+          "wordId": "u5ba2-客",
+          "word": "客",
+          "reading": "きゃく",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "家や店などを訪れる人。",
+          "clueRuby": "家[いえ]や店[みせ]などを訪[おとず]れる人[ひと]。",
+          "choices": [
+            "王",
+            "店員",
+            "客"
+          ]
+        },
+        {
+          "wordId": "u754c-世界",
+          "word": "世界",
+          "reading": "せかい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "地球全体や、そこにあるたくさんの国や地域。",
+          "clueRuby": "地球[ちきゅう]全体[ぜんたい]や、そこにあるたくさんの国[くに]や地域[ちいき]。",
+          "choices": [
+            "世界",
+            "町",
+            "村"
+          ]
+        },
+        {
+          "wordId": "u56fd-国",
+          "word": "国",
+          "reading": "くに",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "日本やアメリカのように、一つにまとまった土地と人々。",
+          "clueRuby": "日本[にほん]やアメリカのように、一[ひと]つにまとまった土地[とち]と人々[ひとびと]。",
+          "choices": [
+            "島",
+            "国",
+            "町"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12-04",
+      "title": "りゅう宮城の宴",
+      "image": "assets/scenes/w12-04.webp",
+      "targets": [
+        {
+          "wordId": "u76bf-皿",
+          "word": "皿",
+          "reading": "さら",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.111,
+              "y": 0.825,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.111,
+            "y": 0.825,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.15,
+            "y": 0.86
+          }
+        },
+        {
+          "wordId": "u98df-食べる",
+          "word": "食べる",
+          "reading": "たべる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.231,
+              "y": 0.515,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.231,
+            "y": 0.515,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.27,
+            "y": 0.55
+          }
+        },
+        {
+          "wordId": "u7b1b-笛",
+          "word": "笛",
+          "reading": "ふえ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.801,
+              "y": 0.285,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.801,
+            "y": 0.285,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.84,
+            "y": 0.32
+          }
+        },
+        {
+          "wordId": "u66f2-曲",
+          "word": "曲",
+          "reading": "きょく",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "音を組み合わせて作った、一つの音楽。",
+          "clueRuby": "音[おと]を組[く]み合[あ]わせて作[つく]った、一[ひと]つの音楽[おんがく]。",
+          "choices": [
+            "曲",
+            "声",
+            "笛"
+          ]
+        },
+        {
+          "wordId": "u697d-楽しむ",
+          "word": "楽しむ",
+          "reading": "たのしむ",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "好きなことをして、うれしい気持ちで過ごすこと。",
+          "clueRuby": "好[す]きなことをして、うれしい気持[きも]ちで過[す]ごすこと。",
+          "choices": [
+            "悲しむ",
+            "休む",
+            "楽しむ"
+          ]
+        },
+        {
+          "wordId": "u5ea6-何度も",
+          "word": "何度も",
+          "reading": "なんども",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "同じことを、一回だけでなくくり返すこと。",
+          "clueRuby": "同[おな]じことを、一回[いっかい]だけでなくくり返[かえ]すこと。",
+          "choices": [
+            "一度",
+            "何度も",
+            "全部"
+          ]
+        },
+        {
+          "wordId": "u8a71-話す",
+          "word": "話す",
+          "reading": "はなす",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "言葉を声に出して、相手に伝えること。",
+          "clueRuby": "言葉[ことば]を声[こえ]に出[だ]して、相手[あいて]に伝[つた]えること。",
+          "choices": [
+            "話す",
+            "聞く",
+            "書く"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12-05",
+      "title": "お別れと玉手箱",
+      "image": "assets/scenes/w12-05.webp",
+      "targets": [
+        {
+          "wordId": "u7bb1-箱",
+          "word": "箱",
+          "reading": "はこ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.461,
+              "y": 0.435,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.461,
+            "y": 0.435,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.5,
+            "y": 0.47
+          }
+        },
+        {
+          "wordId": "u7740-着物",
+          "word": "着物",
+          "reading": "きもの",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.751,
+              "y": 0.685,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.751,
+            "y": 0.685,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.79,
+            "y": 0.72
+          }
+        },
+        {
+          "wordId": "u8003-考える",
+          "word": "考える",
+          "reading": "かんがえる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "どうすればよいか、頭を使って思いをめぐらせること。",
+          "clueRuby": "どうすればよいか、頭[あたま]を使[つか]って思[おも]いをめぐらせること。",
+          "choices": [
+            "見る",
+            "考える",
+            "歩く"
+          ]
+        },
+        {
+          "wordId": "u8ac7-相談",
+          "word": "相談",
+          "reading": "そうだん",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "どうしたらよいか、だれかと話し合うこと。",
+          "clueRuby": "どうしたらよいか、だれかと話[はな]し合[あ]うこと。",
+          "choices": [
+            "返事",
+            "手紙",
+            "相談"
+          ]
+        },
+        {
+          "wordId": "u9577-長い",
+          "word": "長い",
+          "reading": "ながい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "始まりから終わりまでの時間やきょりが大きいようす。",
+          "clueRuby": "始[はじ]まりから終[お]わりまでの時間[じかん]やきょりが大[おお]きいようす。",
+          "choices": [
+            "長い",
+            "短い",
+            "近い"
+          ]
+        },
+        {
+          "wordId": "u5b88-守る",
+          "word": "守る",
+          "reading": "まもる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "大切なものが、きずつかないようにすること。",
+          "clueRuby": "大切[たいせつ]なものが、きずつかないようにすること。",
+          "choices": [
+            "こわす",
+            "守る",
+            "取る"
+          ]
+        },
+        {
+          "wordId": "u5e30-帰る",
+          "word": "帰る",
+          "reading": "かえる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "もといた場所にもどること。",
+          "clueRuby": "もといた場所[ばしょ]にもどること。",
+          "choices": [
+            "出る",
+            "進む",
+            "帰る"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12-06",
+      "title": "玉手箱を開ける",
+      "image": "assets/scenes/w12-06.webp",
+      "targets": [
+        {
+          "wordId": "u753a-町",
+          "word": "町",
+          "reading": "まち",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.161,
+              "y": 0.365,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.161,
+            "y": 0.365,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.2,
+            "y": 0.4
+          }
+        },
+        {
+          "wordId": "u767d-白いけむり",
+          "word": "白いけむり",
+          "reading": "しろいけむり",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.461,
+              "y": 0.225,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.461,
+            "y": 0.225,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.5,
+            "y": 0.26
+          }
+        },
+        {
+          "wordId": "u9854-顔",
+          "word": "顔",
+          "reading": "かお",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.771,
+              "y": 0.405,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.771,
+            "y": 0.405,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.81,
+            "y": 0.44
+          }
+        },
+        {
+          "wordId": "u60b2-悲しい",
+          "word": "悲しい",
+          "reading": "かなしい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "大切なものをなくしたときなど、心がつらくなる気持ち。",
+          "clueRuby": "大切[たいせつ]なものをなくしたときなど、心[こころ]がつらくなる気持[きも]ち。",
+          "choices": [
+            "悲しい",
+            "楽しい",
+            "明るい"
+          ]
+        },
+        {
+          "wordId": "u5e74-年月",
+          "word": "年月",
+          "reading": "ねんげつ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "何年、何か月と数える時間の流れ。",
+          "clueRuby": "何年[なんねん]、何[なん]か月[げつ]と数[かぞ]える時間[じかん]の流[なが]れ。",
+          "choices": [
+            "時こく",
+            "年月",
+            "毎日"
+          ]
+        },
+        {
+          "wordId": "u4e16-世の中",
+          "word": "世の中",
+          "reading": "よのなか",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "人々がくらし、たがいにかかわっている社会。",
+          "clueRuby": "人々[ひとびと]がくらし、たがいにかかわっている社会[しゃかい]。",
+          "choices": [
+            "家",
+            "海",
+            "世の中"
+          ]
+        },
+        {
+          "wordId": "u53bb-去る",
+          "word": "去る",
+          "reading": "さる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "今いる場所からはなれていくこと。",
+          "clueRuby": "今[いま]いる場所[ばしょ]からはなれていくこと。",
+          "choices": [
+            "去る",
+            "残る",
+            "待つ"
           ]
         }
       ]

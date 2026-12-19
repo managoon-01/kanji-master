@@ -689,3 +689,16 @@ body.master-title-view #save-warning:not([hidden]){position:fixed;top:0;z-index:
  .learning .meaningrow{flex:0 0 auto}
  .learning .meaningrow .cluetext{font-size:clamp(16px,3.4vw,22px)}
 }
+
+/* WORLD 16: larger responsive meaning clues; shared answer frame sizes are unchanged. */
+.learning .meaningrow .cluetext{font-size:clamp(16px,2vw,26px)}
+@media(max-width:650px) and (orientation:portrait), (max-height:420px){
+ .learning .meaningrow .cluetext{font-size:clamp(17px,3.6vw,24px)}
+}
+.world-study-notice{max-width:800px;margin:0 auto;padding:clamp(12px,3vw,26px);gap:10px}
+.world-study-notice h1,.world-study-notice h2,.world-study-notice p{margin:0}
+.world-study-notice progress{width:min(90%,500px);height:18px;accent-color:#609a58}
+.world-study-instruction{max-width:660px;line-height:1.6}
+.world-study-list{display:grid;gap:8px;width:min(100%,660px)}
+.world-study-list button{white-space:normal;text-align:left;line-height:1.35;min-height:44px}
+.study-progress-button{font-size:clamp(10px,1.2vw,16px);min-height:0;padding:3px 8px;margin-left:6px;white-space:normal}
