@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world21_release",
+  "status": "world22_release",
   "stages": [
     {
       "id": "w01-01",
@@ -16969,6 +16969,736 @@
         }
       ],
       "storyRuby": "おにが落[お]としたうちでのこづちを、お姫様[ひめさま]が拾[ひろ]いました。こづちを{{打つ}}と、金色[きんいろ]の光[ひかり]が広[ひろ]がります。一寸[いっすん]ぼうしは{{大きい}}体[からだ]になり、前[まえ]よりも{{高い}}ところから景色[けしき]を見[み]わたしました。二人[ふたり]は{{幸せ}}にくらしました。"
+    },
+    {
+      "id": "w18-01",
+      "title": "畑を荒らすたぬき",
+      "image": "assets/scenes/w18-01.webp",
+      "targets": [
+        {
+          "word": "畑",
+          "reading": "はたけ",
+          "grade": 3,
+          "wordId": "u7551-畑",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.481,
+            "y": 0.285,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.481,
+              "y": 0.285,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.52,
+            "y": 0.32
+          }
+        },
+        {
+          "word": "土",
+          "reading": "つち",
+          "grade": 1,
+          "wordId": "u571f-土",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.241,
+            "y": 0.855,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.241,
+              "y": 0.855,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.28,
+            "y": 0.89
+          }
+        },
+        {
+          "word": "足",
+          "reading": "あし",
+          "grade": 1,
+          "wordId": "u8db3-足",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.821,
+            "y": 0.725,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.821,
+              "y": 0.725,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.86,
+            "y": 0.76
+          }
+        },
+        {
+          "word": "朝",
+          "reading": "あさ",
+          "grade": 2,
+          "wordId": "u671d-朝",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "日が のぼるころの、いちばん はやい 時間。",
+          "clueRuby": "日[ひ]が のぼるころの、いちばん はやい 時間[じかん]。",
+          "choices": [
+            "夕方",
+            "朝",
+            "夜"
+          ]
+        },
+        {
+          "word": "見つける",
+          "reading": "みつける",
+          "grade": 1,
+          "wordId": "u898b-見つける",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "さがしていたものや、気づかなかったものを 見つけ出すこと。",
+          "clueRuby": "さがしていたものや、気[き]づかなかったものを 見[み]つけ出[だ]すこと。",
+          "choices": [
+            "見つける",
+            "ねむる",
+            "読める"
+          ]
+        },
+        {
+          "word": "走り",
+          "reading": "はしり",
+          "grade": 2,
+          "wordId": "u8d70-走り",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "足を はやく 動かして 進むこと。",
+          "clueRuby": "足[あし]を はやく 動[うご]かして 進[すす]むこと。",
+          "choices": [
+            "かくれ",
+            "泳ぎ",
+            "走り"
+          ]
+        },
+        {
+          "word": "止まる",
+          "reading": "とまる",
+          "grade": 2,
+          "wordId": "u6b62-止まる",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "動いていたものが 動かなくなること。",
+          "clueRuby": "動[うご]いていたものが 動[うご]かなくなること。",
+          "choices": [
+            "止まる",
+            "歌う",
+            "ひらく"
+          ]
+        }
+      ],
+      "storyRuby": "日[ひ]が のぼった ばかりの {{朝}} でした。おじいさんは、畑[はたけ]で 大根[だいこん]を ぬく たぬきを {{見つける}} と、「まて、まて！」と 声[こえ]を かけました。たぬきは {{走り}}出[だ]すと、{{止まる}} ことなく 山[やま]へ にげました。"
+    },
+    {
+      "id": "w18-02",
+      "title": "うさぎが話を聞く",
+      "image": "assets/scenes/w18-02.webp",
+      "targets": [
+        {
+          "word": "耳",
+          "reading": "みみ",
+          "grade": 1,
+          "wordId": "u8033-耳",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.781,
+            "y": 0.385,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.781,
+              "y": 0.385,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.82,
+            "y": 0.42
+          }
+        },
+        {
+          "word": "家",
+          "reading": "いえ",
+          "grade": 2,
+          "wordId": "u5bb6-家",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.391,
+            "y": 0.085,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.391,
+              "y": 0.085,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.43,
+            "y": 0.12
+          }
+        },
+        {
+          "word": "戸",
+          "reading": "と",
+          "grade": 2,
+          "wordId": "u6238-戸",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.161,
+            "y": 0.455,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.161,
+              "y": 0.455,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.2,
+            "y": 0.49
+          }
+        },
+        {
+          "word": "聞く",
+          "reading": "きく",
+          "grade": 2,
+          "wordId": "u805e-聞く",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "声や 音を 耳で 受け取ること。",
+          "clueRuby": "声[こえ]や 音[おと]を 耳[みみ]で 受[う]け取[と]ること。",
+          "choices": [
+            "読む",
+            "聞く",
+            "置く"
+          ]
+        },
+        {
+          "word": "話す",
+          "reading": "はなす",
+          "grade": 2,
+          "wordId": "u8a71-話す",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "思ったことや、あったことを ことばで 伝えること。",
+          "clueRuby": "思[おも]ったことや、あったことを ことばで 伝[つた]えること。",
+          "choices": [
+            "走る",
+            "洗う",
+            "話す"
+          ]
+        },
+        {
+          "word": "考える",
+          "reading": "かんがえる",
+          "grade": 2,
+          "wordId": "u8003-考える",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "「どうしよう」などと、頭の 中で 思いめぐらすこと。",
+          "clueRuby": "「どうしよう」などと、頭[あたま]の 中[なか]で 思[おも]いめぐらすこと。",
+          "choices": [
+            "考える",
+            "運ぶ",
+            "育てる"
+          ]
+        },
+        {
+          "word": "決める",
+          "reading": "きめる",
+          "grade": 3,
+          "wordId": "u6c7a-決める",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "いくつかの 中から、することを 一つに しぼること。",
+          "clueRuby": "いくつかの 中[なか]から、することを 一[ひと]つに しぼること。",
+          "choices": [
+            "集める",
+            "決める",
+            "止める"
+          ]
+        }
+      ],
+      "storyRuby": "うさぎは 耳[みみ]を 立[た]てて、おじいさんの 言葉[ことば]を {{聞く}} ことに しました。おじいさんは、畑[はたけ]で あったことを {{話す}} のでした。うさぎは「どうしよう」と {{考える}} うちに、たぬきと 山[やま]へ 行[い]くことを {{決める}} のでした。"
+    },
+    {
+      "id": "w18-03",
+      "title": "山道のかちかち",
+      "image": "assets/scenes/w18-03.webp",
+      "targets": [
+        {
+          "word": "山",
+          "reading": "やま",
+          "grade": 1,
+          "wordId": "u5c71-山",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.521,
+            "y": 0.045,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.521,
+              "y": 0.045,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.56,
+            "y": 0.08
+          }
+        },
+        {
+          "word": "木",
+          "reading": "き",
+          "grade": 1,
+          "wordId": "u6728-木",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.121,
+            "y": 0.185,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.121,
+              "y": 0.185,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.16,
+            "y": 0.22
+          }
+        },
+        {
+          "word": "道",
+          "reading": "みち",
+          "grade": 2,
+          "wordId": "u9053-道",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.501,
+            "y": 0.855,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.501,
+              "y": 0.855,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.54,
+            "y": 0.89
+          }
+        },
+        {
+          "word": "音",
+          "reading": "おと",
+          "grade": 1,
+          "wordId": "u97f3-音",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "耳で 受け取ることが できる ひびき。",
+          "clueRuby": "耳[みみ]で 受[う]け取[と]ることが できる ひびき。",
+          "choices": [
+            "音",
+            "色",
+            "形"
+          ]
+        },
+        {
+          "word": "鳴る",
+          "reading": "なる",
+          "grade": 2,
+          "wordId": "u9cf4-鳴る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "物から 音が 出ること。",
+          "clueRuby": "物[もの]から 音[おと]が 出[で]ること。",
+          "choices": [
+            "流れる",
+            "光る",
+            "鳴る"
+          ]
+        },
+        {
+          "word": "気づく",
+          "reading": "きづく",
+          "grade": 1,
+          "wordId": "u6c17-気づく",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "今まで 分からなかったことが 分かること。",
+          "clueRuby": "今[いま]まで 分[わ]からなかったことが 分[わ]かること。",
+          "choices": [
+            "気づく",
+            "育つ",
+            "集まる"
+          ]
+        },
+        {
+          "word": "火",
+          "reading": "ひ",
+          "grade": 1,
+          "wordId": "u706b-火",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "物が もえるときに 出る、明るく あつい もの。",
+          "clueRuby": "物[もの]が もえるときに 出[で]る、明[あか]るく あつい もの。",
+          "choices": [
+            "雪",
+            "火",
+            "雲"
+          ]
+        }
+      ],
+      "storyRuby": "うさぎが 石[いし]を かちかちと 打[う]つ {{音}} が しました。また かちかちと {{鳴る}} と、たぬきが ふりむきました。火[ひ]のこに {{気づく}} と、もう せおっていた 木[き]の たばには {{火}} が ついていました。"
+    },
+    {
+      "id": "w18-04",
+      "title": "池の二そうの船",
+      "image": "assets/scenes/w18-04.webp",
+      "targets": [
+        {
+          "word": "池",
+          "reading": "いけ",
+          "grade": 2,
+          "wordId": "u6c60-池",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.571,
+            "y": 0.265,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.571,
+              "y": 0.265,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.61,
+            "y": 0.3
+          }
+        },
+        {
+          "word": "船",
+          "reading": "ふね",
+          "grade": 2,
+          "wordId": "u8239-船",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.151,
+            "y": 0.695,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.151,
+              "y": 0.695,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.19,
+            "y": 0.73
+          }
+        },
+        {
+          "word": "水",
+          "reading": "みず",
+          "grade": 1,
+          "wordId": "u6c34-水",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.491,
+            "y": 0.785,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.491,
+              "y": 0.785,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.53,
+            "y": 0.82
+          }
+        },
+        {
+          "word": "乗る",
+          "reading": "のる",
+          "grade": 3,
+          "wordId": "u4e57-乗る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "船や 車に 体を のせること。",
+          "clueRuby": "船[ふね]や 車[くるま]に 体[からだ]を のせること。",
+          "choices": [
+            "乗る",
+            "鳴る",
+            "書く"
+          ]
+        },
+        {
+          "word": "進む",
+          "reading": "すすむ",
+          "grade": 3,
+          "wordId": "u9032-進む",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "今いる 所から 前へ うごくこと。",
+          "clueRuby": "今[いま]いる 所[ところ]から 前[まえ]へ うごくこと。",
+          "choices": [
+            "休む",
+            "進む",
+            "読む"
+          ]
+        },
+        {
+          "word": "泳ぎ",
+          "reading": "およぎ",
+          "grade": 3,
+          "wordId": "u6cf3-泳ぎ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "水の 中を、手や 足を 動かして 進むこと。",
+          "clueRuby": "水[みず]の 中[なか]を、手[て]や 足[あし]を 動[うご]かして 進[すす]むこと。",
+          "choices": [
+            "歩き",
+            "歌い",
+            "泳ぎ"
+          ]
+        },
+        {
+          "word": "助ける",
+          "reading": "たすける",
+          "grade": 3,
+          "wordId": "u52a9-助ける",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "困っている 人などの 力に なること。",
+          "clueRuby": "困[こま]っている 人[ひと]などの 力[ちから]に なること。",
+          "choices": [
+            "助ける",
+            "数える",
+            "育てる"
+          ]
+        }
+      ],
+      "storyRuby": "そのあと、二[に]ひきは 池[いけ]で べつべつの 船[ふね]に {{乗る}} ことに しました。池[いけ]の おくへ {{進む}} うちに、たぬきの どろの 船[ふね]は くずれて しずみました。たぬきは、木[き]の 船[ふね]の そばへと {{泳ぎ}}ました。うさぎは たぬきを {{助ける}} ため、手[て]を のばしました。"
+    },
+    {
+      "id": "w18-05",
+      "title": "畑で仲直り",
+      "image": "assets/scenes/w18-05.webp",
+      "targets": [
+        {
+          "word": "手",
+          "reading": "て",
+          "grade": 1,
+          "wordId": "u624b-手",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.361,
+            "y": 0.545,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.361,
+              "y": 0.545,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.4,
+            "y": 0.58
+          }
+        },
+        {
+          "word": "草",
+          "reading": "くさ",
+          "grade": 1,
+          "wordId": "u8349-草",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.151,
+            "y": 0.855,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.151,
+              "y": 0.855,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.19,
+            "y": 0.89
+          }
+        },
+        {
+          "word": "野さい",
+          "reading": "やさい",
+          "grade": 2,
+          "wordId": "u91ce-野さい",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.791,
+            "y": 0.715,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.791,
+              "y": 0.715,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.83,
+            "y": 0.75
+          }
+        },
+        {
+          "word": "言う",
+          "reading": "いう",
+          "grade": 2,
+          "wordId": "u8a00-言う",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "ことばを 口に 出すこと。",
+          "clueRuby": "ことばを 口[くち]に 出[だ]すこと。",
+          "choices": [
+            "拾う",
+            "言う",
+            "歩く"
+          ]
+        },
+        {
+          "word": "守る",
+          "reading": "まもる",
+          "grade": 3,
+          "wordId": "u5b88-守る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "やくそくを したとおりに すること。",
+          "clueRuby": "やくそくを したとおりに すること。",
+          "choices": [
+            "守る",
+            "歌う",
+            "光る"
+          ]
+        },
+        {
+          "word": "返す",
+          "reading": "かえす",
+          "grade": 3,
+          "wordId": "u8fd4-返す",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "借りたものや 持ってきたものを、もとの 人に わたすこと。",
+          "clueRuby": "借[か]りたものや 持[も]ってきたものを、もとの 人[ひと]に わたすこと。",
+          "choices": [
+            "泳ぐ",
+            "休む",
+            "返す"
+          ]
+        },
+        {
+          "word": "育てる",
+          "reading": "そだてる",
+          "grade": 3,
+          "wordId": "u80b2-育てる",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "生き物が 大きくなるように 世話を すること。",
+          "clueRuby": "生[い]き物[もの]が 大[おお]きくなるように 世話[せわ]を すること。",
+          "choices": [
+            "洗う",
+            "育てる",
+            "読む"
+          ]
+        }
+      ],
+      "storyRuby": "畑[はたけ]へ もどった たぬきは、「ごめんなさい」と {{言う}} ことが できました。もう 畑[はたけ]を あらさないと やくそくし、それを {{守る}} と ちかいました。大根[だいこん]を おじいさんに {{返す}} と、みんなで 野[や]さいを {{育てる}} ことに なりました。"
     }
   ]
 }
