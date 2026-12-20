@@ -183,7 +183,29 @@ function worlds(){if(pendingMasterTitle())return masterTitleNext();activeArea=nu
 const entries=[['nature','自然',22,34,'w01'],['life','生活',51,23,'w02'],['secret','ひみつ',82,32,null],['story','物語',22,74,null],['season','季節',78,75,null],['home','自分の家',50,53,null]];
 for(const [id,label,x,y,w] of entries){const b=btn('',()=>id==='home'?houseEntry():areaEntry(id,label),'mapentry '+id);b.style.left=x+'%';b.style.top=y+'%';b.append(el('span',label));if(areas[id]){const ws=areas[id][1],count=ws.filter(([wid])=>worldComplete(wid)).length;const progress=el('span',undefined,'area-medal-count');const icon=operationImage('medal');icon.classList.toggle('empty-medal',count===0);progress.append(icon,el('strong',count+' / '+ws.length));b.append(progress);b.setAttribute('aria-label',label+'エリア メダル '+count+' / '+ws.length);if(count===ws.length){b.classList.add('area-complete');const crown=el('span','♛','area-crown');crown.setAttribute('aria-hidden','true');b.append(crown,el('small','エリアクリア！','area-complete-label'))}}if(id==='story'&&!storyUnlocked()){const im=el('img',undefined,'arealock');im.src='assets/icons/locked.png';im.alt='未解放';b.append(im,el('small',storyProgress()+' / '+storyStageIds.length+' クリア'))}else if(id==='story'||id==='season')b.append(el('small',areas[id][1].some(([wid])=>stages.some(s=>s.id.startsWith(wid)))?'':'じゅんび中'));map.append(b)}
 const nav=el('nav',undefined,'mapnav');nav.setAttribute('aria-label','共通メニュー');for(const [label,icon,fn] of [['ぼうけん','adventure',worlds],['自分の家','home',houseEntry],['ふく習','review',review],['学習記ろく','records',records]])nav.append(iconButton(label,icon,fn,'mapnavbutton'));nav.firstChild.setAttribute('aria-current','page');app.append(map,nav)}
-function medalAward(id,nextArea=null){if(!worldComplete(id))return world(id);clear();const name=worldNames[id]||displayWorlds.find(w=>w[0]===id)?.[1]||id,done=fn=>()=>{consumeWorldMedal(id);const r=masterTitleRecord();if(r?.pendingMedal===id)delete r.pendingMedal;save();fn()};const h=el('section',undefined,'hero medalaward celebrate');h.append(el('h1','ワールドクリア！'),el('p',name+'の世界を ぜんぶ クリアしたね！'),badgeImage(id),el('h2',name+(areas.story[1].some(w=>w[0]===id)?'のピンズ ゲット！':'のバッジ ゲット！')));if(pendingMasterTitle())h.append(btn('つぎへ',done(masterTitleNext),'primary'));else if(nextArea&&pendingAreaGlobe(nextArea))h.append(btn('エリアの宝物を うけとる',done(()=>areaGlobeAward(nextArea)),'primary'));else h.append(btn('世界をえらぶ',done(worlds),'primary'),btn('メダルをみる',done(()=>{medalPage=Math.floor(displayWorlds.findIndex(w=>w[0]===id)/8);medals()})));app.append(h);playCue('medal')}
+function medalAward(id,nextArea=null){
+ if(!worldComplete(id))return world(id);
+ clear();
+ const name=worldNames[id]||displayWorlds.find(w=>w[0]===id)?.[1]||id;
+ const isStory=areas.story[1].some(([wid])=>wid===id);
+ const openWorldStories=isStory&&worldStoryIntroPending();
+ const followArea=openWorldStories&&pendingAreaGlobe('story')?'story':nextArea;
+ const done=fn=>()=>{
+  consumeWorldMedal(id);
+  const r=masterTitleRecord();
+  if(r?.pendingMedal===id)delete r.pendingMedal;
+  save();
+  fn();
+ };
+ const h=el('section',undefined,'hero medalaward celebrate');
+ h.append(el('h1','ワールドクリア！'),el('p',name+'の世界を ぜんぶ クリアしたね！'),badgeImage(id),el('h2',name+(isStory?'のピンズ ゲット！':'のバッジ ゲット！')));
+ if(pendingMasterTitle())h.append(btn('つぎへ',done(masterTitleNext),'primary'));
+ else if(followArea&&pendingAreaGlobe(followArea))h.append(btn('エリアの宝物を うけとる',done(()=>areaGlobeAward(followArea)),'primary'));
+ else if(openWorldStories)h.append(btn('世界の物語へ すすむ',done(()=>areaEntry('story')),'primary'));
+ else h.append(btn('世界をえらぶ',done(worlds),'primary'),btn('メダルをみる',done(()=>{medalPage=Math.floor(displayWorlds.findIndex(w=>w[0]===id)/8);medals()})));
+ app.append(h);
+ playCue('medal');
+}
 const stagePositions={w01:[[17,31],[45,36],[80,31],[19,65],[49,77],[80,65]],w02:[[25,26],[85,29],[15,49],[50,49],[82,52],[16,77],[49,77],[83,77]],w03:[[15.2,81.5],[78.5,85.2],[28.7,56.6],[73.1,36.1],[84.3,58.6],[39.7,34.9]],w04:[[30,86],[78,82],[79,51],[26,53],[27,28],[75,28]],w05:[[25,32],[69,27],[53,54],[34,78],[79,84]],w06:[[23.1,80],[21.1,59],[41.1,46.5],[76.5,28],[77.8,83.5]],w07:[[16.8,49.5],[38,40.6],[57.5,35.6],[80.8,41.5],[80.9,82.1]],w08:[[21,43],[34.6,58],[56.7,50],[67.7,67],[86.4,77]],w09:[[16,87],[32,72],[51,57],[71,44],[92,34]],w10:[[17.3,76.5],[25,56.2],[59,52],[84.1,41.7]],w21:[[23,43],[18,64],[77,38],[79,66]],w22:[[19,41],[28,79],[78,63],[82,43]],w23:[[23,35],[76,34],[31,76],[79,72]],w24:[[15,70],[35,71],[59,58],[89,56]],w11:[[14.5,72],[17,51],[42,22],[55,66],[84.5,33],[77.8,85.8]],w12:[[16,15],[22,49],[25,89],[81,84],[79,55.5],[95.4,21.2]],w13:[[21,90],[22,38],[51,62],[81,87],[80,31]],w14:[[16,90],[25,39],[48,77],[76,39],[82,89]],w15:[[26,23],[11,62],[47,52],[77,45],[83,55]],w16:[[16,44],[48,42],[79,41],[73,88],[22,94]],w17:[[17,45],[49,45],[82,43],[75,92],[24,93]],w18:[[19,44],[43,43],[83,29],[72,83],[20,89]],w19:[[18,94],[29,57],[62,73],[87,51],[61,22]],w20:[[20,93],[21,51],[49,31],[84,51],[85,93]]};
 function stageStatus(s,i,ss){if(!eligible(s).length)return 'excluded';if(state.cleared.includes(s.id))return 'cleared';const prev=ss.slice(0,i).filter(x=>eligible(x).length).pop();return prev&&!state.cleared.includes(prev.id)?'locked':'next'}
 function world(id){const entry=displayWorlds.find(w=>w[0]===id);if(areas.story[1].some(w=>w[0]===id)&&!storyUnlocked())return storyNotice();if(entry&&!conditionMet(entry[4]))return areaNotice("secret",entry[1],entry[4]);const ss=stages.filter(s=>s.id.startsWith(id));if(!ss.length||!stagePositions[id])return worlds();if(pendingWorldMedal(id))return medalAward(id);activeArea=Object.keys(areas).find(k=>areas[k][1].some(w=>w[0]===id))||'life';clear();document.body.classList.add('worldmap','stagemap');const map=el('section',undefined,'worldcanvas stagecanvas '+id);const bg=el('img',undefined,'worldbackground');bg.src='assets/maps/stage-map-'+id+'.webp';bg.alt=(worldNames[id]||entry[1])+'のステージ地図';map.append(bg);const hud=el('div',undefined,'maphud areahud');const wallet=el('div',undefined,'mapwallet');const star=el('img');star.src='assets/icons/star.png';star.alt='星';wallet.append(star,el('strong',String(balance())));const title=el('h1',(worldNames[id]||entry[1])+' '+worldRewardProgress(id).completed+'/'+worldRewardProgress(id).planned,'areatitle');if(worldComplete(id)){const badge=badgeImage(id);badge.className='stagebadge';title.append(badge)}else if(worldRetryReady(id)){const progressButton=btn('学習の進みぐあい',()=>worldStudyNotice(id),'study-progress-button');title.append(progressButton)}hud.append(iconButton('もどる','back',()=>areaEntry(activeArea),'mapsettings'),title,wallet,iconButton('設定','settings',()=>settings(()=>world(id)),'mapsettings'));map.append(hud);
@@ -338,7 +360,8 @@ function finish(){
  if(reviewing)return nextReview();clear();
  const before=total(),areaId=areaOfStage(stage.id),hadArea=hasAreaGlobe(areaId),fresh=earnClear(stage.id);
  save();
- const nextArea=!hadArea&&pendingAreaGlobe(areaId)?areaId:null;
+ const openWorldStories=areaId==='story'&&worldStoryIntroPending();
+ const nextArea=(!hadArea||openWorldStories)&&pendingAreaGlobe(areaId)?areaId:null;
  const wid=stage.id.slice(0,3),secret=!!secretStageIds[wid],medal=!secret&&pendingWorldMedal(wid);
  if(medal&&pendingMasterTitle()){masterTitleRecord().pendingMedal=wid;save()}
  if(fresh&&rewardCues(before,total()).length)playCue(rewardCues(before,total()));
@@ -349,6 +372,7 @@ function finish(){
  if(worldRetryReady(wid)){worldStudyNotice(wid);return}
  if(nextArea&&!pendingMasterTitle()){h.append(btn('エリアの宝物を うけとる',()=>areaGlobeAward(nextArea),'primary'));app.append(h);return}
  if(pendingMasterTitle()){h.append(btn('つぎへ',masterTitleNext,'primary'));app.append(h);return}
+ if(openWorldStories){h.append(btn('世界の物語へ すすむ',()=>areaEntry('story'),'primary'));app.append(h);return}
  const ss=stages.filter(s=>s.id.slice(0,3)===wid&&eligible(s).length),n=ss[ss.indexOf(stage)+1];
  if(n)h.append(btn('つぎの ステージ',()=>start(n),'primary'));
  h.append(btn('ステージをえらぶ',()=>world(wid)),btn('もういちど',()=>start(stage)));app.append(h);
@@ -400,7 +424,18 @@ function globeDetail(id){if(pendingGlobe(id))return globeAward(id);rewardDetail(
 function appendGlobeSlots(map){areas.secret[1].forEach(([id],i)=>appendRewardSlot(map,rewardEntry('secret',id),i))}
 function areaGlobeImage(id){const im=el('img',undefined,'globe-image');im.src='assets/globes/area-'+id+'.png?v=1.1-step02-rev01';im.alt=areas[id][0]+'エリアのスノードーム';return im}
 function areaGlobeShelf(){medalPage=4;medals()}
-function areaGlobeAward(id){if(!pendingAreaGlobe(id))return areaGlobeDetail(id);clear();const r=ensureGlobeState(),rid='globe-area-'+id,h=el('section',undefined,'hero globe-award celebrate');h.append(el('h1','エリアクリア！'),el('p',areas[id][0]+'エリアを ぜんぶ クリアしたね！'),areaGlobeImage(id),el('h2','エリアの宝物 ゲット！'),el('p','メダルのへやに かざられたよ！'));const done=fn=>()=>{r.pendingAwards=r.pendingAwards.filter(x=>x!==rid);save();fn()};if(pendingMasterTitle())h.append(btn('つぎへ',done(masterTitleNext),'primary'));else h.append(btn('たからものを みる',done(areaGlobeShelf),'primary'),btn('世界をえらぶ',done(worlds),'globe-world-button'));app.append(h);playCue('globe')}
+function areaGlobeAward(id){
+ if(!pendingAreaGlobe(id))return areaGlobeDetail(id);
+ clear();
+ const r=ensureGlobeState(),rid='globe-area-'+id,h=el('section',undefined,'hero globe-award celebrate');
+ h.append(el('h1','エリアクリア！'),el('p',areas[id][0]+'エリアを ぜんぶ クリアしたね！'),areaGlobeImage(id),el('h2','エリアの宝物 ゲット！'),el('p','メダルのへやに かざられたよ！'));
+ const done=fn=>()=>{r.pendingAwards=r.pendingAwards.filter(x=>x!==rid);save();fn()};
+ if(id==='story'&&worldStoryIntroPending())h.append(btn('世界の物語へ すすむ',done(()=>areaEntry('story')),'primary'));
+ else if(pendingMasterTitle())h.append(btn('つぎへ',done(masterTitleNext),'primary'));
+ else h.append(btn('たからものを みる',done(areaGlobeShelf),'primary'),btn('世界をえらぶ',done(worlds),'globe-world-button'));
+ app.append(h);
+ playCue('globe');
+}
 // STEP 03-06: award sequence; prior rewards keep their original screens.
 function masterTitleNext(){
  if(!pendingMasterTitle())return worlds();
@@ -786,12 +821,17 @@ function syncWorldStories(){
   }
  }
 }
+function worldStoryIntroPending(){
+ const progress=worldStoryState();
+ return !!progress.unlocked&&!progress.introSeen;
+}
 function worldStoryAttachEntrance(map){
  const progress=worldStoryState();
  if(!progress.unlocked)return;
  const enter=iconButton('世界の物語','adventure',()=>worldStoryMap(0),'world-story-entrance mapsettings');
  map.append(enter);
  if(progress.introSeen)return;
+ if(pendingAreaGlobe('story'))return areaGlobeAward('story');
  progress.introSeen=true;save();
  if(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches){worldStoryMap(0);return}
  stopAudio();
