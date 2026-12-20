@@ -722,3 +722,27 @@ body.master-title-view #save-warning:not([hidden]){position:fixed;top:0;z-index:
  .learning .story-area{height:auto;max-height:none;overflow:visible}
  .learning .story-copy{font-size:clamp(17px,3.6vw,24px);line-height:1.9}
 }
+
+/* Align story tiles with the new map without changing other areas. */
+.areacanvas.area-story {
+  container-type: inline-size;
+}
+.area-story .areaworld {
+  top: min(var(--story-button-y), calc(100% - 21px));
+  width: 20%;
+  min-width: 0;
+  min-height: 32px;
+  font-size: clamp(9px, 1.65cqw, 19px);
+  line-height: 1.12;
+}
+.area-story .areaworld .mapmedal {
+  width: clamp(14px, 3cqw, 34px);
+  right: -6%;
+  top: -25%;
+}
+@container (max-width: 600px) {
+  .area-story .areaworld {
+    top: min(var(--story-button-y), calc(100% - 15px));
+    min-height: 26px;
+  }
+}
