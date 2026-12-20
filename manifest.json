@@ -942,5 +942,61 @@
       768,
       768
     ]
+  },
+  {
+    "source": "WORLD 17 正式採用 exec-146e0466-201b-454b-90f7-e167fef02043.png",
+    "path": "assets/scenes/w13-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 17 正式採用 exec-7587985f-532b-403b-9830-00a840976182.png",
+    "path": "assets/scenes/w13-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 17 正式採用 exec-e75f716e-070c-457f-8ac1-2f29dae87f43.png",
+    "path": "assets/scenes/w13-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 17 正式採用 exec-5ba6b365-b30a-4af2-9aaa-cddfc496d537.png",
+    "path": "assets/scenes/w13-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 17 正式採用 exec-96880f45-457d-4cde-ae33-ae90ead22b90.png",
+    "path": "assets/scenes/w13-05.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 17 正式採用 exec-0887c572-46c2-4f46-a83b-048c1adcfe74.png",
+    "path": "assets/maps/stage-map-w13.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "WORLD 17 正式採用 exec-612ac391-91cb-404d-b7a3-e8af682d1852.png",
+    "path": "assets/badges/w13.png",
+    "size": [
+      768,
+      768
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world16_integration_candidate",
+  "status": "world17_integration_candidate",
   "stages": [
     {
       "id": "w01-01",
@@ -13282,6 +13282,731 @@
             "去る",
             "残る",
             "待つ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w13-01",
+      "title": "竹の中のかぐや姫",
+      "image": "assets/scenes/w13-01.webp",
+      "targets": [
+        {
+          "wordId": "u7af9-竹",
+          "word": "竹",
+          "reading": "たけ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.871,
+              "y": 0.135,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.871,
+            "y": 0.135,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.91,
+            "y": 0.17
+          }
+        },
+        {
+          "wordId": "u5149-光",
+          "word": "光",
+          "reading": "ひかり",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.621,
+              "y": 0.305,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.621,
+            "y": 0.305,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.66,
+            "y": 0.34
+          }
+        },
+        {
+          "wordId": "u5973-女の子",
+          "word": "女の子",
+          "reading": "おんなのこ",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.691,
+              "y": 0.655,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.691,
+            "y": 0.655,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.73,
+            "y": 0.69
+          }
+        },
+        {
+          "wordId": "u6614-昔",
+          "word": "昔",
+          "reading": "むかし",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "今よりずっと前のこと。",
+          "clueRuby": "今[いま]よりずっと前[まえ]のこと。",
+          "choices": [
+            "今",
+            "昔",
+            "明日"
+          ]
+        },
+        {
+          "wordId": "u898b-見つける",
+          "word": "見つける",
+          "reading": "みつける",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "さがしていたものが、どこにあるか分かること。",
+          "clueRuby": "さがしていたものが、どこにあるか分[わ]かること。",
+          "choices": [
+            "見つける",
+            "なくす",
+            "かくす"
+          ]
+        },
+        {
+          "wordId": "u5c0f-小さい",
+          "word": "小さい",
+          "reading": "ちいさい",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "同じようなものとくらべて、たてや横の長さが短いようす。",
+          "clueRuby": "同[おな]じようなものとくらべて、たてや横[よこ]の長[なが]さが短[みじか]いようす。",
+          "choices": [
+            "重い",
+            "明るい",
+            "小さい"
+          ]
+        },
+        {
+          "wordId": "u53d6-取る",
+          "word": "取る",
+          "reading": "とる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "目の前のものを手でつかんで、自分の方へよせること。",
+          "clueRuby": "目[め]の前[まえ]のものを手[て]でつかんで、自分[じぶん]の方[ほう]へよせること。",
+          "choices": [
+            "落とす",
+            "取る",
+            "待つ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w13-02",
+      "title": "美しく育つかぐや姫",
+      "image": "assets/scenes/w13-02.webp",
+      "targets": [
+        {
+          "wordId": "u6238-戸",
+          "word": "戸",
+          "reading": "と",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.091,
+              "y": 0.095,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.091,
+            "y": 0.095,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.13,
+            "y": 0.13
+          }
+        },
+        {
+          "wordId": "u7740-着物",
+          "word": "着物",
+          "reading": "きもの",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.801,
+              "y": 0.755,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.801,
+            "y": 0.755,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.84,
+            "y": 0.79
+          }
+        },
+        {
+          "wordId": "u9854-顔",
+          "word": "顔",
+          "reading": "かお",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.381,
+              "y": 0.395,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.381,
+            "y": 0.395,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.42,
+            "y": 0.43
+          }
+        },
+        {
+          "wordId": "u80b2-育てる",
+          "word": "育てる",
+          "reading": "そだてる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "子どもや生き物が大きくなるように、せわをすること。",
+          "clueRuby": "子[こ]どもや生[い]き物[もの]が大[おお]きくなるように、せわをすること。",
+          "choices": [
+            "育てる",
+            "見せる",
+            "読む"
+          ]
+        },
+        {
+          "wordId": "u7f8e-美しい",
+          "word": "美しい",
+          "reading": "うつくしい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "見たときなどに、きれいだと感じるようす。",
+          "clueRuby": "見[み]たときなどに、きれいだと感[かん]じるようす。",
+          "choices": [
+            "暗い",
+            "美しい",
+            "重い"
+          ]
+        },
+        {
+          "wordId": "u5927-大きくなる",
+          "word": "大きくなる",
+          "reading": "おおきくなる",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "子どものせがのびたり、木が高く育ったりすること。",
+          "clueRuby": "子[こ]どものせがのびたり、木[き]が高[たか]く育[そだ]ったりすること。",
+          "choices": [
+            "小さくなる",
+            "止まる",
+            "大きくなる"
+          ]
+        },
+        {
+          "wordId": "u5e78-幸せ",
+          "word": "幸せ",
+          "reading": "しあわせ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "うれしく、心が満たされていること。",
+          "clueRuby": "うれしく、心[こころ]が満[み]たされていること。",
+          "choices": [
+            "幸せ",
+            "心配",
+            "悲しみ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w13-03",
+      "title": "五人の貴公子と贈り物",
+      "image": "assets/scenes/w13-03.webp",
+      "targets": [
+        {
+          "wordId": "u4e94-五人",
+          "word": "五人",
+          "reading": "ごにん",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.211,
+              "y": 0.105,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.211,
+            "y": 0.105,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.25,
+            "y": 0.14
+          }
+        },
+        {
+          "wordId": "u7389-玉",
+          "word": "玉",
+          "reading": "たま",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.541,
+              "y": 0.395,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.541,
+            "y": 0.395,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.58,
+            "y": 0.43
+          }
+        },
+        {
+          "wordId": "u7bb1-箱",
+          "word": "箱",
+          "reading": "はこ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.611,
+              "y": 0.615,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.611,
+            "y": 0.615,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.65,
+            "y": 0.65
+          }
+        },
+        {
+          "wordId": "u7533-申し出る",
+          "word": "申し出る",
+          "reading": "もうしでる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "自分から、したいことや願いを相手に伝えること。",
+          "clueRuby": "自分[じぶん]から、したいことや願[ねが]いを相手[あいて]に伝[つた]えること。",
+          "choices": [
+            "聞く",
+            "申し出る",
+            "受け取る"
+          ]
+        },
+        {
+          "wordId": "u554f-問う",
+          "word": "問う",
+          "reading": "とう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "知りたいことを、相手にたずねること。",
+          "clueRuby": "知[し]りたいことを、相手[あいて]にたずねること。",
+          "choices": [
+            "答える",
+            "書く",
+            "問う"
+          ]
+        },
+        {
+          "wordId": "u7ae0-文章",
+          "word": "文章",
+          "reading": "ぶんしょう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "いくつかの文などをつないで、まとまりのある形にしたもの。",
+          "clueRuby": "いくつかの文[ぶん]などをつないで、まとまりのある形[かたち]にしたもの。",
+          "choices": [
+            "文章",
+            "数字",
+            "絵"
+          ]
+        },
+        {
+          "wordId": "u6c7a-決める",
+          "word": "決める",
+          "reading": "きめる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "いくつかの中から一つをえらんで、それにすること。",
+          "clueRuby": "いくつかの中[なか]から一[ひと]つをえらんで、それにすること。",
+          "choices": [
+            "考える",
+            "決める",
+            "待つ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w13-04",
+      "title": "月を見上げるかぐや姫",
+      "image": "assets/scenes/w13-04.webp",
+      "targets": [
+        {
+          "wordId": "u6708-月",
+          "word": "月",
+          "reading": "つき",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.091,
+              "y": 0.115,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.091,
+            "y": 0.115,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.13,
+            "y": 0.15
+          }
+        },
+        {
+          "wordId": "u661f-星",
+          "word": "星",
+          "reading": "ほし",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.381,
+              "y": 0.085,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.381,
+            "y": 0.085,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.42,
+            "y": 0.12
+          }
+        },
+        {
+          "wordId": "u5ead-庭",
+          "word": "庭",
+          "reading": "にわ",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.251,
+              "y": 0.775,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.251,
+            "y": 0.775,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.29,
+            "y": 0.81
+          }
+        },
+        {
+          "wordId": "u60f3-想ぞう",
+          "word": "想ぞう",
+          "reading": "そうぞう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "目の前にないものや、まだ起きていないことを、頭の中に思いうかべること。",
+          "clueRuby": "目[め]の前[まえ]にないものや、まだ起[お]きていないことを、頭[あたま]の中[なか]に思[おも]いうかべること。",
+          "choices": [
+            "想ぞう",
+            "読書",
+            "運動"
+          ]
+        },
+        {
+          "wordId": "u7531-理由",
+          "word": "理由",
+          "reading": "りゆう",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "どうしてそうなったのかを説明するときの、わけ。",
+          "clueRuby": "どうしてそうなったのかを説明[せつめい]するときの、わけ。",
+          "choices": [
+            "結果",
+            "理由",
+            "名前"
+          ]
+        },
+        {
+          "wordId": "u60b2-悲しい",
+          "word": "悲しい",
+          "reading": "かなしい",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "大切な人と別れるときなどに、心がつらくなるようす。",
+          "clueRuby": "大切[たいせつ]な人[ひと]と別[わか]れるときなどに、心[こころ]がつらくなるようす。",
+          "choices": [
+            "楽しい",
+            "明るい",
+            "悲しい"
+          ]
+        },
+        {
+          "wordId": "u8868-表す",
+          "word": "表す",
+          "reading": "あらわす",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "気持ちや考えを、言葉や絵などで人に分かるようにすること。",
+          "clueRuby": "気持[きも]ちや考[かんが]えを、言葉[ことば]や絵[え]などで人[ひと]に分[わ]かるようにすること。",
+          "choices": [
+            "表す",
+            "かくす",
+            "消す"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w13-05",
+      "title": "月の世界へ帰る",
+      "image": "assets/scenes/w13-05.webp",
+      "targets": [
+        {
+          "wordId": "u96f2-雲",
+          "word": "雲",
+          "reading": "くも",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.621,
+              "y": 0.185,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.621,
+            "y": 0.185,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.66,
+            "y": 0.22
+          }
+        },
+        {
+          "wordId": "u8eca-車",
+          "word": "車",
+          "reading": "くるま",
+          "grade": 1,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.451,
+              "y": 0.075,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.451,
+            "y": 0.075,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.49,
+            "y": 0.11
+          }
+        },
+        {
+          "wordId": "u7fbd-羽ごろも",
+          "word": "羽ごろも",
+          "reading": "はごろも",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "scene",
+          "regions": [
+            {
+              "x": 0.481,
+              "y": 0.475,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.481,
+            "y": 0.475,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.52,
+            "y": 0.51
+          }
+        },
+        {
+          "wordId": "u5e30-帰る",
+          "word": "帰る",
+          "reading": "かえる",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "もといた場所や、自分の家にもどること。",
+          "clueRuby": "もといた場所[ばしょ]や、自分[じぶん]の家[いえ]にもどること。",
+          "choices": [
+            "進む",
+            "帰る",
+            "出る"
+          ]
+        },
+        {
+          "wordId": "u53bb-去る",
+          "word": "去る",
+          "reading": "さる",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "今いるところからはなれていくこと。",
+          "clueRuby": "今[いま]いるところからはなれていくこと。",
+          "choices": [
+            "集まる",
+            "待つ",
+            "去る"
+          ]
+        },
+        {
+          "wordId": "u9060-遠い",
+          "word": "遠い",
+          "reading": "とおい",
+          "grade": 2,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "ここからその場所まで、きょりが長いようす。",
+          "clueRuby": "ここからその場所[ばしょ]まで、きょりが長[なが]いようす。",
+          "choices": [
+            "遠い",
+            "近い",
+            "低い"
+          ]
+        },
+        {
+          "wordId": "u9762-表面",
+          "word": "表面",
+          "reading": "ひょうめん",
+          "grade": 3,
+          "reviewStatus": "approved_preview",
+          "mode": "meaning",
+          "clue": "つくえの上やボールの外がわのように、ものの外から見えるところ。",
+          "clueRuby": "つくえの上[うえ]やボールの外[そと]がわのように、ものの外[そと]から見[み]えるところ。",
+          "choices": [
+            "中身",
+            "表面",
+            "中心"
           ]
         }
       ]

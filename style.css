@@ -702,3 +702,7 @@ body.master-title-view #save-warning:not([hidden]){position:fixed;top:0;z-index:
 .world-study-list{display:grid;gap:8px;width:min(100%,660px)}
 .world-study-list button{white-space:normal;text-align:left;line-height:1.35;min-height:44px}
 .study-progress-button{font-size:clamp(10px,1.2vw,16px);min-height:0;padding:3px 8px;margin-left:6px;white-space:normal}
+
+/* WORLD 16 STAGE 06: fit the stage button beside the tamatebako at the near-right edge. */
+.stagecanvas.w12 > .stageentry:last-child{left:auto!important;right:.6%;width:max(60px,8%);max-width:none;transform:translate(0,-50%)}
+.stagecanvas.w12 > .stageentry:last-child .stagelabel{max-width:4em;overflow-wrap:anywhere}
