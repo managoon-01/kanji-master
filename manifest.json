@@ -998,5 +998,61 @@
       768,
       768
     ]
+  },
+  {
+    "source": "WORLD 18 正式採用 exec-92e46a4f-1698-40f8-922c-ce414492865a.png",
+    "path": "assets/scenes/w14-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 18 正式採用 exec-3920b8b9-02bf-41f2-a278-3ab5211a2542.png",
+    "path": "assets/scenes/w14-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 18 正式採用 exec-e8dc2fb9-4c99-47ed-9d1f-3525730d0db8.png",
+    "path": "assets/scenes/w14-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 18 正式採用 exec-7406f737-4aaa-40fa-97d3-c94fd2983888.png",
+    "path": "assets/scenes/w14-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 18 正式採用 exec-359c92ad-56aa-4037-a227-0ab2edbc8600.png",
+    "path": "assets/scenes/w14-05.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "WORLD 18 正式採用 exec-2ce17805-8b2f-4558-bda5-aa863472154a.png",
+    "path": "assets/maps/stage-map-w14.webp",
+    "size": [
+      1670,
+      941
+    ]
+  },
+  {
+    "source": "WORLD 18 正式採用 exec-aecd9719-541d-4dd7-849b-dd62cd94e395.png",
+    "path": "assets/badges/w14.png",
+    "size": [
+      768,
+      768
+    ]
   }
 ]

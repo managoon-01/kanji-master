@@ -706,3 +706,19 @@ body.master-title-view #save-warning:not([hidden]){position:fixed;top:0;z-index:
 /* WORLD 16 STAGE 06: fit the stage button beside the tamatebako at the near-right edge. */
 .stagecanvas.w12 > .stageentry:last-child{left:auto!important;right:.6%;width:max(60px,8%);max-width:none;transform:translate(0,-50%)}
 .stagecanvas.w12 > .stageentry:last-child .stagelabel{max-width:4em;overflow-wrap:anywhere}
+
+
+/* WORLD 18 story passages — scoped to story adventure; common card dimensions remain intact. */
+.learning .story-area{gap:8px;min-width:0;overflow-y:auto;overscroll-behavior:contain}
+.learning .story-area h3{flex:0 0 auto}
+.learning .story-copy{margin:0;padding:4px 2px;line-height:1.95;font-size:clamp(16px,2vw,26px);overflow-wrap:anywhere;white-space:normal;word-break:normal;min-width:0}
+.learning .story-copy>.cluetext{display:inline;font-size:inherit;line-height:inherit;white-space:normal;overflow-wrap:anywhere}
+.learning .story-copy ruby{ruby-position:over}
+.learning .story-copy rt{font-size:.5em;line-height:1.1}
+.learning .story-copy .story-blank{display:inline-flex;vertical-align:middle;margin:.12em .12em;max-height:none;position:relative;flex-shrink:0}
+.learning .story-copy .story-blank:not(.placed){background:#fffdf7;border:2px dashed #42634c}
+.learning .story-copy .story-known-word{white-space:nowrap}
+@media(max-width:650px) and (orientation:portrait),(max-height:420px){
+ .learning .story-area{height:auto;max-height:none;overflow:visible}
+ .learning .story-copy{font-size:clamp(17px,3.6vw,24px);line-height:1.9}
+}
