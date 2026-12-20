@@ -1222,5 +1222,45 @@
       1254,
       1254
     ]
+  },
+  {
+    "path": "assets/maps/world-stories-phase1.webp",
+    "source": "phase1.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "path": "assets/maps/world-stories-phase2.webp",
+    "source": "phase2.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "path": "assets/globes/world-stories-phase1.webp",
+    "source": "globe1.webp",
+    "size": [
+      836,
+      941
+    ]
+  },
+  {
+    "path": "assets/globes/world-stories-phase2.webp",
+    "source": "globe2.webp",
+    "size": [
+      836,
+      941
+    ]
+  },
+  {
+    "path": "assets/video/world-stories-unlock.mp4",
+    "source": "WORLD_STORIES_UNLOCK_STEP03.mp4",
+    "size": [
+      1920,
+      1080
+    ]
   }
 ]

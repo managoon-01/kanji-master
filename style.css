@@ -746,3 +746,35 @@ body.master-title-view #save-warning:not([hidden]){position:fixed;top:0;z-index:
     min-height: 26px;
   }
 }
+
+.world-story-map{background:#09173c}
+.world-story-hud{z-index:3}
+.world-story-hud .mapsettings{font-size:clamp(10px,1.5vw,17px)}
+.world-story-title{position:absolute;transform:translate(-50%,-50%);width:25%;display:grid;justify-items:center;gap:0;padding:2px 3px;color:#fff1ce;background:#0a1639e6;border:1px solid #c9a66c;border-radius:999px;font-size:clamp(8px,1.45vw,20px);line-height:1.15;text-align:center;min-height:24px}
+.world-story-title small{font-size:.65em;color:#dce1f7}
+.world-story-entrance{position:absolute;z-index:3;right:2%;top:11%;font-size:clamp(9px,1.5vw,18px)}
+.world-story-intro{position:fixed;inset:0;z-index:3000;display:grid;place-items:center;background:#0b1c45}
+.world-story-intro video{width:100%;height:100%;object-fit:contain}
+.world-story-skip{position:absolute;bottom:max(16px,env(safe-area-inset-bottom));right:16px;border:1px solid #d8c39a;background:#172749ed;color:#fff6df;padding:8px 16px;border-radius:999px}
+.world-story-book{position:relative;isolation:isolate;border:3px solid #be9754;border-radius:14px;background:#fbf0d4;box-shadow:inset 0 0 25px #b6905922;perspective:1100px}
+.world-story-book .story-area{background:#fff9e8;box-shadow:inset 8px 0 13px #9f773e26}
+.world-story-opening{animation:ws-book-open .65s ease-out both}
+.world-story-turn{position:absolute;inset:0;z-index:6;overflow:hidden;pointer-events:none}
+.world-story-turn i{position:absolute;left:var(--x);top:var(--y);font:normal var(--s) system-ui;color:#fff;text-shadow:0 0 8px #cedeff,0 0 17px #87b8fb;animation:ws-book-star .98s var(--d) ease-out both}
+.world-story-trail{position:absolute;left:calc(7% + 4% * var(--arc));top:calc(35% + 3% * var(--arc));width:calc(84% - 5% * var(--arc));height:calc(46% - 4% * var(--arc));transform:rotate(calc(-17deg + 6deg * var(--arc)));border-radius:50%;border-top:2px solid #fff;box-shadow:0 -5px 16px -4px #d5eaff;animation:ws-book-trail 1s calc(32ms * var(--arc)) ease-out both}
+.world-story-leaf{position:absolute;inset:0 0 0 50%;transform-origin:left center;background:linear-gradient(110deg,#f0dfbb,#fff9e8 70%,#bca685);animation:ws-book-leaf .55s ease-in-out .63s both}
+.world-story-medal-room .medalheading{z-index:2}
+.world-story-shelf{position:absolute;inset:11% 12% 9%;z-index:1;border:2px solid #c9a56a;border-radius:16px;background:radial-gradient(ellipse at top,#284175,#0a1739 72%);padding:1.4% 2%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));justify-items:center;gap:4%;color:#fff3da}
+.world-story-shelf.globe-shelf{display:flex;justify-content:center;align-items:center}
+.world-story-slot{min-width:0;width:100%;padding:0;display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;gap:2px;border:0;background:none;color:#fff1cc;text-align:center;font-size:clamp(8px,1.44vw,18px)}
+.world-story-slot-art{width:80%;min-height:0;display:grid;place-items:center;background:#0c1a3c90;border:1px solid #c2996080;border-radius:12px;overflow:hidden}
+.world-story-slot-art img{height:100%;max-height:100%;width:100%;object-fit:contain}
+.globe-shelf .world-story-slot{height:90%;width:43%}
+.world-story-cover{background:#fff6df;border:2px solid #b79158}
+.world-story-reward-image{display:block;max-width:min(420px,100%);max-height:60vh;object-fit:contain;margin:8px auto}
+@keyframes ws-book-open{from{opacity:.45;transform:scale(.94) rotateY(-22deg)}to{opacity:1;transform:scale(1) rotateY(0)}}
+@keyframes ws-book-star{0%{opacity:0;transform:scale(.3)}35%{opacity:1;transform:scale(1.15)}100%{opacity:0;transform:translate(24px,-14px) scale(.35)}}
+@keyframes ws-book-trail{0%{opacity:0;clip-path:inset(0 100% 0 0)}50%{opacity:.85;clip-path:inset(0 0 0 0)}100%{opacity:0}}
+@keyframes ws-book-leaf{0%{opacity:0;transform:rotateY(0)}18%,90%{opacity:1}100%{opacity:0;transform:rotateY(-174deg)}}
+@media(max-width:650px){.world-story-leaf{inset:0}.world-story-hud{inset:1% 1% auto}}
+@media(prefers-reduced-motion:reduce){.world-story-turn{display:none}.world-story-opening{animation:none}}

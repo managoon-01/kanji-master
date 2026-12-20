@@ -145,13 +145,13 @@ let reviewing=false, reviewMistakes=0;
 const recordKey=t=>stage.id+':'+t.wordId;
 function record(t,ok){const k=recordKey(t),r=state.records[k]||{attempts:0,correct:0,wrong:0,needsReview:false};r.attempts++;if(ok){r.correct++;if(reviewing)r.needsReview=false}else{r.wrong++;r.needsReview=true}r.last=new Date().toISOString();state.records[k]=r;if(!ok)masteryWrong(k,r.last);save()}
 
-function save(){syncWorldMedals();syncSecretGlobes();syncAreaGlobes();syncMasterTitle();state.unlocked=thresholds.flatMap((n,i)=>conditionMet(n)?[i]:[]);try{localStorage.setItem(key,JSON.stringify(state))}catch(e){document.getElementById('save-warning').hidden=false}document.getElementById('stars').replaceChildren(operationImage('star'),document.createTextNode(' '+balance()))}
+function save(){syncWorldStories();syncWorldMedals();syncSecretGlobes();syncAreaGlobes();syncMasterTitle();state.unlocked=thresholds.flatMap((n,i)=>conditionMet(n)?[i]:[]);try{localStorage.setItem(key,JSON.stringify(state))}catch(e){document.getElementById('save-warning').hidden=false}document.getElementById('stars').replaceChildren(operationImage('star'),document.createTextNode(' '+balance()))}
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
 function btn(txt,fn,cls){const b=el('button',txt,cls);b.onclick=e=>{if(!b.classList.contains("matchcard")&&!b.classList.contains("plot")&&!b.dataset.silent)playCue("click");fn(e)};return b}
 let hintTimer, resumeLearning=null;
 let matchFaceObserver=null;
 
-function clear(){if(document.body.classList.contains('master-title-view')){stopAudio();document.body.classList.remove('master-title-view')}matchFaceObserver?.disconnect();matchFaceObserver=null;pauseNotebookClock();if(window.speechSynthesis)window.speechSynthesis.cancel();resumeLearning=null;app.classList.remove("settingsview");document.body.classList.remove("learning","titlepage","worldmap","stagemap","rewardroom","reviewroom");clearTimeout(hintTimer);window.scrollTo(0,0);if(drag){drag.g.remove();drag=null}app.replaceChildren();apply();save()}
+function clear(){worldStoryCancelTurn();if(document.body.classList.contains('master-title-view')){stopAudio();document.body.classList.remove('master-title-view')}matchFaceObserver?.disconnect();matchFaceObserver=null;pauseNotebookClock();if(window.speechSynthesis)window.speechSynthesis.cancel();resumeLearning=null;app.classList.remove("settingsview");document.body.classList.remove("learning","titlepage","worldmap","stagemap","rewardroom","reviewroom");clearTimeout(hintTimer);window.scrollTo(0,0);if(drag){drag.g.remove();drag=null}app.replaceChildren();apply();save()}
 function tile(s,txt,fn,disabled=false){const b=btn('',fn,'tile');b.disabled=disabled;const im=el('img');im.src=s.image;im.alt='';b.append(im,el('span',txt));return b}
 let menuOpened=false;
 const worldNames={w01:'自然',w02:'学校',w03:'家',w04:'町',w05:'動物園',w06:'海と水族館',w07:'買い物',w08:'運動会',w10:'夜空',w09:'田畑',w21:'春',w22:'夏祭り',w23:'秋',w24:'冬',w11:'桃太郎',w12:'浦島太郎',w13:'かぐや姫',w14:'花さかじいさん',w15:'おむすびころりん',w16:'かさじぞう',w17:'一寸ぼうし'};
@@ -175,7 +175,7 @@ let activeArea=null;
 function storyNotice(){activeArea=null;clear();const h=el("section",undefined,"hero");h.append(operationLabel(el("h1"),"locked","物語エリア"),el("p","自然エリアと生活エリアの すべてのステージを クリアしよう！"),el("p","クリアしたステージ："+storyProgress()+" / "+storyStageIds.length));const p=el("progress");p.max=storyStageIds.length;p.value=storyProgress();p.setAttribute("aria-label","物語エリアの解放までの進みぐあい");h.append(p,btn("地図にもどる",worlds,"primary"));app.append(h)}
 function areaEntry(id){if(id==="story"&&!storyUnlocked())return storyNotice();const area=areas[id];if(!area)return worlds();activeArea=id;clear();document.body.classList.add('worldmap');const map=el('section',undefined,'worldcanvas areacanvas area-'+id);const bg=el('img',undefined,'worldbackground');bg.src='assets/maps/area-'+id+'.webp';bg.alt=area[0]+'エリアの地図';map.append(bg);const hud=el('div',undefined,'maphud areahud');const back=iconButton('地図','back',worlds,'mapsettings');const title=el('h1',area[0]+'エリア','areatitle');const wallet=el('div',undefined,'mapwallet');const star=el('img');star.src='assets/icons/star.png';star.alt='星';wallet.append(star,el('strong',String(balance())));hud.append(back,title,wallet,iconButton('設定','settings',()=>settings(()=>areaEntry(id)),'mapsettings'));map.append(hud);
  for(const [wid,name,x,y,need] of area[1]){const ss=stages.filter(s=>s.id.startsWith(wid));const ready=ss.length>0, locked=!conditionMet(need);const b=btn('',()=>ready&&!locked?world(wid):areaNotice(id,name,need),'mapentry areaworld '+(locked?'conditionlocked':ready?'available':'pending'));b.style.left=x+'%';if(id==='story')b.style.setProperty('--story-button-y',y+'%');else b.style.top=y+'%';b.append(el('span',name));b.setAttribute('aria-label','WORLD '+displayWorldNumber(wid)+' '+name);if(locked){const im=el('img',undefined,'arealock');im.src='assets/icons/locked.png';im.alt='';b.append(im,el('small','星 '+need+'こ'))}else if(!ready)b.append(el('small',need!==undefined?'条件クリア・じゅんび中':'じゅんび中'));else{b.append(el('small',worldRewardProgress(wid).completed+' / '+worldRewardProgress(wid).planned));if(worldComplete(wid)){const im=badgeImage(wid);im.className='mapmedal';b.append(im)}}map.append(b)}
- const nav=el('nav',undefined,'mapnav');nav.setAttribute('aria-label','共通メニュー');for(const [label,icon,fn] of [['ぼうけん','adventure',worlds],['自分の家','home',houseEntry],['ふく習','review',review],['学習記ろく','records',records]])nav.append(iconButton(label,icon,fn,'mapnavbutton'));nav.firstChild.setAttribute('aria-current','page');app.append(map,nav)}
+ const nav=el('nav',undefined,'mapnav');nav.setAttribute('aria-label','共通メニュー');for(const [label,icon,fn] of [['ぼうけん','adventure',worlds],['自分の家','home',houseEntry],['ふく習','review',review],['学習記ろく','records',records]])nav.append(iconButton(label,icon,fn,'mapnavbutton'));nav.firstChild.setAttribute('aria-current','page');app.append(map,nav);if(id==='story')worldStoryAttachEntrance(map)}
 function areaNotice(id,name,need){clear();const h=el('section',undefined,'hero');h.append(el('h1',name),el('p',!conditionMet(need)?'集めた星が あと '+(need-total())+'こ 必要です。':'じゅんび中です。'),el('p',need!==undefined?'集めた星：'+total()+'こ ／ '+need+'こ':''),btn('エリアにもどる',()=>areaEntry(id),'primary'));app.append(h)}
 function houseEntry(){selectedItem=null;const map=room('house','自分の家',worlds,houseEntry);for(const [label,icon,fn,x,y] of [['お店','shop',shop,76,57],['たからもの図鑑','collection',collection,17,51],['メダルの部屋','medal',medals,39,35],['自分の庭','garden',garden,89,79]]){const b=iconButton(label,icon,fn,'roomentry');b.style.left=x+'%';b.style.top=y+'%';map.append(b)}appendMasterTitleDisplay(map)}
 function worlds(){if(pendingMasterTitle())return masterTitleNext();activeArea=null;menuOpened=true;reviewing=false;selectedItem=null;clear();document.body.classList.add('worldmap');const map=el('section',undefined,'worldcanvas');const bg=el('img',undefined,'worldbackground');bg.src='assets/maps/world-map.webp';bg.alt='5つのエリアと中央の自分の家がある島の地図';map.append(bg);const hud=el('div',undefined,'maphud');const wallet=el('div',undefined,'mapwallet');const star=el('img');star.src='assets/icons/star.png';star.alt='星';wallet.append(star,el('strong',String(balance())));hud.append(wallet,iconButton('設定','settings',()=>settings(worlds),'mapsettings'));map.append(hud);
@@ -189,7 +189,7 @@ function world(id){const entry=displayWorlds.find(w=>w[0]===id);if(areas.story[1
 ss.forEach((s,i)=>{const status=stageStatus(s,i,ss),[x,y]=stagePositions[id][i];const b=btn('',()=>start(s),'mapentry stageentry '+status);b.style.left=x+'%';b.style.top=y+'%';b.disabled=status==='locked'||status==='excluded';const num=el('span',String(i+1),'stagenumber');if(status==='cleared'||status==='locked'){const im=el('img');im.src='assets/icons/'+(status==='cleared'?'star':'locked')+'.png';im.alt='';num.append(im)}if(id!=='w05')b.append(num,el('span',s.title,'stagelabel'));b.append(el('small',({cleared:'クリア',next:'ちょうせん',locked:'まだ',excluded:'学年の対象外'})[status]));b.setAttribute('aria-label',(i+1)+' '+s.title+' '+b.lastChild.textContent);map.append(b)});
 const nav=el('nav',undefined,'mapnav');nav.setAttribute('aria-label','共通メニュー');for(const [label,icon,fn] of [['ぼうけん','adventure',worlds],['自分の家','home',houseEntry],['ふく習','review',review],['学習記ろく','records',records]])nav.append(iconButton(label,icon,fn,'mapnavbutton'));nav.firstChild.setAttribute('aria-current','page');app.append(map,nav)}
 function shuffled(items){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function start(s){reviewing=false;stage=s;qi=0;order=shuffled(eligible(s));if(!order.length){world(s.id.slice(0,3));return}if(cfg().count&&order.length>cfg().count){order=order.slice().sort((a,b)=>Number(state.earned.includes(s.id+':'+a.wordId))-Number(state.earned.includes(s.id+':'+b.wordId))||0).slice(0,cfg().count)}order=shuffled(order);question()}
+function start(s){const book=worldStoryBookOf(s.id);if(book){if(!worldStoryState().unlocked)return areaEntry('story');if(!worldStoryPages(book.id).includes(s)||!eligible(s).length)return worldStoryCover(book.id);}reviewing=false;stage=s;qi=0;order=shuffled(eligible(s));if(!order.length){world(s.id.slice(0,3));return}if(cfg().count&&order.length>cfg().count){order=order.slice().sort((a,b)=>Number(state.earned.includes(s.id+':'+a.wordId))-Number(state.earned.includes(s.id+':'+b.wordId))||0).slice(0,cfg().count)}order=shuffled(order);question()}
 function clueText(t){const n=el('span',undefined,'cluetext');const a=t.clueRuby||t.clue;let last=0;for(const m of a.matchAll(/([一-龯々]+)\[([^\]]+)\]/g)){n.append(document.createTextNode(a.slice(last,m.index)));const r=el('ruby');r.append(document.createTextNode(m[1]),el('rt',m[2]));n.append(r);last=m.index+m[0].length}n.append(document.createTextNode(a.slice(last)));return n}
 // Return the closest non-overlapping centers, in pixels, without reducing the common card size.
 function arrangeSceneFrames(points,width,height,cardW,cardH){
@@ -245,9 +245,10 @@ function storyText(parent,stage,meanings,makeFrame){
 function question(){
  clear();document.body.classList.add("learning");const hintMode=()=>cfg().rubyMode==='hint';const batch=[...order], placed=new Set(), frames=new Map(), cards=new Map();let selected=null, revealed=false, hinted=null, hintButton=null;
  const scene=stage.targets.filter(t=>t.mode==='scene'&&batch.includes(t)), meanings=shuffled(batch.filter(t=>t.mode==='meaning'));
- const top=el('div',undefined,'learningtop');top.append(operationLabel(btn('',()=>reviewing?review():world(stage.id.slice(0,3))),'back','もどる'),el('h2',stage.title));app.append(top);
+ const top=el('div',undefined,'learningtop');top.append(operationLabel(btn('',()=>reviewing?review():worldStoryBookOf(stage.id)?worldStoryMap(worldStoryBookOf(stage.id).phase):world(stage.id.slice(0,3))),'back','もどる'),el('h2',stage.title));app.append(top);
  const progress=el('p'),bar=el('div',undefined,'bar'),fill=el('div');bar.append(fill);top.append(progress,bar);
  const board=el('div',undefined,'matchboard'),pic=el('div',undefined,'picture'),img=el('img');img.src=stage.image;img.alt=stage.title;if(stage.id==='w06-03')pic.classList.add('wide-scene');pic.append(img);board.append(pic);
+ if(!reviewing&&worldStoryBookOf(stage.id))worldStoryOpenLearning(stage,board);
  const storyMode=!reviewing&&typeof stage.storyRuby==='string'&&stage.storyRuby.length>0;const meaningArea=el('div',undefined,'meaningarea');if(meanings.length||storyMode){if(storyMode)meaningArea.classList.add('story-area');meaningArea.append(el('h3',storyMode?(meanings.length?'お話を かんせいさせよう':'お話を よもう'):'ことばの いみ（絵だけではわからないことば）'));board.append(meaningArea)}
  const tray=el('div',undefined,'cardtray'),feedback=el('p','カードをえらんで、合うわくにおこう。','feedback');feedback.setAttribute('role','status');
  const controls=el('div',undefined,'actions');const foot=el("div",undefined,"learningfoot");foot.append(controls,feedback);app.append(board,tray,foot);
@@ -285,7 +286,7 @@ function question(){
  let hintDeadline=0;function arm(delay=15000){clearTimeout(hintTimer);hintDeadline=0;if(!hintMode()||placed.size===batch.length)return;hintDeadline=Date.now()+delay;hintTimer=setTimeout(()=>{hintDeadline=0;if(!app.contains(tray))return;const t=selected||[...cards.keys()][0];if(t){hinted=t;refreshHint();playCue("hint")}},delay)}
  function refreshHint(){if(hintButton){operationLabel(hintButton,'hint',revealed?'ふりがなを けす':'よみのヒント');hintButton.setAttribute('aria-pressed',String(revealed))}for(const t of placed)face(frames.get(t),t,revealed);for(const [t,f] of frames)f.classList.toggle('matchhint',t===hinted&&!placed.has(t));for(const [t,c] of cards){c.classList.toggle('matchhint',t===hinted);face(c,t,revealed||t===hinted)}}
  function select(t){playCue("select");selected=t;for(const [x,c] of cards)c.setAttribute('aria-pressed',String(x===t));hinted=null;refreshHint();arm()}
- function attempt(target,source=selected){if(!source||placed.has(target)||placed.has(source))return;const ok=source===target;record(source,ok);if(!ok){playCue("wrong");if(reviewing)reviewMistakes++;feedback.textContent='もういちど やってみよう。';arm();return}placed.add(source);const id=recordKey(source);const before=total();earnAnswer(id,reviewing);save();playCue(["correct",...rewardCues(before,total())]);const f=frames.get(source);face(f,source,revealed||source===hinted);f.disabled=true;f.classList.add('placed');f.classList.remove('matchhint');matchFaceObserver?.unobserve(cards.get(source));cards.get(source).remove();cards.delete(source);selected=null;hinted=null;feedback.textContent='○ せいかい！';update();if(placed.size===batch.length){clearTimeout(hintTimer);controls.append(btn('クリア！',()=>reviewing?nextReview():finish(),'primary'));feedback.textContent='ぜんぶ おけたね！';playCue("clear")}else arm()}
+ function attempt(target,source=selected){if(!source||placed.has(target)||placed.has(source))return;const ok=source===target;record(source,ok);if(!ok){playCue("wrong");if(reviewing)reviewMistakes++;feedback.textContent='もういちど やってみよう。';arm();return}placed.add(source);const id=recordKey(source);const before=total();earnAnswer(id,reviewing);save();playCue(["correct",...rewardCues(before,total())]);const f=frames.get(source);face(f,source,revealed||source===hinted);f.disabled=true;f.classList.add('placed');f.classList.remove('matchhint');matchFaceObserver?.unobserve(cards.get(source));cards.get(source).remove();cards.delete(source);selected=null;hinted=null;feedback.textContent='○ せいかい！';update();if(placed.size===batch.length){clearTimeout(hintTimer);if(!reviewing&&worldStoryBookOf(stage.id)){feedback.textContent='つぎのページへ';worldStoryPageCleared(stage,board);return}controls.append(btn('クリア！',()=>reviewing?nextReview():finish(),'primary'));feedback.textContent='ぜんぶ おけたね！';playCue("clear")}else arm()}
  function add(t){const c=btn('',()=>select(t),'matchcard traycard');c.setAttribute('aria-pressed','false');face(c,t,revealed);cards.set(t,c);tray.append(c);fitFace(c);matchFaceObserver?.observe(c);c.onpointerdown=e=>{if(e.button!==0)return;const g=el('div',undefined,'ghost matchcard');g.style.width=c.offsetWidth+'px';g.style.height=c.offsetHeight+'px';face(g,t,revealed||t===hinted);document.body.append(g);fitFace(g);drag={g,x:e.clientX,y:e.clientY};c.setPointerCapture(e.pointerId);move(e)};function move(e){if(drag){drag.g.style.left=e.clientX+'px';drag.g.style.top=e.clientY+'px'}}c.onpointermove=move;c.onpointerup=e=>{if(!drag)return;const d=drag;d.g.remove();drag=null;if(Math.hypot(e.clientX-d.x,e.clientY-d.y)<8)return;playCue("select");const f=document.elementFromPoint(e.clientX,e.clientY)?.closest('.matchcard');for(const [target,node] of frames)if(node===f){attempt(target,t);break}};c.onpointercancel=()=>{if(drag)drag.g.remove();drag=null}}
  function update(){progress.textContent=`おけたカード ${placed.size} / ${batch.length}`;fill.style.width=100*placed.size/batch.length+'%';for(const t of batch)if(cards.size<limit&&!placed.has(t)&&!cards.has(t))add(t);refreshHint()}
  function syncHintButton(){if(!hintMode()){hintButton?.remove();hintButton=null;return}if(!hintButton){hintButton=btn('よみのヒント',()=>{revealed=!revealed;hinted=null;refreshHint();if(revealed)playCue('hint')});controls.prepend(hintButton)}refreshHint()}syncHintButton();update();observeFaces();arm();
@@ -504,7 +505,7 @@ function appendRewardSlot(map,e,i){
 function rewardDetail(e,returnPage){
  const back=()=>{medalPage=returnPage;medals();app.querySelector('[data-reward-id="'+e.id+'"]')?.focus({preventScroll:true})};
  const map=room('medals','メダルのへや',back,()=>rewardDetail(e,returnPage));map.classList.add('reward-detail-room');map.querySelector('.maphud').remove();
- const close=btn('↩',back,'medalback');close.setAttribute('aria-label','展示にもどる');map.append(close,el('strong',(returnPage+1)+' / 5 ページ','medalcount'));
+ const close=btn('↩',back,'medalback');close.setAttribute('aria-label','展示にもどる');map.append(close,el('strong',(returnPage+1)+' / '+(5+worldStoryMedalPages().length)+' ページ','medalcount'));
  const section=el('section',undefined,'reward-detail-panel '+(e.earned?'earned':'unearned'));
  const art=rewardArtwork(e),info=el('div',undefined,'reward-detail-info');art.querySelector('.medal-preparing')?.remove();
  info.append(el('p',e.number,'reward-detail-number'),el('h1',e.title),el('p',e.earned?(e.kind==='normal'?(areas.story[1].some(w=>w[0]===e.id)?'手に入れた ピンズ':'手に入れた メダル'):'手に入れた たからもの'):rewardStatus(e),'reward-detail-status'));
@@ -521,12 +522,12 @@ function areaGlobeDetail(id){if(pendingAreaGlobe(id))return areaGlobeAward(id);r
 function appendAreaGlobeSlots(map){areaOrder.forEach((id,i)=>appendRewardSlot(map,rewardEntry('area',id),i))}
 function medals(){
  const map=room('medals','メダルのへや',houseEntry,medals);map.querySelector('.maphud').remove();
- const entries=displayWorlds.filter(([id])=>!secretStageIds[id]),max=5;
+ const entries=displayWorlds.filter(([id])=>!secretStageIds[id]),extraPages=worldStoryMedalPages(),max=5+extraPages.length;
  medalPage=Math.max(0,Math.min(medalPage,max-1));const change=n=>{medalPage=n;medals()};
- const title=el('h1',medalPage===4?'エリアの宝物':medalPage===3?'ひみつの宝物':'メダルのへや',medalPage>=3?'medalheading globe-heading':'medalheading');
+ const title=el('h1',medalPage>=5?worldStoryMedalTitle(extraPages[medalPage-5]):medalPage===4?'エリアの宝物':medalPage===3?'ひみつの宝物':'メダルのへや',medalPage>=3?'medalheading globe-heading':'medalheading');
  map.append(title,el('strong',(medalPage+1)+' / '+max+' ページ','medalcount'));
  const back=btn('↩',houseEntry,'medalback');back.setAttribute('aria-label','自分の家へ戻る');map.append(back);
- if(medalPage===4)appendAreaGlobeSlots(map);else if(medalPage===3)appendGlobeSlots(map);else entries.slice(medalPage*8,medalPage*8+8).forEach(([id],i)=>appendRewardSlot(map,rewardEntry('normal',id),i));
+ if(medalPage>=5)worldStoryShelves(map,extraPages[medalPage-5]);else if(medalPage===4)appendAreaGlobeSlots(map);else if(medalPage===3)appendGlobeSlots(map);else entries.slice(medalPage*8,medalPage*8+8).forEach(([id],i)=>appendRewardSlot(map,rewardEntry('normal',id),i));
  for(const [delta,cls,txt] of [[-1,'prev','◀'],[1,'next','▶']]){const b=btn(txt,()=>change(medalPage+delta),'medalarrow '+cls);b.disabled=medalPage+delta<0||medalPage+delta>=max;b.setAttribute('aria-label',delta<0?'前のページ':'次のページ');map.append(b)}
  const dots=el('nav',undefined,'medaldots');dots.setAttribute('aria-label','展示ページ');
  for(let i=0;i<max;i++){const b=btn('',()=>change(i),'medaldot');b.setAttribute('aria-label',(i+1)+'ページ');if(i===medalPage)b.setAttribute('aria-current','page');dots.append(b)}map.append(dots);
@@ -550,7 +551,7 @@ function nbMeaning(text,avoid=''){return String(text||'').split(/(\s+|[、。・
 function nbClue(t){const n=el('span',undefined,'cluetext nb-clue'),a=t.clueRuby||t.clue;let pos=0;for(const m of a.matchAll(/([一-龯々]+)\[([^\]]+)\]/g)){n.append(document.createTextNode(a.slice(pos,m.index)));if([...m[1]].every(c=>nbGrade12.has(c)||c==='々')){const ruby=el('ruby',m[1]);ruby.append(el('rt',m[2]));n.append(ruby)}else n.append(document.createTextNode(m[2]));pos=m.index+m[0].length}n.append(document.createTextNode(a.slice(pos)));return n}
 function reviewCoverArt(i){const n=el('span',undefined,'review-art');n.setAttribute('aria-hidden','true');const card=(k,cls='')=>el('span',k,'review-art-card '+cls);const arrow=()=>el('span','→','review-art-arrow');if(i===0){const wrong=card('白','review-art-wrong'),right=card('百','review-art-correct');wrong.append(el('i','×'));right.append(el('i','○'));n.append(wrong,arrow(),right)}else if(i===1){n.append(card('山'),arrow(),card('やま','review-art-reading'))}else if(i===2){n.append(card('花'),card('火'))}else{const bits=el('span',undefined,'review-art-bits');bits.append(card('日'),card('月'));n.append(bits,arrow(),card('明'))}return n}
 function review(){reviewing=false;reviewQueue=[];const room=reviewShell('ふく|習:しゅう',worlds,review);room.classList.add('review-shelf');room.style.backgroundImage='url("'+reviewAsset('review-shelf.webp')+'")';const grid=el('div',undefined,'review-mode-grid');reviewNotes.forEach((n,i)=>{const b=btn('',()=>openReviewNote(i),'review-mode-tile');b.style.setProperty('--note-color',n.color);b.setAttribute('aria-label',n.title);const cover=el('span',undefined,'review-cover-book');const image=el('img');image.src=reviewAsset('shelf-note0'+(i+1)+'.webp');image.alt='';image.draggable=false;cover.append(image);b.append(cover,reviewRuby(el('span',undefined,'review-mode-title'),n.ruby));grid.append(b)});room.append(grid,btn('これまでの ふく習',legacyReview,'reviewlegacy'))}
-function reviewPool(grades=cfg().grades){return all.filter(({t})=>grades.includes(t.grade)&&(cfg().mode==='both'||t.mode===cfg().mode)&&(!cfg().custom||cfg().custom.includes(String.fromCodePoint(parseInt(t.wordId.split('-')[0].slice(1),16)))))}
+function reviewPool(grades=cfg().grades){return all.filter(({s,t})=>(!worldStoryBookOf(s.id)||worldStoryState().unlocked)&&grades.includes(t.grade)&&(cfg().mode==='both'||t.mode===cfg().mode)&&(!cfg().custom||cfg().custom.includes(String.fromCodePoint(parseInt(t.wordId.split('-')[0].slice(1),16)))))}
 function launchReview(list,count,origin,legacy=false){if(!list.length)return;reviewQueue=list.slice(0,count||(legacy?10:list.length));reviewLast=[...reviewQueue];reviewOrigin=origin;reviewMistakes=0;reviewing=true;nextReview()}
 function legacyReview(){reviewing=false;reviewQueue=[];page('これまでの ふく習','もう一度、ことばを見つけよう。復習では星は増えません。');operationLabel(app.firstChild,'back','もどる');app.firstChild.onclick=()=>{playCue('click');review()};const pool=reviewPool();for(const [name,list] of [['まちがえた問題',pool.filter(x=>state.records[x.k]?.needsReview)],['まだ学んでいない問題',pool.filter(x=>!state.records[x.k]&&!state.earned.includes(x.k))],['すべての問題',pool]]){const b=btn(`${name}（${list.length}問）`,()=>launchReview(list,cfg().count,0,true),'primary');b.disabled=!list.length;app.append(el('div',undefined,'actions'));app.lastChild.append(b)}}
 function nextReview(){if(!reviewQueue.length){reviewing=false;page('復習できたね！',reviewMistakes?'何度も挑戦できたね。':'よくできました！');app.append(btn('もう一度',()=>launchReview(reviewLast,reviewLast.length,reviewOrigin)),btn('もどる',review));return}const x=reviewQueue.shift();stage=x.s;order=[x.t];qi=0;question()}
@@ -573,7 +574,7 @@ function masteryOutcome(k,outcome,day=masteryDay(),now=new Date().toISOString())
 function masteryRank(x,m,now=Date.now()){const v=m.items[x.k],days=Math.max(0,(now-Date.parse(v.lastWrong||v.lastStudy||'1970-01-01'))/86400000);const tier=v.level===1?((v.wrongRecent||0)>=2?40:30):v.level===2?20:10;return tier+Math.min(8,Math.max(0,v.wrongRecent||0))+Math.max(0,5-days)+Math.max(0,m.serial-(v.lastSeen||0))*9}
 function masterySelect(pool,p){const m=masterySync(),unique=[...new Map(pool.map(x=>[x.k,x])).values()];const ranked=unique.sort((a,b)=>masteryRank(b,m)-masteryRank(a,m)||a.k.localeCompare(b.k));const n=p.mode==='time'||!p.count?ranked.length:Math.min(p.count,ranked.length);if(n===ranked.length)return ranked;const pending=ranked.filter(x=>m.items[x.k].level!==3),confirm=ranked.filter(x=>m.items[x.k].level===3);const quota=n===3?2:n===5?3:Math.ceil(n*.6),first=pending.slice(0,quota),second=confirm.slice(0,n-quota);const chosen=[...first,...second];for(const x of ranked){if(chosen.length>=n)break;if(!chosen.includes(x))chosen.push(x)}return chosen}
 function masteryCounts(){const m=masterySync(),items=all.filter(x=>m.items[x.k]),counts=[0,0,0,0,0];for(const x of items)counts[m.items[x.k].level]++;return {items,counts}}
-function notebookPool(i){const m=i===0?masterySync():null,custom=cfg().custom;return all.filter(({t,k})=>[1,2,3].includes(t.grade)&&(!custom||custom.includes(String.fromCodePoint(parseInt(t.wordId.split('-')[0].slice(1),16))))&&(i===0?(m.items[k]&&m.items[k].level!==4):(notebookPref(notebookIds[i]).scope==='all'||state.records[k]||state.earned.includes(k))))}
+function notebookPool(i){const m=i===0?masterySync():null,custom=cfg().custom;return all.filter(({s,t,k})=>(!worldStoryBookOf(s.id)||worldStoryState().unlocked)&&[1,2,3].includes(t.grade)&&(!custom||custom.includes(String.fromCodePoint(parseInt(t.wordId.split('-')[0].slice(1),16))))&&(i===0?(m.items[k]&&m.items[k].level!==4):(notebookPref(notebookIds[i]).scope==='all'||state.records[k]||state.earned.includes(k))))}
 function notebookActive(id){if(id==='note02')return n2Active();if(id==='note03')return n3Active();if(id==='note04')return n4Active();const x=notebookData().activeSessions[id];return x&&Array.isArray(x.keys)&&Array.isArray(x.results)&&Number.isInteger(x.index)&&x.index>=0&&x.index<=x.keys.length&&x.keys.every(k=>notebookLookup.has(k))?x:null}
 function tickNotebookClock(){if(!notebookClockSession||!notebookClockAt)return;const now=performance.now();notebookClockSession.elapsedMs+=Math.max(0,now-notebookClockAt);notebookClockAt=now;const clock=app.querySelector('.nb-clock');if(clock)clock.textContent=nbClockText(notebookClockSession.elapsedMs)}
 function pauseNotebookClock(persist=true){if(notebookClockSession){tickNotebookClock();notebookClockSession=null;notebookClockAt=0;if(notebookClock)clearInterval(notebookClock);notebookClock=null;if(persist)save()}}
@@ -723,5 +724,230 @@ function n4Question(){const s=n4Active();if(!s)return n4Open();if(s.index>=s.key
  const cards=c.cards.map((k,i)=>{const b=btn('',()=>{},'nb-card n4-card');b.dataset.silent='1';b.dataset.card=String(i);b.setAttribute('aria-label',k+(n4PartLabel(k)?' '+n4PartLabel(k):''));b.append(n4Glyph(k));if(n4PartLabel(k)&&(k==='囗'||k==='口'||k==='⺮'||k==='阝'))b.append(el('small',n4PartLabel(k)));b.addEventListener('pointerdown',e=>{if(b.disabled||e.button!==0||moving)return;moving={id:e.pointerId,i,x:e.clientX,y:e.clientY,ghost:null};b.setPointerCapture(e.pointerId)});b.addEventListener('pointermove',e=>{if(!moving||moving.id!==e.pointerId||moving.i!==i)return;if(!moving.ghost&&Math.hypot(e.clientX-moving.x,e.clientY-moving.y)>8){moving.ghost=el('div',undefined,'ghost n4-ghost');moving.ghost.append(n4Glyph(k));document.body.append(moving.ghost)}if(moving.ghost){moving.ghost.style.left=e.clientX+'px';moving.ghost.style.top=e.clientY+'px'}});b.addEventListener('pointerup',e=>{if(!moving||moving.id!==e.pointerId||moving.i!==i)return;const isDrag=!!moving.ghost,j=isDrag?dropSlot(e.clientX,e.clientY):active();cleanup();if(j>=0)place(i,j)});b.addEventListener('pointercancel',cleanup);b.addEventListener('lostpointercapture',cleanup);b.onclick=e=>{if(e.detail===0)place(i,active())};grid.append(b);return b});
  draw();save();if(!c.outcome)runNotebookClock(s);}
 function n4History(){const d=notebookData(),records=Object.values(d.records[n4Id]||{}).filter(r=>n4Puzzles.has(r.puzzleId)),t=d.note04Totals||{sessions:0,elapsedMs:0},sec=el('section',undefined,'mastery-summary');sec.append(el('h2','NOTE 04　漢字パズルの記録'),el('p','学習した漢字：'+records.length+'字　学習回数：'+t.sessions+'回'),el('p','累計学習時間：'+notebookTime(t.elapsedMs)));const detail=el('details');detail.append(el('summary','漢字別の 学習状況'));const wrap=el('div',undefined,'tablewrap'),table=el('table',undefined,'recordtable'),head=el('tr');for(const v of ['漢字','一人でできた','再挑戦','ヒント','答え','あとで'])head.append(el('th',v));table.append(head);for(const r of records){const tr=el('tr');for(const v of [n4Puzzles.get(r.puzzleId).kanji,r.independent,r.retry,r.hint,r.answer,r.skip])tr.append(el('td',String(v)));table.append(tr)}wrap.append(table);detail.append(wrap);sec.append(detail);return sec}
+
+// World Stories is separate from areaStageIds and the existing certificate plan.
+const worldStoryPhases = [
+ {map:'assets/maps/world-stories-phase1.webp',globes:'assets/globes/world-stories-phase1.webp',
+  books:[['ws01','３びきの子ぶた',17,45],['ws02','赤ずきん',49,45],['ws03','大きなかぶ',82,45],['ws04','シンデレラ',17,93],['ws05','ジャックと豆の木',49,93],['ws06','ブレーメンのおんがくたい',83,93]]},
+ {map:'assets/maps/world-stories-phase2.webp',globes:'assets/globes/world-stories-phase2.webp',
+  books:[['ws07','みにくいアヒルの子',17,45],['ws08','かめとうさぎ',49,45],['ws09','フランダースの犬',83,45],['ws10','金の斧、銀の斧',27,93],['ws11','白雪姫',71,93]]}
+];
+const worldStoryUnlockVideo='assets/video/world-stories-unlock.mp4';
+const worldStoryBookById=new Map(worldStoryPhases.flatMap((phase,index)=>phase.books.map(([id,name])=>[id,{id,name,phase:index}])));
+const worldStoryPageLookup=new Map(stages.map(s=>[s.id,s]));
+const worldStoryManifest=window.WORLD_STORY_BOOKS||{};
+const worldStoryBookOf=stageId=>worldStoryBookById.get(stageId?.split('-')[0]);
+function worldStoryPages(id){
+ // A book publishes only when its complete ordered page manifest and data are present.
+ const ids=worldStoryManifest[id];
+ if(!Array.isArray(ids)||!ids.length||new Set(ids).size!==ids.length)return [];
+ const pages=ids.map(sid=>worldStoryPageLookup.get(sid));
+ return ids.every(sid=>sid.startsWith(id+'-'))&&pages.every(s=>s&&s.image&&s.storyRuby&&s.targets?.length)?pages:[];
+}
+let worldStoryTurnTimer=null, worldStoryOpening=false;
+function worldStoryCancelTurn(){if(worldStoryTurnTimer!==null){clearTimeout(worldStoryTurnTimer);worldStoryTurnTimer=null}}
+function worldStoryState(){
+ const r=ensureGlobeState();
+ if(!r.worldStories||typeof r.worldStories!=='object'||Array.isArray(r.worldStories))r.worldStories={};
+ const w=r.worldStories;
+ for(const key of ['pins','globes','pendingGlobes']){
+  if(!Array.isArray(w[key]))w[key]=[];
+ }
+ return w;
+}
+function worldStoryJapaneseComplete(){
+ const required=new Set([...areaStageIds.story,'w20-05']);
+ const answers=new Set(state.earned), clears=new Set(state.cleared);
+ return required.size>=52&&[...required].every(id=>{
+  const page=worldStoryPageLookup.get(id);
+  return clears.has(id)&&page?.targets?.length&&page.targets.every(t=>answers.has(id+':'+t.wordId));
+ });
+}
+function worldStoryStats(id,answers=new Set(state.earned),clears=new Set(state.cleared)){
+ const rows=worldStoryPages(id).map((page,i)=>{
+  const missing=page.targets.filter(t=>!answers.has(page.id+':'+t.wordId)).length;
+  return {page,index:i+1,missing,cleared:clears.has(page.id)};
+ });
+ const total=rows.reduce((n,r)=>n+r.page.targets.length,0);
+ const missing=rows.reduce((n,r)=>n+r.missing,0);
+ return {rows,total,missing,complete:rows.length>0&&rows.every(r=>r.cleared&&!r.missing)};
+}
+function syncWorldStories(){
+ const progress=worldStoryState();
+ if(!progress.unlocked&&worldStoryJapaneseComplete())progress.unlocked=true;
+ if(!progress.unlocked)return;
+ const answers=new Set(state.earned),clears=new Set(state.cleared);
+ for(const [id] of worldStoryBookById)if(!progress.pins.includes(id)&&worldStoryStats(id,answers,clears).complete)progress.pins.push(id);
+ for(const [index,phase] of worldStoryPhases.entries()){
+  const key='phase'+(index+1);
+  if(!progress.globes.includes(key)&&phase.books.every(([id])=>worldStoryStats(id,answers,clears).complete)){
+   progress.globes.push(key);progress.pendingGlobes.push(key);
+  }
+ }
+}
+function worldStoryAttachEntrance(map){
+ const progress=worldStoryState();
+ if(!progress.unlocked)return;
+ const enter=iconButton('世界の物語','adventure',()=>worldStoryMap(0),'world-story-entrance mapsettings');
+ map.append(enter);
+ if(progress.introSeen)return;
+ progress.introSeen=true;save();
+ if(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches){worldStoryMap(0);return}
+ stopAudio();
+ const overlay=el('section',undefined,'world-story-intro'), video=el('video');
+ const skip=el('button','演出を とばす','world-story-skip');
+ const finish=()=>{if(overlay.isConnected){video.pause();worldStoryMap(0)}};
+ video.muted=true;video.defaultMuted=true;video.playsInline=true;video.preload='auto';video.src=worldStoryUnlockVideo;
+ video.addEventListener('ended',finish,{once:true});video.addEventListener('error',finish,{once:true});
+ skip.type='button';skip.onclick=finish;
+ overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label','世界の物語の解放演出');
+ overlay.append(video,skip);
+ if(!map.isConnected)return;
+ app.replaceChildren(overlay);skip.focus();
+ const playback=video.play();playback?.catch(()=>{skip.textContent='世界の物語へ すすむ'});
+}
+function worldStoryMap(phase=0){
+ if(!worldStoryState().unlocked)return areaEntry('story');
+ clear();document.body.classList.add('worldmap');
+ const area=worldStoryPhases[phase],map=el('section',undefined,'worldcanvas world-story-map');
+ const image=el('img',undefined,'worldbackground');image.src=area.map;image.alt='世界の物語 第'+(phase+1)+'期の地図';
+ map.append(image);
+ const top=el('div',undefined,'maphud world-story-hud');
+ top.append(btn('← 日本の物語',()=>areaEntry('story'),'mapsettings'),el('h1','世界の物語 第'+(phase+1)+'期','areatitle'),
+  btn(phase===0?'第2期 →':'← 第1期',()=>worldStoryMap(1-phase),'mapsettings'));
+ map.append(top);
+ for(const [id,name,x,y] of area.books){
+  const ready=worldStoryPages(id).length>0,b=btn(name,()=>worldStoryCover(id),'world-story-title');
+  b.style.left=x+'%';b.style.top=y+'%';b.append(el('small',ready?(worldStoryState().pins.includes(id)?'ピンズ かくとく':'本をひらく'):'じゅんび中'));
+  map.append(b);
+ }
+ app.append(map);
+}
+function worldStoryCover(id){
+ if(!worldStoryState().unlocked)return areaEntry('story');
+ const book=worldStoryBookById.get(id),pages=worldStoryPages(id);
+ clear();
+ const h=el('section',undefined,'hero world-story-cover');
+ h.append(el('h1',book.name));
+ if(!pages.length)h.append(el('p','じゅんび中です。'));
+ else{
+  const valid=pages.filter(s=>eligible(s).length);
+  if(valid.length)h.append(btn('本を ひらく',()=>{worldStoryOpening=true;start(valid[0])},'primary'));
+  else h.append(el('p','今の設定で出題できる問題がありません。'),btn('設定をひらく',()=>settings(()=>worldStoryCover(id))));
+ }
+ h.append(btn('世界の物語へ',()=>worldStoryMap(book.phase)));app.append(h);
+}
+function worldStoryOpenLearning(stageData,board){
+ const book=worldStoryBookOf(stageData.id);
+ if(!book)return;
+ board.classList.add('world-story-book');
+ if(worldStoryOpening){board.classList.add('world-story-opening');worldStoryOpening=false;}
+}
+function worldStoryPageCleared(page,board){
+ const book=worldStoryBookOf(page.id);
+ if(!book||worldStoryTurnTimer!==null||!worldStoryState().unlocked)return;
+ earnClear(page.id);save();resumeLearning=null;
+ const pages=worldStoryPages(book.id),next=pages.slice(pages.indexOf(page)+1).find(s=>eligible(s).length);
+ const fx=el('div',undefined,'world-story-turn');fx.setAttribute('aria-hidden','true');
+ for(let i=0;i<5;i++){
+  const arc=el('span',undefined,'world-story-trail');
+  arc.style.setProperty('--arc',i);
+  fx.append(arc);
+ }
+ for(let i=0;i<60;i++){
+  const star=el('i',i%3===0?'✦':'·');
+  star.style.setProperty('--x',(6+(i%30)*2.92)+'%');
+  star.style.setProperty('--y',(38+11*Math.sin(i*.47)+(i<30?-9:12)+(i*7%9))+'%');
+  star.style.setProperty('--d',((i%30)*9+(i<30?0:70))+'ms');
+  star.style.setProperty('--s',(i%7===0?28:i%3===0?20:13)+'px');
+  fx.append(star);
+ }
+ if(next)fx.append(el('span',undefined,'world-story-leaf'));
+ board.append(fx);
+ const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+ worldStoryTurnTimer=setTimeout(()=>{
+  worldStoryTurnTimer=null;if(!board.isConnected)return;
+  if(next)start(next);else worldStoryBookEnd(book);
+ },reduced?80:1360);
+}
+function worldStoryBookEnd(book){
+ clear();const p=worldStoryStats(book.id),progress=worldStoryState();
+ const h=el('section',undefined,'hero world-story-cover');
+ h.append(el('h1','ワールドクリア！'),el('p',book.name));
+ if(p.complete){
+  h.append(el('p','すべてのページと問題を クリアしたよ！'));
+  h.append(btn('ピンズを みる',()=>{medalPage=5+book.phase;medals()},'primary'));
+ }else{
+  h.append(el('p','ピンズを うけとるには、すべての問題に せいかいしよう。'),
+   el('p','設定で学年と問題の数を「全部」にして、つぎのページに もういちど チャレンジしよう。'),
+   btn('設定をひらく',()=>settings(()=>worldStoryBookEnd(book))));
+  for(const row of p.rows.filter(r=>r.missing||!r.cleared))h.append(btn(row.index+'ページ　'+row.page.title+'（残り '+row.missing+'問）',()=>{
+   const targets=eligible(row.page);
+   if(!targets.length||(row.missing&&!targets.some(t=>!state.earned.includes(row.page.id+':'+t.wordId))))settings(()=>worldStoryBookEnd(book));
+   else start(row.page);
+  }));
+ }
+ const key='phase'+(book.phase+1);
+ if(progress.pendingGlobes.includes(key))h.append(btn('スノードームを うけとる',()=>worldStoryGlobeAward(book.phase),'primary'));
+ h.append(btn('世界の物語へ',()=>worldStoryMap(book.phase)));app.append(h);
+}
+function worldStoryGlobeAward(phase){
+ const p=worldStoryState(),key='phase'+(phase+1);
+ if(!p.globes.includes(key))return worldStoryMap(phase);
+ clear();
+ const h=el('section',undefined,'hero world-story-cover'), im=el('img',undefined,'world-story-reward-image');
+ im.src=worldStoryPhases[phase].globes;im.alt='第'+(phase+1)+'期のスノードーム';
+ h.append(el('h1','スノードーム ゲット！'),im,btn('展示を みる',()=>{
+  p.pendingGlobes=p.pendingGlobes.filter(id=>id!==key);save();medalPage=worldStoryMedalPages().length+4;medals();
+ },'primary'));app.append(h);
+}
+function worldStoryMedalPages(){
+ if(!worldStoryState().unlocked)return [];
+ const pages=['phase1'];
+ if(worldStoryPhases[1].books.some(([id])=>worldStoryPages(id).length))pages.push('phase2');
+ pages.push('globes');return pages;
+}
+function worldStoryMedalTitle(page){return page==='globes'?'世界の物語 スノードーム':'世界の物語 第'+page.slice(-1)+'期のピンズ'}
+function worldStoryShelves(map,page){
+ map.classList.add('world-story-medal-room');
+ const grid=el('section',undefined,'world-story-shelf '+(page==='globes'?'globe-shelf':'')),progress=worldStoryState();
+ if(page==='globes'){
+  const phases=worldStoryMedalPages().includes('phase2')?[0,1]:[0];
+  for(const phase of phases){
+   const earned=progress.globes.includes('phase'+(phase+1));
+   worldStoryShelfSlot(grid,'第'+(phase+1)+'期',earned,worldStoryPhases[phase].globes,()=>worldStoryRewardDetail(null,phase));
+  }
+ }else{
+  const phase=Number(page.slice(-1))-1;
+  for(const [id,name] of worldStoryPhases[phase].books){
+   const earned=progress.pins.includes(id);
+   worldStoryShelfSlot(grid,name,earned,'assets/badges/'+id+'.png',()=>worldStoryRewardDetail(id,phase));
+  }
+ }
+ map.append(grid);
+}
+function worldStoryShelfSlot(grid,name,earned,src,open){
+ const b=btn('',open,'world-story-slot'),art=el('span',undefined,'world-story-slot-art');
+ if(earned){
+  const im=el('img');im.src=src;im.alt='';im.addEventListener('error',()=>im.remove(),{once:true});art.append(im);
+ }
+ b.append(art,el('strong',name));
+ b.setAttribute('aria-label',name+(earned?' 獲得ずみ':' 未獲得'));grid.append(b);
+}
+function worldStoryRewardDetail(id,phase){
+ const p=worldStoryState(),key='phase'+(phase+1);
+ const earned=id?p.pins.includes(id):p.globes.includes(key);
+ clear();
+ const h=el('section',undefined,'hero world-story-cover');
+ h.append(el('h1',id?worldStoryBookById.get(id).name:'第'+(phase+1)+'期のスノードーム'));
+ if(earned){
+  const im=el('img',undefined,'world-story-reward-image');im.alt='獲得ずみ';im.src=id?'assets/badges/'+id+'.png':worldStoryPhases[phase].globes;h.append(im);
+ }else if(id){
+  const stats=worldStoryStats(id);
+  h.append(el('p',stats.total?'正解した問題　'+(stats.total-stats.missing)+' / '+stats.total+'問':'じゅんび中です。'),
+   el('p','この物語の全ページと すべての問題を クリアしよう。'));
+ }else h.append(el('p','この期のすべての物語を クリアし、すべての問題に せいかいしよう。'));
+ h.append(btn('展示へ もどる',medals));app.append(h);
+}
 
 operationLabel(document.getElementById('home'),'home','ホーム');operationLabel(document.getElementById('settings'),'settings','せってい');document.getElementById('home').onclick=()=>{playCue('click');backHome()};document.getElementById('settings').onclick=()=>{playCue('click');if(resumeLearning)return resumeLearning();if(app.classList.contains('settingsview'))return;const title=app.querySelector('h1')?.textContent;settings(title==='学習の記録'?records:title==='これまでの ふく習'?legacyReview:title==='復習できたね！'?review:backHome,false,['これまでの ふく習','復習できたね！'].includes(title))};worldMedalState();masterySync();save();home();
