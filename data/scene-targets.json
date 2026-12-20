@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world18_story_revision_candidate",
+  "status": "world19_local_candidate",
   "stages": [
     {
       "id": "w01-01",
@@ -14779,6 +14779,736 @@
         }
       ],
       "storyRuby": "おとのさまは花[はな]をさかせたおじいさんに、米[こめ]や{{酒}}をごほうびにあげました。おじいさんはおじぎをして{{礼}}を言[い]いました。{{悪い}}おじいさんもはいをまこうとしましたが、すべって{{転ぶ}}ことになりました。やさしいおじいさんは幸[しあわ]せにくらしました。"
+    },
+    {
+      "id": "w15-01",
+      "title": "おむすびがころりん",
+      "image": "assets/scenes/w15-01.webp",
+      "targets": [
+        {
+          "wordId": "u5c71-山",
+          "word": "山",
+          "reading": "やま",
+          "grade": 1,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.691,
+              "y": 0.235,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.691,
+            "y": 0.235,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.73,
+            "y": 0.27
+          }
+        },
+        {
+          "wordId": "u4e38-丸い",
+          "word": "丸い",
+          "reading": "まるい",
+          "grade": 2,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.561,
+              "y": 0.555,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.561,
+            "y": 0.555,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.6,
+            "y": 0.59
+          }
+        },
+        {
+          "wordId": "u53e3-入口",
+          "word": "入口",
+          "reading": "いりぐち",
+          "grade": 1,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.781,
+              "y": 0.675,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.781,
+            "y": 0.675,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.82,
+            "y": 0.71
+          }
+        },
+        {
+          "wordId": "u663c-昼",
+          "word": "昼",
+          "reading": "ひる",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "朝と夜の間の、明るい時間。",
+          "clueRuby": "朝[あさ]と夜[よる]の間[あいだ]の、明[あか]るい時間[じかん]。",
+          "choices": [
+            "朝",
+            "夜",
+            "昼"
+          ]
+        },
+        {
+          "wordId": "u98df-食べる",
+          "word": "食べる",
+          "reading": "たべる",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "食べ物を口に入れて、かんだりのみこんだりすること。",
+          "clueRuby": "食[た]べ物[もの]を口[くち]に入[い]れて、かんだりのみこんだりすること。",
+          "choices": [
+            "読む",
+            "食べる",
+            "書く"
+          ]
+        },
+        {
+          "wordId": "u843d-落ちる",
+          "word": "落ちる",
+          "reading": "おちる",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "高い所から下へ行くこと。",
+          "clueRuby": "高[たか]い所[ところ]から下[した]へ行[い]くこと。",
+          "choices": [
+            "落ちる",
+            "上がる",
+            "止まる"
+          ]
+        },
+        {
+          "wordId": "u8ee2-転がる",
+          "word": "転がる",
+          "reading": "ころがる",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "丸い物などが、くるくる回りながら進むこと。",
+          "clueRuby": "丸[まる]い物[もの]などが、くるくる回[まわ]りながら進[すす]むこと。",
+          "choices": [
+            "歩く",
+            "転がる",
+            "泳ぐ"
+          ]
+        }
+      ],
+      "storyRuby": "むかしむかし、おじいさんが山[やま]へ木[き]を切[き]りに行[い]きました。{{昼}}になり、おむすびを{{食べる}}ことにしました。手[て]からおむすびが{{落ちる}}と、ころころと坂[さか]を{{転がる}}おむすびを、おじいさんは追[お]いかけました。おむすびは、小[ちい]さなあなの中[なか]へ入[はい]ってしまいました。"
+    },
+    {
+      "id": "w15-02",
+      "title": "あなの中へ",
+      "image": "assets/scenes/w15-02.webp",
+      "targets": [
+        {
+          "wordId": "u571f-土",
+          "word": "土",
+          "reading": "つち",
+          "grade": 1,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.241,
+              "y": 0.825,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.241,
+            "y": 0.825,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.28,
+            "y": 0.86
+          }
+        },
+        {
+          "wordId": "u77f3-石",
+          "word": "石",
+          "reading": "いし",
+          "grade": 1,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.831,
+              "y": 0.215,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.831,
+            "y": 0.215,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.87,
+            "y": 0.25
+          }
+        },
+        {
+          "wordId": "u8db3-足",
+          "word": "足",
+          "reading": "あし",
+          "grade": 1,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.121,
+              "y": 0.265,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.121,
+            "y": 0.265,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.16,
+            "y": 0.3
+          }
+        },
+        {
+          "wordId": "u805e-聞く",
+          "word": "聞く",
+          "reading": "きく",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "耳で声や音を受け取ること。",
+          "clueRuby": "耳[みみ]で声[こえ]や音[おと]を受[う]け取[と]ること。",
+          "choices": [
+            "見る",
+            "聞く",
+            "書く"
+          ]
+        },
+        {
+          "wordId": "u97f3-音",
+          "word": "音",
+          "reading": "おと",
+          "grade": 1,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "耳で聞くことができるもの。",
+          "clueRuby": "耳[みみ]で聞[き]くことができるもの。",
+          "choices": [
+            "色",
+            "音",
+            "形"
+          ]
+        },
+        {
+          "wordId": "u8ffd-追う",
+          "word": "追う",
+          "reading": "おう",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "先に行くもののあとについて行くこと。",
+          "clueRuby": "先[さき]に行[い]くもののあとについて行[い]くこと。",
+          "choices": [
+            "止まる",
+            "待つ",
+            "追う"
+          ]
+        },
+        {
+          "wordId": "u6697-暗い",
+          "word": "暗い",
+          "reading": "くらい",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "光が少なく、よく見えないようす。",
+          "clueRuby": "光[ひかり]が少[すく]なく、よく見[み]えないようす。",
+          "choices": [
+            "明るい",
+            "暗い",
+            "広い"
+          ]
+        }
+      ],
+      "storyRuby": "あなの中[なか]から「おむすびころりん、すっとんとん」と、ふしぎな{{音}}がしました。おじいさんはもっとよく歌[うた]を{{聞く}}ために、近[ちか]づきました。おむすびのあとを{{追う}}うちに、{{暗い}}あなの中[なか]へころりんと落[お]ちてしまいました。"
+    },
+    {
+      "id": "w15-03",
+      "title": "ねずみたちのごちそう",
+      "image": "assets/scenes/w15-03.webp",
+      "targets": [
+        {
+          "wordId": "u7c73-米",
+          "word": "米",
+          "reading": "こめ",
+          "grade": 2,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.291,
+              "y": 0.855,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.291,
+            "y": 0.855,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.33,
+            "y": 0.89
+          }
+        },
+        {
+          "wordId": "u76bf-皿",
+          "word": "皿",
+          "reading": "さら",
+          "grade": 3,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.491,
+              "y": 0.725,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.491,
+            "y": 0.725,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.53,
+            "y": 0.76
+          }
+        },
+        {
+          "wordId": "u5c0f-小さい",
+          "word": "小さい",
+          "reading": "ちいさい",
+          "grade": 1,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.841,
+              "y": 0.865,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.841,
+            "y": 0.865,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.88,
+            "y": 0.9
+          }
+        },
+        {
+          "wordId": "u96c6-集まる",
+          "word": "集まる",
+          "reading": "あつまる",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "人や物が一つの所に来ること。",
+          "clueRuby": "人[ひと]や物[もの]が一[ひと]つの所[ところ]に来[く]ること。",
+          "choices": [
+            "集まる",
+            "分かれる",
+            "止まる"
+          ]
+        },
+        {
+          "wordId": "u6b4c-歌う",
+          "word": "歌う",
+          "reading": "うたう",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "ふしに合わせて声を出すこと。",
+          "clueRuby": "ふしに合[あ]わせて声[こえ]を出[だ]すこと。",
+          "choices": [
+            "歌う",
+            "読む",
+            "書く"
+          ]
+        },
+        {
+          "wordId": "u697d-楽しい",
+          "word": "楽しい",
+          "reading": "たのしい",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "うれしくて心がはずむようす。",
+          "clueRuby": "うれしくて心[こころ]がはずむようす。",
+          "choices": [
+            "悲しい",
+            "苦しい",
+            "楽しい"
+          ]
+        },
+        {
+          "wordId": "u7b49-等しい",
+          "word": "等しい",
+          "reading": "ひとしい",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "大きさや数などが同じであること。",
+          "clueRuby": "大[おお]きさや数[かず]などが同[おな]じであること。",
+          "choices": [
+            "等しい",
+            "大きい",
+            "小さい"
+          ]
+        }
+      ],
+      "storyRuby": "あなの中[なか]には、ねずみたちがいました。みんなが{{集まる}}と、声[こえ]を合[あ]わせて{{歌う}}ことにしました。ねずみたちは大[おお]きさの{{等しい}}おむすびをお皿[さら]にならべ、おじいさんをむかえました。とても{{楽しい}}ひとときでした。"
+    },
+    {
+      "id": "w15-04",
+      "title": "たからものをもらって",
+      "image": "assets/scenes/w15-04.webp",
+      "targets": [
+        {
+          "wordId": "u7bb1-箱",
+          "word": "箱",
+          "reading": "はこ",
+          "grade": 3,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.471,
+              "y": 0.815,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.471,
+            "y": 0.815,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.51,
+            "y": 0.85
+          }
+        },
+        {
+          "wordId": "u91d1-金",
+          "word": "金",
+          "reading": "きん",
+          "grade": 1,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.651,
+              "y": 0.885,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.651,
+            "y": 0.885,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.69,
+            "y": 0.92
+          }
+        },
+        {
+          "wordId": "u6238-戸",
+          "word": "戸",
+          "reading": "と",
+          "grade": 2,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.851,
+              "y": 0.205,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.851,
+            "y": 0.205,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.89,
+            "y": 0.24
+          }
+        },
+        {
+          "wordId": "u793c-礼",
+          "word": "礼",
+          "reading": "れい",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "ありがとうの気持ちなどを言葉やおじぎで表すこと。",
+          "clueRuby": "ありがとうの気持[きも]ちなどを言葉[ことば]やおじぎで表[あらわ]すこと。",
+          "choices": [
+            "話",
+            "礼",
+            "歌"
+          ]
+        },
+        {
+          "wordId": "u6301-持つ",
+          "word": "持つ",
+          "reading": "もつ",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "物を手に取ってささえること。",
+          "clueRuby": "物[もの]を手[て]に取[と]ってささえること。",
+          "choices": [
+            "置く",
+            "持つ",
+            "捨てる"
+          ]
+        },
+        {
+          "wordId": "u5e30-帰る",
+          "word": "帰る",
+          "reading": "かえる",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "もといた所にもどること。",
+          "clueRuby": "もといた所[ところ]にもどること。",
+          "choices": [
+            "進む",
+            "出る",
+            "帰る"
+          ]
+        },
+        {
+          "wordId": "u5206-分ける",
+          "word": "分ける",
+          "reading": "わける",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "一つの物をいくつかにすること。",
+          "clueRuby": "一[ひと]つの物[もの]をいくつかにすること。",
+          "choices": [
+            "分ける",
+            "集める",
+            "隠す"
+          ]
+        }
+      ],
+      "storyRuby": "ねずみたちは、おみやげにつづらをくれました。おじいさんは{{礼}}を言[い]い、小[ちい]さなつづらを{{持つ}}ことにしました。家[いえ]へ{{帰る}}と、中[なか]から金[きん]の小判[こばん]が出[で]てきました。おばあさんと宝[たから]を{{分ける}}ことにしました。"
+    },
+    {
+      "id": "w15-05",
+      "title": "よくばりなおじいさん",
+      "image": "assets/scenes/w15-05.webp",
+      "targets": [
+        {
+          "wordId": "u5ca9-岩",
+          "word": "岩",
+          "reading": "いわ",
+          "grade": 2,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.091,
+              "y": 0.855,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.091,
+            "y": 0.855,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.13,
+            "y": 0.89
+          }
+        },
+        {
+          "wordId": "u8d70-走る",
+          "word": "走る",
+          "reading": "はしる",
+          "grade": 2,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.441,
+              "y": 0.865,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.441,
+            "y": 0.865,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.48,
+            "y": 0.9
+          }
+        },
+        {
+          "wordId": "u76ee-目",
+          "word": "目",
+          "reading": "め",
+          "grade": 1,
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "regions": [
+            {
+              "x": 0.651,
+              "y": 0.395,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "region": {
+            "x": 0.651,
+            "y": 0.395,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "framePosition": {
+            "x": 0.69,
+            "y": 0.43
+          }
+        },
+        {
+          "wordId": "u60aa-悪い",
+          "word": "悪い",
+          "reading": "わるい",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "よくないこと。",
+          "clueRuby": "よくないこと。",
+          "choices": [
+            "悪い",
+            "正しい",
+            "明るい"
+          ]
+        },
+        {
+          "wordId": "u9cf4-鳴く",
+          "word": "鳴く",
+          "reading": "なく",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "動物が声を出すこと。",
+          "clueRuby": "動物[どうぶつ]が声[こえ]を出[だ]すこと。",
+          "choices": [
+            "鳴く",
+            "泳ぐ",
+            "書く"
+          ]
+        },
+        {
+          "wordId": "u6d88-消える",
+          "word": "消える",
+          "reading": "きえる",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "あったものがなくなったり、明かりがなくなったりすること。",
+          "clueRuby": "あったものがなくなったり、明[あ]かりがなくなったりすること。",
+          "choices": [
+            "光る",
+            "消える",
+            "残る"
+          ]
+        },
+        {
+          "wordId": "u51fa-出る",
+          "word": "出る",
+          "reading": "でる",
+          "grade": 1,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "中から外へ行くこと。",
+          "clueRuby": "中[なか]から外[そと]へ行[い]くこと。",
+          "choices": [
+            "出る",
+            "入る",
+            "止まる"
+          ]
+        }
+      ],
+      "storyRuby": "となりのおじいさんも宝[たから]がほしくなり、あなの中[なか]へ行[い]きました。そこで、{{悪い}}ことを考[かんが]えました。ねずみたちをおどろかそうと、ねこのように{{鳴く}}と、ねずみたちは走[はし]ってかくれました。あかりが{{消える}}と、まっ暗[くら]になりました。おじいさんはやっとのことで、あなの外[そと]へ{{出る}}ことができました。"
     }
   ]
 }

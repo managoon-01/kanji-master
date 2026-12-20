@@ -1054,5 +1054,61 @@
       768,
       768
     ]
+  },
+  {
+    "source": "exec-b1bd3f50-6a07-4472-93c6-1b42623d0936.png",
+    "path": "assets/scenes/w15-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "exec-fd856faa-6249-42b0-bbce-0272dc8a8add.png",
+    "path": "assets/scenes/w15-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "exec-2b860cfd-0871-4d69-8bd0-72d25207d0c7.png",
+    "path": "assets/scenes/w15-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "exec-dcff29a4-3a42-4ea4-b399-528fc6006752.png",
+    "path": "assets/scenes/w15-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "exec-b23a99ab-a429-4a3f-95cc-4f7115612012.png",
+    "path": "assets/scenes/w15-05.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "exec-81ae151d-67b0-4195-8921-422562550982.png",
+    "path": "assets/maps/stage-map-w15.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "exec-74623c72-a89f-4fea-a71e-11c3a173b985.png",
+    "path": "assets/badges/w15.png",
+    "size": [
+      1254,
+      1254
+    ]
   }
 ]
