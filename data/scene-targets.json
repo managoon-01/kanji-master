@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world20_release",
+  "status": "world21_release",
   "stages": [
     {
       "id": "w01-01",
@@ -16239,6 +16239,736 @@
         }
       ],
       "storyRuby": "次[つぎ]の{{朝}}、おじいさんが戸[と]を{{開ける}}と、米[こめ]や野菜[やさい]などが置[お]いてありました。二人[ふたり]は正月[しょうがつ]においしいものを{{食べる}}ことができました。それからも二人[ふたり]は{{幸せ}}にくらしました。"
+    },
+    {
+      "id": "w17-01",
+      "title": "小さな男の子",
+      "image": "assets/scenes/w17-01.webp",
+      "targets": [
+        {
+          "word": "手",
+          "reading": "て",
+          "grade": 1,
+          "wordId": "u624b-手",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.381,
+            "y": 0.575,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.381,
+              "y": 0.575,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.42,
+            "y": 0.61
+          }
+        },
+        {
+          "word": "指",
+          "reading": "ゆび",
+          "grade": 3,
+          "wordId": "u6307-指",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.591,
+            "y": 0.645,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.591,
+              "y": 0.645,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.63,
+            "y": 0.68
+          }
+        },
+        {
+          "word": "男の子",
+          "reading": "おとこのこ",
+          "grade": 1,
+          "wordId": "u7537-男の子",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.451,
+            "y": 0.285,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.451,
+              "y": 0.285,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.49,
+            "y": 0.32
+          }
+        },
+        {
+          "word": "生まれる",
+          "reading": "うまれる",
+          "grade": 1,
+          "wordId": "u751f-生まれる",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "赤ちゃんがこの世に出てくること。",
+          "clueRuby": "赤[あか]ちゃんがこの世[よ]に出[で]てくること。",
+          "choices": [
+            "帰る",
+            "生まれる",
+            "歩く"
+          ]
+        },
+        {
+          "word": "小さい",
+          "reading": "ちいさい",
+          "grade": 1,
+          "wordId": "u5c0f-小さい",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "ものの大きさが、ほかとくらべて少ないようす。",
+          "clueRuby": "ものの大[おお]きさが、ほかとくらべて少[すく]ないようす。",
+          "choices": [
+            "小さい",
+            "長い",
+            "広い"
+          ]
+        },
+        {
+          "word": "名前",
+          "reading": "なまえ",
+          "grade": 1,
+          "wordId": "u540d-名前",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "人やものを呼ぶときに使うことば。",
+          "clueRuby": "人[ひと]やものを呼[よ]ぶときに使[つか]うことば。",
+          "choices": [
+            "数",
+            "色",
+            "名前"
+          ]
+        },
+        {
+          "word": "育つ",
+          "reading": "そだつ",
+          "grade": 3,
+          "wordId": "u80b2-育つ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "子どもや動物などが大きくなること。",
+          "clueRuby": "子[こ]どもや動物[どうぶつ]などが大[おお]きくなること。",
+          "choices": [
+            "流れる",
+            "育つ",
+            "光る"
+          ]
+        }
+      ],
+      "storyRuby": "むかし、ある家[いえ]に男[おとこ]の子[こ]が{{生まれる}}と、二人[ふたり]は大[おお]よろこび。男[おとこ]の子[こ]は手[て]のひらに乗[の]るほど{{小さい}}ので、「一寸[いっすん]ぼうし」という{{名前}}をつけました。二人[ふたり]に大切[たいせつ]にされ、元気[げんき]に{{育つ}}のでした。"
+    },
+    {
+      "id": "w17-02",
+      "title": "おわんの船で出発",
+      "image": "assets/scenes/w17-02.webp",
+      "targets": [
+        {
+          "word": "川",
+          "reading": "かわ",
+          "grade": 1,
+          "wordId": "u5ddd-川",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.281,
+            "y": 0.545,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.281,
+              "y": 0.545,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.32,
+            "y": 0.58
+          }
+        },
+        {
+          "word": "船",
+          "reading": "ふね",
+          "grade": 2,
+          "wordId": "u8239-船",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.741,
+            "y": 0.725,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.741,
+              "y": 0.725,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.78,
+            "y": 0.76
+          }
+        },
+        {
+          "word": "橋",
+          "reading": "はし",
+          "grade": 3,
+          "wordId": "u6a4b-橋",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.391,
+            "y": 0.165,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.391,
+              "y": 0.165,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.43,
+            "y": 0.2
+          }
+        },
+        {
+          "word": "旅",
+          "reading": "たび",
+          "grade": 3,
+          "wordId": "u65c5-旅",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "いつもいる所をはなれ、遠くへ行くこと。",
+          "clueRuby": "いつもいる所[ところ]をはなれ、遠[とお]くへ行[い]くこと。",
+          "choices": [
+            "旅",
+            "歌",
+            "昼"
+          ]
+        },
+        {
+          "word": "乗る",
+          "reading": "のる",
+          "grade": 3,
+          "wordId": "u4e57-乗る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "船や車などの乗り物に身をのせること。",
+          "clueRuby": "船[ふね]や車[くるま]などの乗[の]り物[もの]に身[み]をのせること。",
+          "choices": [
+            "鳴る",
+            "乗る",
+            "書く"
+          ]
+        },
+        {
+          "word": "出る",
+          "reading": "でる",
+          "grade": 1,
+          "wordId": "u51fa-出る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "中から外へ移ること。",
+          "clueRuby": "中[なか]から外[そと]へ移[うつ]ること。",
+          "choices": [
+            "入る",
+            "集まる",
+            "出る"
+          ]
+        },
+        {
+          "word": "行く",
+          "reading": "いく",
+          "grade": 2,
+          "wordId": "u884c-行く",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "今いる所から別の所へ向かうこと。",
+          "clueRuby": "今[いま]いる所[ところ]から別[べつ]の所[ところ]へ向[む]かうこと。",
+          "choices": [
+            "行く",
+            "読む",
+            "休む"
+          ]
+        }
+      ],
+      "storyRuby": "一寸[いっすん]ぼうしは、都[みやこ]を目[め]ざして{{旅}}をすることにしました。おわんの船[ふね]に{{乗る}}と、はしでこいで川[かわ]へ{{出る}}ことができました。川[かわ]を下[くだ]って都[みやこ]へ{{行く}}のです。"
+    },
+    {
+      "id": "w17-03",
+      "title": "都のおやしき",
+      "image": "assets/scenes/w17-03.webp",
+      "targets": [
+        {
+          "word": "門",
+          "reading": "もん",
+          "grade": 2,
+          "wordId": "u9580-門",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.141,
+            "y": 0.195,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.141,
+              "y": 0.195,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.18,
+            "y": 0.23
+          }
+        },
+        {
+          "word": "庭",
+          "reading": "にわ",
+          "grade": 3,
+          "wordId": "u5ead-庭",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.191,
+            "y": 0.845,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.191,
+              "y": 0.845,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.23,
+            "y": 0.88
+          }
+        },
+        {
+          "word": "花",
+          "reading": "はな",
+          "grade": 1,
+          "wordId": "u82b1-花",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.831,
+            "y": 0.615,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.831,
+              "y": 0.615,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.87,
+            "y": 0.65
+          }
+        },
+        {
+          "word": "都",
+          "reading": "みやこ",
+          "grade": 3,
+          "wordId": "u90fd-都",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "国の中心になる大きな町。",
+          "clueRuby": "国[くに]の中心[ちゅうしん]になる大[おお]きな町[まち]。",
+          "choices": [
+            "海",
+            "空",
+            "都"
+          ]
+        },
+        {
+          "word": "会う",
+          "reading": "あう",
+          "grade": 2,
+          "wordId": "u4f1a-会う",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "人と顔を合わせること。",
+          "clueRuby": "人[ひと]と顔[かお]を合[あ]わせること。",
+          "choices": [
+            "会う",
+            "歌う",
+            "洗う"
+          ]
+        },
+        {
+          "word": "話す",
+          "reading": "はなす",
+          "grade": 2,
+          "wordId": "u8a71-話す",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "考えやできごとを言葉で伝えること。",
+          "clueRuby": "考[かんが]えやできごとを言葉[ことば]で伝[つた]えること。",
+          "choices": [
+            "走る",
+            "話す",
+            "泳ぐ"
+          ]
+        },
+        {
+          "word": "聞く",
+          "reading": "きく",
+          "grade": 2,
+          "wordId": "u805e-聞く",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "耳で声や音を受け取ること。",
+          "clueRuby": "耳[みみ]で声[こえ]や音[おと]を受[う]け取[と]ること。",
+          "choices": [
+            "書く",
+            "置く",
+            "聞く"
+          ]
+        }
+      ],
+      "storyRuby": "一寸[いっすん]ぼうしは、{{都}}の大[おお]きなおやしきに着[つ]きました。庭[にわ]でお姫様[ひめさま]に{{会う}}と、旅[たび]のことを{{話す}}ことにしました。お姫様[ひめさま]は、ひざをついて話[はなし]を{{聞く}}のでした。"
+    },
+    {
+      "id": "w17-04",
+      "title": "おにたいじ",
+      "image": "assets/scenes/w17-04.webp",
+      "targets": [
+        {
+          "word": "角",
+          "reading": "つの",
+          "grade": 2,
+          "wordId": "u89d2-角",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.501,
+            "y": 0.085,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.501,
+              "y": 0.085,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.54,
+            "y": 0.12
+          }
+        },
+        {
+          "word": "口",
+          "reading": "くち",
+          "grade": 1,
+          "wordId": "u53e3-口",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.791,
+            "y": 0.365,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.791,
+              "y": 0.365,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.83,
+            "y": 0.4
+          }
+        },
+        {
+          "word": "刀",
+          "reading": "かたな",
+          "grade": 2,
+          "wordId": "u5200-刀",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.501,
+            "y": 0.505,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.501,
+              "y": 0.505,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.54,
+            "y": 0.54
+          }
+        },
+        {
+          "word": "守る",
+          "reading": "まもる",
+          "grade": 3,
+          "wordId": "u5b88-守る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "人や物が危ない目にあわないようにすること。",
+          "clueRuby": "人[ひと]や物[もの]が危[あぶ]ない目[め]にあわないようにすること。",
+          "choices": [
+            "集める",
+            "守る",
+            "洗う"
+          ]
+        },
+        {
+          "word": "入る",
+          "reading": "はいる",
+          "grade": 1,
+          "wordId": "u5165-入る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "外から中へ移ること。",
+          "clueRuby": "外[そと]から中[なか]へ移[うつ]ること。",
+          "choices": [
+            "入る",
+            "歩く",
+            "飛ぶ"
+          ]
+        },
+        {
+          "word": "力",
+          "reading": "ちから",
+          "grade": 1,
+          "wordId": "u529b-力",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "物を動かしたり、何かをしたりするはたらき。",
+          "clueRuby": "物[もの]を動[うご]かしたり、何[なに]かをしたりするはたらき。",
+          "choices": [
+            "紙",
+            "水",
+            "力"
+          ]
+        },
+        {
+          "word": "助ける",
+          "reading": "たすける",
+          "grade": 3,
+          "wordId": "u52a9-助ける",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "困っている人の力になること。",
+          "clueRuby": "困[こま]っている人[ひと]の力[ちから]になること。",
+          "choices": [
+            "助ける",
+            "育てる",
+            "起こす"
+          ]
+        }
+      ],
+      "storyRuby": "大[おお]きなおにが出[で]てきました。一寸[いっすん]ぼうしは、お姫様[ひめさま]を{{守る}}ために、はりの刀[かたな]をかまえます。おににのまれ、おなかの中[なか]に{{入る}}と、{{力}}いっぱいはりでつつきました。おには一寸[いっすん]ぼうしをはき出[だ]してにげ、お姫様[ひめさま]を{{助ける}}ことができました。"
+    },
+    {
+      "id": "w17-05",
+      "title": "うちでのこづち",
+      "image": "assets/scenes/w17-05.webp",
+      "targets": [
+        {
+          "word": "光",
+          "reading": "ひかり",
+          "grade": 2,
+          "wordId": "u5149-光",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.411,
+            "y": 0.555,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.411,
+              "y": 0.555,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.45,
+            "y": 0.59
+          }
+        },
+        {
+          "word": "体",
+          "reading": "からだ",
+          "grade": 2,
+          "wordId": "u4f53-体",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.771,
+            "y": 0.665,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.771,
+              "y": 0.665,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.81,
+            "y": 0.7
+          }
+        },
+        {
+          "word": "空",
+          "reading": "そら",
+          "grade": 1,
+          "wordId": "u7a7a-空",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.791,
+            "y": 0.135,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.791,
+              "y": 0.135,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.83,
+            "y": 0.17
+          }
+        },
+        {
+          "word": "打つ",
+          "reading": "うつ",
+          "grade": 3,
+          "wordId": "u6253-打つ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "手や道具などを物に強く当てること。",
+          "clueRuby": "手[て]や道具[どうぐ]などを物[もの]に強[つよ]く当[あ]てること。",
+          "choices": [
+            "洗う",
+            "打つ",
+            "読む"
+          ]
+        },
+        {
+          "word": "大きい",
+          "reading": "おおきい",
+          "grade": 1,
+          "wordId": "u5927-大きい",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "ものの大きさが、ほかとくらべて上であるようす。",
+          "clueRuby": "ものの大[おお]きさが、ほかとくらべて上[うえ]であるようす。",
+          "choices": [
+            "さむい",
+            "はやい",
+            "大きい"
+          ]
+        },
+        {
+          "word": "高い",
+          "reading": "たかい",
+          "grade": 2,
+          "wordId": "u9ad8-高い",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "地面などから上に遠くはなれているようす。",
+          "clueRuby": "地面[じめん]などから上[うえ]に遠[とお]くはなれているようす。",
+          "choices": [
+            "高い",
+            "暗い",
+            "重い"
+          ]
+        },
+        {
+          "word": "幸せ",
+          "reading": "しあわせ",
+          "grade": 3,
+          "wordId": "u5e78-幸せ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "心が満たされて、うれしい気持ち。",
+          "clueRuby": "心[こころ]が満[み]たされて、うれしい気持[きも]ち。",
+          "choices": [
+            "雨",
+            "幸せ",
+            "道"
+          ]
+        }
+      ],
+      "storyRuby": "おにが落[お]としたうちでのこづちを、お姫様[ひめさま]が拾[ひろ]いました。こづちを{{打つ}}と、金色[きんいろ]の光[ひかり]が広[ひろ]がります。一寸[いっすん]ぼうしは{{大きい}}体[からだ]になり、前[まえ]よりも{{高い}}ところから景色[けしき]を見[み]わたしました。二人[ふたり]は{{幸せ}}にくらしました。"
     }
   ]
 }
