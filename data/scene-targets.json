@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world19_local_candidate",
+  "status": "world20_release",
   "stages": [
     {
       "id": "w01-01",
@@ -15509,6 +15509,736 @@
         }
       ],
       "storyRuby": "となりのおじいさんも宝[たから]がほしくなり、あなの中[なか]へ行[い]きました。そこで、{{悪い}}ことを考[かんが]えました。ねずみたちをおどろかそうと、ねこのように{{鳴く}}と、ねずみたちは走[はし]ってかくれました。あかりが{{消える}}と、まっ暗[くら]になりました。おじいさんはやっとのことで、あなの外[そと]へ{{出る}}ことができました。"
+    },
+    {
+      "id": "w16-01",
+      "title": "お正月のしたく",
+      "image": "assets/scenes/w16-01.webp",
+      "targets": [
+        {
+          "word": "雪",
+          "reading": "ゆき",
+          "grade": 2,
+          "wordId": "u96ea-雪",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.161,
+            "y": 0.395,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.161,
+              "y": 0.395,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.2,
+            "y": 0.43
+          }
+        },
+        {
+          "word": "手",
+          "reading": "て",
+          "grade": 1,
+          "wordId": "u624b-手",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.771,
+            "y": 0.455,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.771,
+              "y": 0.455,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.81,
+            "y": 0.49
+          }
+        },
+        {
+          "word": "火",
+          "reading": "ひ",
+          "grade": 1,
+          "wordId": "u706b-火",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.731,
+            "y": 0.845,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.731,
+              "y": 0.845,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.77,
+            "y": 0.88
+          }
+        },
+        {
+          "word": "年",
+          "reading": "とし",
+          "grade": 1,
+          "wordId": "u5e74-年",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "一月から十二月までのひとまとまり。",
+          "clueRuby": "一月[いちがつ]から十二月[じゅうにがつ]までのひとまとまり。",
+          "choices": [
+            "山",
+            "年",
+            "川"
+          ]
+        },
+        {
+          "word": "寒い",
+          "reading": "さむい",
+          "grade": 3,
+          "wordId": "u5bd2-寒い",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "気温が低く、体が冷えるようす。",
+          "clueRuby": "気温[きおん]が低[ひく]く、体[からだ]が冷[ひ]えるようす。",
+          "choices": [
+            "暑い",
+            "高い",
+            "寒い"
+          ]
+        },
+        {
+          "word": "作る",
+          "reading": "つくる",
+          "grade": 2,
+          "wordId": "u4f5c-作る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "材料を使って、新しいものをこしらえること。",
+          "clueRuby": "材料[ざいりょう]を使[つか]って、新[あたら]しいものをこしらえること。",
+          "choices": [
+            "作る",
+            "読む",
+            "飲む"
+          ]
+        },
+        {
+          "word": "売る",
+          "reading": "うる",
+          "grade": 2,
+          "wordId": "u58f2-売る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "品物をわたし、その代わりにお金をもらうこと。",
+          "clueRuby": "品物[しなもの]をわたし、その代[か]わりにお金[かね]をもらうこと。",
+          "choices": [
+            "着る",
+            "売る",
+            "読む"
+          ]
+        }
+      ],
+      "storyRuby": "むかしむかし、山[やま]の村[むら]に、おじいさんとおばあさんが住[す]んでいました。もうすぐ新[あたら]しい{{年}}になります。{{寒い}}日[ひ]でしたが、おじいさんはかさを{{作る}}ことにしました。町[まち]でかさを{{売る}}ことにしたのです。"
+    },
+    {
+      "id": "w16-02",
+      "title": "町でかさを売る",
+      "image": "assets/scenes/w16-02.webp",
+      "targets": [
+        {
+          "word": "店",
+          "reading": "みせ",
+          "grade": 2,
+          "wordId": "u5e97-店",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.111,
+            "y": 0.175,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.111,
+              "y": 0.175,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.15,
+            "y": 0.21
+          }
+        },
+        {
+          "word": "人",
+          "reading": "ひと",
+          "grade": 1,
+          "wordId": "u4eba-人",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.851,
+            "y": 0.145,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.851,
+              "y": 0.145,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.89,
+            "y": 0.18
+          }
+        },
+        {
+          "word": "道",
+          "reading": "みち",
+          "grade": 2,
+          "wordId": "u9053-道",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.221,
+            "y": 0.715,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.221,
+              "y": 0.715,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.26,
+            "y": 0.75
+          }
+        },
+        {
+          "word": "町",
+          "reading": "まち",
+          "grade": 1,
+          "wordId": "u753a-町",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "家や店が集まっている所。",
+          "clueRuby": "家[いえ]や店[みせ]が集[あつ]まっている所[ところ]。",
+          "choices": [
+            "海",
+            "空",
+            "町"
+          ]
+        },
+        {
+          "word": "買う",
+          "reading": "かう",
+          "grade": 2,
+          "wordId": "u8cb7-買う",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "お金を払って品物を手に入れること。",
+          "clueRuby": "お金[かね]を払[はら]って品物[しなもの]を手[て]に入[い]れること。",
+          "choices": [
+            "買う",
+            "洗う",
+            "拾う"
+          ]
+        },
+        {
+          "word": "待つ",
+          "reading": "まつ",
+          "grade": 3,
+          "wordId": "u5f85-待つ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "人が来るまで、または時間になるまで、その場にいること。",
+          "clueRuby": "人[ひと]が来[く]るまで、または時間[じかん]になるまで、その場[ば]にいること。",
+          "choices": [
+            "走る",
+            "待つ",
+            "歌う"
+          ]
+        },
+        {
+          "word": "帰る",
+          "reading": "かえる",
+          "grade": 2,
+          "wordId": "u5e30-帰る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "もといた所にもどること。",
+          "clueRuby": "もといた所[ところ]にもどること。",
+          "choices": [
+            "帰る",
+            "降る",
+            "晴れる"
+          ]
+        }
+      ],
+      "storyRuby": "おじいさんは{{町}}へ出[で]かけました。しかし、かさを{{買う}}人[ひと]はなかなか来[き]ません。しばらく{{待つ}}ことにしましたが、一[ひと]つも売[う]れませんでした。おじいさんは家[いえ]へ{{帰る}}ことにしました。"
+    },
+    {
+      "id": "w16-03",
+      "title": "おじぞうさまにかさを",
+      "image": "assets/scenes/w16-03.webp",
+      "targets": [
+        {
+          "word": "寺",
+          "reading": "てら",
+          "grade": 2,
+          "wordId": "u5bfa-寺",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.141,
+            "y": 0.065,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.141,
+              "y": 0.065,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.18,
+            "y": 0.1
+          }
+        },
+        {
+          "word": "六体",
+          "reading": "ろくたい",
+          "grade": 1,
+          "wordId": "u516d-六体",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.381,
+            "y": 0.825,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.381,
+              "y": 0.825,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.42,
+            "y": 0.86
+          }
+        },
+        {
+          "word": "頭",
+          "reading": "あたま",
+          "grade": 2,
+          "wordId": "u982d-頭",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.661,
+            "y": 0.295,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.661,
+              "y": 0.295,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.7,
+            "y": 0.33
+          }
+        },
+        {
+          "word": "見つける",
+          "reading": "みつける",
+          "grade": 1,
+          "wordId": "u898b-見つける",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "さがしていたものや気づかなかったものを見つけ出すこと。",
+          "clueRuby": "さがしていたものや気[き]づかなかったものを見[み]つけ出[だ]すこと。",
+          "choices": [
+            "育てる",
+            "食べる",
+            "見つける"
+          ]
+        },
+        {
+          "word": "立つ",
+          "reading": "たつ",
+          "grade": 1,
+          "wordId": "u7acb-立つ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "足で体をささえて、起きていること。",
+          "clueRuby": "足[あし]で体[からだ]をささえて、起[お]きていること。",
+          "choices": [
+            "走る",
+            "立つ",
+            "泳ぐ"
+          ]
+        },
+        {
+          "word": "白い",
+          "reading": "しろい",
+          "grade": 1,
+          "wordId": "u767d-白い",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "雪や牛乳のような色であること。",
+          "clueRuby": "雪[ゆき]や牛乳[ぎゅうにゅう]のような色[いろ]であること。",
+          "choices": [
+            "白い",
+            "赤い",
+            "黒い"
+          ]
+        },
+        {
+          "word": "取る",
+          "reading": "とる",
+          "grade": 3,
+          "wordId": "u53d6-取る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "何かをつかんだり、ある所から取りのぞいたりすること。",
+          "clueRuby": "何[なに]かをつかんだり、ある所[ところ]から取りのぞいたりすること。",
+          "choices": [
+            "読む",
+            "着る",
+            "取る"
+          ]
+        }
+      ],
+      "storyRuby": "寺[てら]のそばでおじぞうさまを{{見つける}}と、おじいさんは足[あし]を止[と]めました。雪[ゆき]の中[なか]に{{立つ}}六体[ろくたい]のおじぞうさまには、{{白い}}雪[ゆき]がつもっていました。おじいさんは頭[あたま]の雪[ゆき]を手[て]で{{取る}}ことにしました。五[いつ]つのかさをかぶせ、最後[さいご]の一体[いったい]には自分[じぶん]のずきんをかぶせました。"
+    },
+    {
+      "id": "w16-04",
+      "title": "夜のおくりもの",
+      "image": "assets/scenes/w16-04.webp",
+      "targets": [
+        {
+          "word": "月",
+          "reading": "つき",
+          "grade": 1,
+          "wordId": "u6708-月",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.241,
+            "y": 0.075,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.241,
+              "y": 0.075,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.28,
+            "y": 0.11
+          }
+        },
+        {
+          "word": "足あと",
+          "reading": "あしあと",
+          "grade": 1,
+          "wordId": "u8db3-足あと",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.291,
+            "y": 0.805,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.291,
+              "y": 0.805,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.33,
+            "y": 0.84
+          }
+        },
+        {
+          "word": "荷物",
+          "reading": "にもつ",
+          "grade": 3,
+          "wordId": "u8377-荷物",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.621,
+            "y": 0.603,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.621,
+              "y": 0.603,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.66,
+            "y": 0.638
+          }
+        },
+        {
+          "word": "話す",
+          "reading": "はなす",
+          "grade": 2,
+          "wordId": "u8a71-話す",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "考えやできごとを言葉で伝えること。",
+          "clueRuby": "考[かんが]えやできごとを言葉[ことば]で伝[つた]えること。",
+          "choices": [
+            "話す",
+            "干す",
+            "消す"
+          ]
+        },
+        {
+          "word": "言う",
+          "reading": "いう",
+          "grade": 2,
+          "wordId": "u8a00-言う",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "言葉を口に出すこと。",
+          "clueRuby": "言葉[ことば]を口[くち]に出[だ]すこと。",
+          "choices": [
+            "走る",
+            "言う",
+            "洗う"
+          ]
+        },
+        {
+          "word": "聞こえる",
+          "reading": "きこえる",
+          "grade": 2,
+          "wordId": "u805e-聞こえる",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "声や音が耳に入ること。",
+          "clueRuby": "声[こえ]や音[おと]が耳[みみ]に入[はい]ること。",
+          "choices": [
+            "見える",
+            "数える",
+            "聞こえる"
+          ]
+        },
+        {
+          "word": "運ぶ",
+          "reading": "はこぶ",
+          "grade": 3,
+          "wordId": "u904b-運ぶ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "物や人を別の場所へ移すこと。",
+          "clueRuby": "物[もの]や人[ひと]を別[べつ]の場所[ばしょ]へ移[うつ]すこと。",
+          "choices": [
+            "運ぶ",
+            "読む",
+            "咲く"
+          ]
+        }
+      ],
+      "storyRuby": "家[いえ]に帰[かえ]ったおじいさんは、おばあさんに今日[きょう]のことを{{話す}}ことにしました。おばあさんは「よいことをしましたね」と{{言う}}のでした。その夜[よる]、外[そと]から声[こえ]が{{聞こえる}}と、二人[ふたり]は目[め]をさましました。おじぞうさまたちが、荷物[にもつ]を{{運ぶ}}ところでした。"
+    },
+    {
+      "id": "w16-05",
+      "title": "しあわせなお正月",
+      "image": "assets/scenes/w16-05.webp",
+      "targets": [
+        {
+          "word": "米",
+          "reading": "こめ",
+          "grade": 2,
+          "wordId": "u7c73-米",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.231,
+            "y": 0.695,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.231,
+              "y": 0.695,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.27,
+            "y": 0.73
+          }
+        },
+        {
+          "word": "箱",
+          "reading": "はこ",
+          "grade": 3,
+          "wordId": "u7bb1-箱",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.531,
+            "y": 0.555,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.531,
+              "y": 0.555,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.57,
+            "y": 0.59
+          }
+        },
+        {
+          "word": "大根",
+          "reading": "だいこん",
+          "grade": 3,
+          "wordId": "u6839-大根",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.761,
+            "y": 0.555,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.761,
+              "y": 0.555,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.8,
+            "y": 0.59
+          }
+        },
+        {
+          "word": "朝",
+          "reading": "あさ",
+          "grade": 2,
+          "wordId": "u671d-朝",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "日がのぼるころから、午前の早い時間。",
+          "clueRuby": "日[ひ]がのぼるころから、午前[ごぜん]の早[はや]い時間[じかん]。",
+          "choices": [
+            "夜",
+            "朝",
+            "昼"
+          ]
+        },
+        {
+          "word": "開ける",
+          "reading": "あける",
+          "grade": 3,
+          "wordId": "u958b-開ける",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "閉まっている戸やふたを動かして、中が見えるようにすること。",
+          "clueRuby": "閉[し]まっている戸[と]やふたを動[うご]かして、中[なか]が見[み]えるようにすること。",
+          "choices": [
+            "歌う",
+            "泳ぐ",
+            "開ける"
+          ]
+        },
+        {
+          "word": "食べる",
+          "reading": "たべる",
+          "grade": 2,
+          "wordId": "u98df-食べる",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "食べ物を口に入れて、かんだりのみこんだりすること。",
+          "clueRuby": "食[た]べ物[もの]を口[くち]に入[い]れて、かんだりのみこんだりすること。",
+          "choices": [
+            "着る",
+            "食べる",
+            "書く"
+          ]
+        },
+        {
+          "word": "幸せ",
+          "reading": "しあわせ",
+          "grade": 3,
+          "wordId": "u5e78-幸せ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "心が満たされて、うれしい気持ち。",
+          "clueRuby": "心[こころ]が満[み]たされて、うれしい気持[きも]ち。",
+          "choices": [
+            "幸せ",
+            "大雨",
+            "大雪"
+          ]
+        }
+      ],
+      "storyRuby": "次[つぎ]の{{朝}}、おじいさんが戸[と]を{{開ける}}と、米[こめ]や野菜[やさい]などが置[お]いてありました。二人[ふたり]は正月[しょうがつ]においしいものを{{食べる}}ことができました。それからも二人[ふたり]は{{幸せ}}にくらしました。"
     }
   ]
 }
