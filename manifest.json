@@ -1318,5 +1318,61 @@
       1254,
       1254
     ]
+  },
+  {
+    "source": "stage01-rev01.png",
+    "path": "assets/scenes/w19-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "stage02.png",
+    "path": "assets/scenes/w19-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "stage03.png",
+    "path": "assets/scenes/w19-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "stage04.png",
+    "path": "assets/scenes/w19-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "stage05.png",
+    "path": "assets/scenes/w19-05.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "map.png",
+    "path": "assets/maps/stage-map-w19.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "pin.png",
+    "path": "assets/badges/w19.png",
+    "size": [
+      1254,
+      1254
+    ]
   }
 ]

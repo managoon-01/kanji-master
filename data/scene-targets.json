@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world22_release",
+  "status": "world23_release",
   "stages": [
     {
       "id": "w01-01",
@@ -17699,6 +17699,736 @@
         }
       ],
       "storyRuby": "畑[はたけ]へ もどった たぬきは、「ごめんなさい」と {{言う}} ことが できました。もう 畑[はたけ]を あらさないと やくそくし、それを {{守る}} と ちかいました。大根[だいこん]を おじいさんに {{返す}} と、みんなで 野[や]さいを {{育てる}} ことに なりました。"
+    },
+    {
+      "id": "w19-01",
+      "title": "雪の中でつるを助ける",
+      "image": "assets/scenes/w19-01.webp",
+      "targets": [
+        {
+          "word": "雪",
+          "reading": "ゆき",
+          "grade": 2,
+          "wordId": "u96ea-雪",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.141,
+            "y": 0.835,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.141,
+              "y": 0.835,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.18,
+            "y": 0.87
+          }
+        },
+        {
+          "word": "鳥",
+          "reading": "とり",
+          "grade": 2,
+          "wordId": "u9ce5-鳥",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.661,
+            "y": 0.135,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.661,
+              "y": 0.135,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.7,
+            "y": 0.17
+          }
+        },
+        {
+          "word": "羽",
+          "reading": "はね",
+          "grade": 2,
+          "wordId": "u7fbd-羽",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.781,
+            "y": 0.425,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.781,
+              "y": 0.425,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.82,
+            "y": 0.46
+          }
+        },
+        {
+          "word": "歩いて",
+          "reading": "あるいて",
+          "grade": 2,
+          "wordId": "u6b69-歩いて",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "一歩ずつ 足を うごかして 前へ 進むこと。",
+          "clueRuby": "一歩[いっぽ]ずつ 足[あし]を うごかして 前[まえ]へ 進[すす]むこと。",
+          "choices": [
+            "泳いで",
+            "歩いて",
+            "歌って"
+          ]
+        },
+        {
+          "word": "見つける",
+          "reading": "みつける",
+          "grade": 1,
+          "wordId": "u898b-見つける",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "見えなかったものや、さがしていたものを 見つけ出すこと。",
+          "clueRuby": "見[み]えなかったものや、さがしていたものを 見[み]つけ出[だ]すこと。",
+          "choices": [
+            "見つける",
+            "集める",
+            "作る"
+          ]
+        },
+        {
+          "word": "助ける",
+          "reading": "たすける",
+          "grade": 3,
+          "wordId": "u52a9-助ける",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "困っている 人や 動物の 力に なること。",
+          "clueRuby": "困[こま]っている 人[ひと]や 動物[どうぶつ]の 力[ちから]に なること。",
+          "choices": [
+            "育てる",
+            "数える",
+            "助ける"
+          ]
+        },
+        {
+          "word": "帰る",
+          "reading": "かえる",
+          "grade": 2,
+          "wordId": "u5e30-帰る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "もといた 場所へ もどること。",
+          "clueRuby": "もといた 場所[ばしょ]へ もどること。",
+          "choices": [
+            "遊ぶ",
+            "帰る",
+            "読む"
+          ]
+        }
+      ],
+      "storyRuby": "おじいさんが 雪[ゆき]の 道[みち]を {{歩いて}} いると、一羽[いちわ]の つるが いました。足[あし]に なわが からんでいるのを {{見つける}} と、つるを {{助ける}} ため、そっと なわを ほどきました。つるが 空[そら]へ まい上[あ]がるのを 見[み]とどけ、おじいさんは 家[いえ]へ {{帰る}} ことに しました。"
+    },
+    {
+      "id": "w19-02",
+      "title": "娘が戸をたたく",
+      "image": "assets/scenes/w19-02.webp",
+      "targets": [
+        {
+          "word": "戸",
+          "reading": "と",
+          "grade": 2,
+          "wordId": "u6238-戸",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.531,
+            "y": 0.365,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.531,
+              "y": 0.365,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.57,
+            "y": 0.4
+          }
+        },
+        {
+          "word": "家",
+          "reading": "いえ",
+          "grade": 2,
+          "wordId": "u5bb6-家",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.201,
+            "y": 0.105,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.201,
+              "y": 0.105,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.24,
+            "y": 0.14
+          }
+        },
+        {
+          "word": "夜",
+          "reading": "よる",
+          "grade": 2,
+          "wordId": "u591c-夜",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.791,
+            "y": 0.155,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.791,
+              "y": 0.155,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.83,
+            "y": 0.19
+          }
+        },
+        {
+          "word": "聞こえる",
+          "reading": "きこえる",
+          "grade": 2,
+          "wordId": "u805e-聞こえる",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "音や 声が 耳に 入ってくること。",
+          "clueRuby": "音[おと]や 声[こえ]が 耳[みみ]に 入[はい]ってくること。",
+          "choices": [
+            "見える",
+            "消える",
+            "聞こえる"
+          ]
+        },
+        {
+          "word": "開け",
+          "reading": "あけ",
+          "grade": 3,
+          "wordId": "u958b-開け",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "しまっている 戸を うごかし、中を 見せること。",
+          "clueRuby": "しまっている 戸[と]を うごかし、中[なか]を 見[み]せること。",
+          "choices": [
+            "開け",
+            "洗い",
+            "歌い"
+          ]
+        },
+        {
+          "word": "入る",
+          "reading": "はいる",
+          "grade": 1,
+          "wordId": "u5165-入る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "外から 中へ うつること。",
+          "clueRuby": "外[そと]から 中[なか]へ うつること。",
+          "choices": [
+            "走る",
+            "入る",
+            "鳴る"
+          ]
+        },
+        {
+          "word": "話す",
+          "reading": "はなす",
+          "grade": 2,
+          "wordId": "u8a71-話す",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "あったことや 気持ちを ことばで 伝えること。",
+          "clueRuby": "あったことや 気持[きも]ちを ことばで 伝[つた]えること。",
+          "choices": [
+            "読む",
+            "干す",
+            "話す"
+          ]
+        }
+      ],
+      "storyRuby": "雪[ゆき]の 夜[よる]、とんとんと 戸[と]を たたく 音[おと]が {{聞こえる}} ので、おじいさんは 戸[と]を {{開け}}ました。すると、外[そと]には むすめが 立[た]っていました。むすめは 家[いえ]に {{入る}} と、「今夜[こんや]は ここに とめてください」と {{話す}} のでした。"
+    },
+    {
+      "id": "w19-03",
+      "title": "娘がはたを織る",
+      "image": "assets/scenes/w19-03.webp",
+      "targets": [
+        {
+          "word": "糸",
+          "reading": "いと",
+          "grade": 1,
+          "wordId": "u7cf8-糸",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.121,
+            "y": 0.755,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.121,
+              "y": 0.755,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.16,
+            "y": 0.79
+          }
+        },
+        {
+          "word": "手",
+          "reading": "て",
+          "grade": 1,
+          "wordId": "u624b-手",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.471,
+            "y": 0.495,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.471,
+              "y": 0.495,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.51,
+            "y": 0.53
+          }
+        },
+        {
+          "word": "白い",
+          "reading": "しろい",
+          "grade": 1,
+          "wordId": "u767d-白い",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.731,
+            "y": 0.805,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.731,
+              "y": 0.805,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.77,
+            "y": 0.84
+          }
+        },
+        {
+          "word": "作る",
+          "reading": "つくる",
+          "grade": 2,
+          "wordId": "u4f5c-作る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "材料を 使って、ものを こしらえること。",
+          "clueRuby": "材料[ざいりょう]を 使[つか]って、ものを こしらえること。",
+          "choices": [
+            "読む",
+            "作る",
+            "切る"
+          ]
+        },
+        {
+          "word": "見る",
+          "reading": "みる",
+          "grade": 1,
+          "wordId": "u898b-見る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "目で 物の 形や ようすを たしかめること。",
+          "clueRuby": "目[め]で 物[もの]の 形[かたち]や ようすを たしかめること。",
+          "choices": [
+            "見る",
+            "泳ぐ",
+            "鳴く"
+          ]
+        },
+        {
+          "word": "待つ",
+          "reading": "まつ",
+          "grade": 3,
+          "wordId": "u5f85-待つ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "時が 来るまで、そのままの 場所に いること。",
+          "clueRuby": "時[とき]が 来[く]るまで、そのままの 場所[ばしょ]に いること。",
+          "choices": [
+            "歌う",
+            "走る",
+            "待つ"
+          ]
+        },
+        {
+          "word": "終わる",
+          "reading": "おわる",
+          "grade": 3,
+          "wordId": "u7d42-終わる",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "していたことが すんで、もう つづかなくなること。",
+          "clueRuby": "していたことが すんで、もう つづかなくなること。",
+          "choices": [
+            "終わる",
+            "集まる",
+            "落ちる"
+          ]
+        }
+      ],
+      "storyRuby": "むすめは お礼[れい]に、はたを おって ぬのを {{作る}} と 言[い]いました。「おっているあいだは、中[なか]を {{見る}} ことは しないでください。」二人[ふたり]は 戸[と]の 外[そと]で {{待つ}} ことに しました。はたおりが {{終わる}} のを 待[ま]つあいだ、ことん、ことんと 音[おと]が つづきました。"
+    },
+    {
+      "id": "w19-04",
+      "title": "戸の向こうのつる",
+      "image": "assets/scenes/w19-04.webp",
+      "targets": [
+        {
+          "word": "目",
+          "reading": "め",
+          "grade": 1,
+          "wordId": "u76ee-目",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.326,
+            "y": 0.477,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.326,
+              "y": 0.477,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.365,
+            "y": 0.512
+          }
+        },
+        {
+          "word": "羽",
+          "reading": "はね",
+          "grade": 2,
+          "wordId": "u7fbd-羽",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.611,
+            "y": 0.825,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.611,
+              "y": 0.825,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.65,
+            "y": 0.86
+          }
+        },
+        {
+          "word": "へ屋",
+          "reading": "へや",
+          "grade": 3,
+          "wordId": "u5c4b-へ屋",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.771,
+            "y": 0.205,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.771,
+              "y": 0.205,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.81,
+            "y": 0.24
+          }
+        },
+        {
+          "word": "守る",
+          "reading": "まもる",
+          "grade": 3,
+          "wordId": "u5b88-守る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "約束したとおりに すること。",
+          "clueRuby": "約束[やくそく]したとおりに すること。",
+          "choices": [
+            "拾う",
+            "守る",
+            "洗う"
+          ]
+        },
+        {
+          "word": "開ける",
+          "reading": "あける",
+          "grade": 3,
+          "wordId": "u958b-開ける",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "しまっていた 戸や ふたを うごかすこと。",
+          "clueRuby": "しまっていた 戸[と]や ふたを うごかすこと。",
+          "choices": [
+            "読む",
+            "歩く",
+            "開ける"
+          ]
+        },
+        {
+          "word": "気づく",
+          "reading": "きづく",
+          "grade": 1,
+          "wordId": "u6c17-気づく",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "今まで わからなかったことに、ふと 心が 向くこと。",
+          "clueRuby": "今[いま]まで わからなかったことに、ふと 心[こころ]が 向[む]くこと。",
+          "choices": [
+            "気づく",
+            "集まる",
+            "泳ぐ"
+          ]
+        },
+        {
+          "word": "知る",
+          "reading": "しる",
+          "grade": 2,
+          "wordId": "u77e5-知る",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "わからなかったことが、はっきり わかること。",
+          "clueRuby": "わからなかったことが、はっきり わかること。",
+          "choices": [
+            "食べる",
+            "知る",
+            "走る"
+          ]
+        }
+      ],
+      "storyRuby": "二人[ふたり]は やくそくを {{守る}} つもりでしたが、音[おと]が やまないので しんぱいに なりました。戸[と]を そっと {{開ける}} と、一羽[いちわ]の つるが はたを おっていました。二人[ふたり]が いるのに {{気づく}} と、つるは はねを 広[ひろ]げました。二人[ふたり]は むすめが、あのときの つるだったと {{知る}} のでした。"
+    },
+    {
+      "id": "w19-05",
+      "title": "空へ帰るつる",
+      "image": "assets/scenes/w19-05.webp",
+      "targets": [
+        {
+          "word": "空",
+          "reading": "そら",
+          "grade": 1,
+          "wordId": "u7a7a-空",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.331,
+            "y": 0.205,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.331,
+              "y": 0.205,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.37,
+            "y": 0.24
+          }
+        },
+        {
+          "word": "雲",
+          "reading": "くも",
+          "grade": 2,
+          "wordId": "u96f2-雲",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.811,
+            "y": 0.205,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.811,
+              "y": 0.205,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.85,
+            "y": 0.24
+          }
+        },
+        {
+          "word": "山",
+          "reading": "やま",
+          "grade": 1,
+          "wordId": "u5c71-山",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.671,
+            "y": 0.645,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.671,
+              "y": 0.645,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.71,
+            "y": 0.68
+          }
+        },
+        {
+          "word": "朝",
+          "reading": "あさ",
+          "grade": 2,
+          "wordId": "u671d-朝",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "日が のぼるころから はじまる、一日の はじめ。",
+          "clueRuby": "日[ひ]が のぼるころから はじまる、一日[いちにち]の はじめ。",
+          "choices": [
+            "夜",
+            "朝",
+            "夕方"
+          ]
+        },
+        {
+          "word": "帰って",
+          "reading": "かえって",
+          "grade": 2,
+          "wordId": "u5e30-帰って",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "いた 場所へ、ふたたび もどること。",
+          "clueRuby": "いた 場所[ばしょ]へ、ふたたび もどること。",
+          "choices": [
+            "読んで",
+            "歌って",
+            "帰って"
+          ]
+        },
+        {
+          "word": "思う",
+          "reading": "おもう",
+          "grade": 2,
+          "wordId": "u601d-思う",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "心の 中で かんがえたり、ねがったり すること。",
+          "clueRuby": "心[こころ]の 中[なか]で かんがえたり、ねがったり すること。",
+          "choices": [
+            "運ぶ",
+            "思う",
+            "書く"
+          ]
+        },
+        {
+          "word": "旅立つ",
+          "reading": "たびだつ",
+          "grade": 3,
+          "wordId": "u65c5-旅立つ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "遠い 所を 目ざして、出かけること。",
+          "clueRuby": "遠[とお]い 所[ところ]を 目[め]ざして、出[で]かけること。",
+          "choices": [
+            "旅立つ",
+            "集まる",
+            "落ちる"
+          ]
+        }
+      ],
+      "storyRuby": "次[つぎ]の {{朝}}、つるは 白[しろ]い ぬのを のこし、山[やま]の むこうへ {{帰って}}いきました。二人[ふたり]は「元気[げんき]で いてほしい」と {{思う}} のでした。つるが 空[そら]へ {{旅立つ}} と、二人[ふたり]は いつまでも 見送[みおく]りました。"
     }
   ]
 }
