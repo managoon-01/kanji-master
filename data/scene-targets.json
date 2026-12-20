@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world23_release",
+  "status": "world24_step06_local",
   "stages": [
     {
       "id": "w01-01",
@@ -18429,6 +18429,736 @@
         }
       ],
       "storyRuby": "次[つぎ]の {{朝}}、つるは 白[しろ]い ぬのを のこし、山[やま]の むこうへ {{帰って}}いきました。二人[ふたり]は「元気[げんき]で いてほしい」と {{思う}} のでした。つるが 空[そら]へ {{旅立つ}} と、二人[ふたり]は いつまでも 見送[みおく]りました。"
+    },
+    {
+      "id": "w20-01",
+      "title": "おむすびと柿の種",
+      "image": "assets/scenes/w20-01.webp",
+      "targets": [
+        {
+          "word": "米",
+          "reading": "こめ",
+          "grade": 2,
+          "wordId": "u7c73-米",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.341,
+            "y": 0.435,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.341,
+              "y": 0.435,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.38,
+            "y": 0.47
+          }
+        },
+        {
+          "word": "手",
+          "reading": "て",
+          "grade": 1,
+          "wordId": "u624b-手",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.496,
+            "y": 0.609,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.496,
+              "y": 0.609,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.535,
+            "y": 0.644
+          }
+        },
+        {
+          "word": "川",
+          "reading": "かわ",
+          "grade": 1,
+          "wordId": "u5ddd-川",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.151,
+            "y": 0.435,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.151,
+              "y": 0.435,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.19,
+            "y": 0.47
+          }
+        },
+        {
+          "word": "見つけました",
+          "reading": "みつけました",
+          "grade": 1,
+          "wordId": "u898b-見つけました",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "さがしていたものが 見えるように なること。",
+          "clueRuby": "さがしていたものが 見[み]えるように なること。",
+          "choices": [
+            "見つけました",
+            "焼きました",
+            "にぎりました"
+          ]
+        },
+        {
+          "word": "言い",
+          "reading": "いい",
+          "grade": 2,
+          "wordId": "u8a00-言い",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "ことばに して 伝えること。",
+          "clueRuby": "ことばに して 伝[つた]えること。",
+          "choices": [
+            "書き",
+            "歌い",
+            "言い"
+          ]
+        },
+        {
+          "word": "取りかえ",
+          "reading": "とりかえ",
+          "grade": 3,
+          "wordId": "u53d6-取りかえ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "自分の ものと、相手の ものを こうかんすること。",
+          "clueRuby": "自分[じぶん]の ものと、相手[あいて]の ものを こうかんすること。",
+          "choices": [
+            "持ち帰り",
+            "取りかえ",
+            "食べ"
+          ]
+        },
+        {
+          "word": "土",
+          "reading": "つち",
+          "grade": 1,
+          "wordId": "u571f-土",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "地面に あり、草や 木が 根を のばすもの。",
+          "clueRuby": "地面[じめん]に あり、草[くさ]や 木[き]が 根[ね]を のばすもの。",
+          "choices": [
+            "米",
+            "土",
+            "塩"
+          ]
+        }
+      ],
+      "storyRuby": "川[かわ]べで、かには おむすびを {{見つけました}}。さるは おなかが すいて、「その おむすびが ほしいな」と {{言い}}ました。かには、さるの かきの たねと おむすびを {{取りかえ}}ました。それから、たねを まき、上[うえ]から {{土}}を かけました。"
+    },
+    {
+      "id": "w20-02",
+      "title": "柿の木が育つ",
+      "image": "assets/scenes/w20-02.webp",
+      "targets": [
+        {
+          "word": "木",
+          "reading": "き",
+          "grade": 1,
+          "wordId": "u6728-木",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.221,
+            "y": 0.575,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.221,
+              "y": 0.575,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.26,
+            "y": 0.61
+          }
+        },
+        {
+          "word": "葉",
+          "reading": "は",
+          "grade": 3,
+          "wordId": "u8449-葉",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.691,
+            "y": 0.405,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.691,
+              "y": 0.405,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.73,
+            "y": 0.44
+          }
+        },
+        {
+          "word": "水",
+          "reading": "みず",
+          "grade": 1,
+          "wordId": "u6c34-水",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.481,
+            "y": 0.795,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.481,
+              "y": 0.795,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.52,
+            "y": 0.83
+          }
+        },
+        {
+          "word": "毎日",
+          "reading": "まいにち",
+          "grade": 2,
+          "wordId": "u6bce-毎日",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "一日も 休まず、日ごとに くり返すこと。",
+          "clueRuby": "一日[いちにち]も 休[やす]まず、日[ひ]ごとに くり返[かえ]すこと。",
+          "choices": [
+            "毎年",
+            "来週",
+            "毎日"
+          ]
+        },
+        {
+          "word": "育ち",
+          "reading": "そだち",
+          "grade": 3,
+          "wordId": "u80b2-育ち",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "小さかったものが 大きく なること。",
+          "clueRuby": "小[ちい]さかったものが 大[おお]きく なること。",
+          "choices": [
+            "育ち",
+            "かれ",
+            "おれ"
+          ]
+        },
+        {
+          "word": "実",
+          "reading": "み",
+          "grade": 3,
+          "wordId": "u5b9f-実",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "花の あとに できる、たねを つつむ 部分。",
+          "clueRuby": "花[はな]の あとに できる、たねを つつむ 部分[ぶぶん]。",
+          "choices": [
+            "枝",
+            "実",
+            "根"
+          ]
+        },
+        {
+          "word": "待ち",
+          "reading": "まち",
+          "grade": 3,
+          "wordId": "u5f85-待ち",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "その 時が 来るまで、すぐには うごかずに いること。",
+          "clueRuby": "その 時[とき]が 来[く]るまで、すぐには うごかずに いること。",
+          "choices": [
+            "忘れ",
+            "止め",
+            "待ち"
+          ]
+        }
+      ],
+      "storyRuby": "それからかには、{{毎日}} 水[みず]を やりました。かきの 木[き]は ぐんぐん {{育ち}}、大[おお]きく なりました。やがて、葉[は]の あいだに かきの {{実}}が なりました。かには、かきが 赤[あか]く なるのを 楽[たの]しみに {{待ち}}ました。"
+    },
+    {
+      "id": "w20-03",
+      "title": "さるが柿の木に登る",
+      "image": "assets/scenes/w20-03.webp",
+      "targets": [
+        {
+          "word": "上",
+          "reading": "うえ",
+          "grade": 1,
+          "wordId": "u4e0a-上",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.121,
+            "y": 0.115,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.121,
+              "y": 0.115,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.16,
+            "y": 0.15
+          }
+        },
+        {
+          "word": "赤い",
+          "reading": "あかい",
+          "grade": 1,
+          "wordId": "u8d64-赤い",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.441,
+            "y": 0.045,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.441,
+              "y": 0.045,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.48,
+            "y": 0.08
+          }
+        },
+        {
+          "word": "青い",
+          "reading": "あおい",
+          "grade": 1,
+          "wordId": "u9752-青い",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.721,
+            "y": 0.495,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.721,
+              "y": 0.495,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.76,
+            "y": 0.53
+          }
+        },
+        {
+          "word": "登り",
+          "reading": "のぼり",
+          "grade": 3,
+          "wordId": "u767b-登り",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "下から 上へ 進むこと。",
+          "clueRuby": "下[した]から 上[うえ]へ 進[すす]むこと。",
+          "choices": [
+            "おり",
+            "登り",
+            "とまり"
+          ]
+        },
+        {
+          "word": "取り",
+          "reading": "とり",
+          "grade": 3,
+          "wordId": "u53d6-取り",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "木に なった 実を 枝から はなして、手に もつこと。",
+          "clueRuby": "木[き]に なった 実[み]を 枝[えだ]から はなして、手[て]に もつこと。",
+          "choices": [
+            "植え",
+            "拾い",
+            "取り"
+          ]
+        },
+        {
+          "word": "落とし",
+          "reading": "おとし",
+          "grade": 3,
+          "wordId": "u843d-落とし",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "高い ところから 下へ ものを 落とすこと。",
+          "clueRuby": "高[たか]い ところから 下[した]へ ものを 落[お]とすこと。",
+          "choices": [
+            "ゆずり",
+            "落とし",
+            "見せ"
+          ]
+        },
+        {
+          "word": "動けない",
+          "reading": "うごけない",
+          "grade": 3,
+          "wordId": "u52d5-動けない",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "体を うごかそうと しても、うごかせないこと。",
+          "clueRuby": "体[からだ]を うごかそうと しても、うごかせないこと。",
+          "choices": [
+            "動けない",
+            "楽しい",
+            "うれしい"
+          ]
+        }
+      ],
+      "storyRuby": "さるは 木[き]の 上[うえ]へ {{登り}}、赤[あか]い かきを {{取り}}ました。さるは 赤[あか]い かきを ひと口[くち] かじると、青[あお]い かきを かにの ほうへ {{落とし}}ました。青[あお]い かきが 当[あ]たり、かには けがを して、しばらく {{動けない}}ほど いたがりました。"
+    },
+    {
+      "id": "w20-04",
+      "title": "仲間が集まる",
+      "image": "assets/scenes/w20-04.webp",
+      "targets": [
+        {
+          "word": "火",
+          "reading": "ひ",
+          "grade": 1,
+          "wordId": "u706b-火",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.061,
+            "y": 0.395,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.061,
+              "y": 0.395,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.1,
+            "y": 0.43
+          }
+        },
+        {
+          "word": "石",
+          "reading": "いし",
+          "grade": 1,
+          "wordId": "u77f3-石",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.837,
+            "y": 0.605,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.837,
+              "y": 0.605,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.876,
+            "y": 0.64
+          }
+        },
+        {
+          "word": "戸",
+          "reading": "と",
+          "grade": 2,
+          "wordId": "u6238-戸",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.831,
+            "y": 0.195,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.831,
+              "y": 0.195,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.87,
+            "y": 0.23
+          }
+        },
+        {
+          "word": "聞き",
+          "reading": "きき",
+          "grade": 2,
+          "wordId": "u805e-聞き",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "音や ことばを 耳で うけとること。",
+          "clueRuby": "音[おと]や ことばを 耳[みみ]で うけとること。",
+          "choices": [
+            "歌い",
+            "聞き",
+            "読み"
+          ]
+        },
+        {
+          "word": "集まり",
+          "reading": "あつまり",
+          "grade": 3,
+          "wordId": "u96c6-集まり",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "いくつかの 場所から、一つの 場所に 来ること。",
+          "clueRuby": "いくつかの 場所[ばしょ]から、一[ひと]つの 場所[ばしょ]に 来[く]ること。",
+          "choices": [
+            "集まり",
+            "かくれ",
+            "わかれ"
+          ]
+        },
+        {
+          "word": "助ける",
+          "reading": "たすける",
+          "grade": 3,
+          "wordId": "u52a9-助ける",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "困っている 人や 動物の 力に なること。",
+          "clueRuby": "困[こま]っている 人[ひと]や 動物[どうぶつ]の 力[ちから]に なること。",
+          "choices": [
+            "おどろかせる",
+            "助ける",
+            "追い出す"
+          ]
+        },
+        {
+          "word": "考え",
+          "reading": "かんがえ",
+          "grade": 2,
+          "wordId": "u8003-考え",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "どうすれば よいか、頭の 中で 思いうかべること。",
+          "clueRuby": "どうすれば よいか、頭[あたま]の 中[なか]で 思[おも]いうかべること。",
+          "choices": [
+            "とびはね",
+            "ころび",
+            "考え"
+          ]
+        }
+      ],
+      "storyRuby": "かにが けがを したと {{聞き}}、くりと はちと 石[いし]うすが 家[いえ]に {{集まり}}ました。かには、ふとんで ねて いました。みんなは そばで、どうしたら かにを {{助ける}}ことが できるか、いっしょに {{考え}}ました。"
+    },
+    {
+      "id": "w20-05",
+      "title": "みんなで柿を分ける",
+      "image": "assets/scenes/w20-05.webp",
+      "targets": [
+        {
+          "word": "皿",
+          "reading": "さら",
+          "grade": 3,
+          "wordId": "u76bf-皿",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.511,
+            "y": 0.735,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.511,
+              "y": 0.735,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.55,
+            "y": 0.77
+          }
+        },
+        {
+          "word": "半分",
+          "reading": "はんぶん",
+          "grade": 2,
+          "wordId": "u534a-半分",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.366,
+            "y": 0.4,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.366,
+              "y": 0.4,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.405,
+            "y": 0.435
+          }
+        },
+        {
+          "word": "家",
+          "reading": "いえ",
+          "grade": 2,
+          "wordId": "u5bb6-家",
+          "mode": "scene",
+          "reviewStatus": "approved_preview",
+          "region": {
+            "x": 0.841,
+            "y": 0.185,
+            "width": 0.078,
+            "height": 0.07
+          },
+          "regions": [
+            {
+              "x": 0.841,
+              "y": 0.185,
+              "width": 0.078,
+              "height": 0.07
+            }
+          ],
+          "framePosition": {
+            "x": 0.88,
+            "y": 0.22
+          }
+        },
+        {
+          "word": "会い",
+          "reading": "あい",
+          "grade": 2,
+          "wordId": "u4f1a-会い",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "相手の いる ところへ 行き、顔を 合わせること。",
+          "clueRuby": "相手[あいて]の いる ところへ 行[い]き、顔[かお]を 合[あ]わせること。",
+          "choices": [
+            "会い",
+            "ねむり",
+            "泳ぎ"
+          ]
+        },
+        {
+          "word": "話し",
+          "reading": "はなし",
+          "grade": 2,
+          "wordId": "u8a71-話し",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "思った ことを ことばで 伝えること。",
+          "clueRuby": "思[おも]った ことを ことばで 伝[つた]えること。",
+          "choices": [
+            "歌い",
+            "おどり",
+            "話し"
+          ]
+        },
+        {
+          "word": "分け",
+          "reading": "わけ",
+          "grade": 2,
+          "wordId": "u5206-分け",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "一つの ものを、いくつかに すること。",
+          "clueRuby": "一[ひと]つの ものを、いくつかに すること。",
+          "choices": [
+            "かくし",
+            "分け",
+            "もどし"
+          ]
+        },
+        {
+          "word": "食べ",
+          "reading": "たべ",
+          "grade": 2,
+          "wordId": "u98df-食べ",
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "口に 入れて、かんで のみこむこと。",
+          "clueRuby": "口[くち]に 入[い]れて、かんで のみこむこと。",
+          "choices": [
+            "食べ",
+            "うめ",
+            "なげ"
+          ]
+        }
+      ],
+      "storyRuby": "かにが 元気[げんき]に なると、さるは かにに {{会い}}に 来[き]ました。頭[あたま]を 下[さ]げて、「かきを なげて ごめんね」と {{話し}}ました。さると かには なかなおりし、かきを 二人[ふたり]で {{分け}}ました。みんなは ほかの かきも 切[き]って、いっしょに {{食べ}}ました。"
     }
   ]
 }

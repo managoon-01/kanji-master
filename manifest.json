@@ -1374,5 +1374,61 @@
       1254,
       1254
     ]
+  },
+  {
+    "source": "exec-16f62045-862c-48df-8104-5045aa4594fb.png",
+    "path": "assets/scenes/w20-01.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "exec-8e50570a-7bc3-47f9-a35c-25dba94b563b.png",
+    "path": "assets/scenes/w20-02.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "exec-40effcda-c02d-4292-932e-18e04d29c780.png",
+    "path": "assets/scenes/w20-03.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "exec-4b371277-d0b5-41bd-9806-5202324c9127.png",
+    "path": "assets/scenes/w20-04.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "exec-da6bdb08-58c0-4af9-938f-c9b6d4da6c28.png",
+    "path": "assets/scenes/w20-05.webp",
+    "size": [
+      1448,
+      1086
+    ]
+  },
+  {
+    "source": "exec-d2d95bab-3fbd-4e57-95b9-7e67b54886aa.png",
+    "path": "assets/maps/stage-map-w20.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "さるかに合戦の柿ピン.png",
+    "path": "assets/badges/w20.png",
+    "size": [
+      1254,
+      1254
+    ]
   }
 ]
