@@ -1430,5 +1430,337 @@
       1254,
       1254
     ]
+  },
+  {
+    "source": "w25-01.webp",
+    "path": "assets/scenes/w25-01.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-01.mp4",
+    "path": "assets/video/secret/w25-01.mp4",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-01-q1.webp",
+    "path": "assets/video/secret/w25-01-q1.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-01-q2.webp",
+    "path": "assets/video/secret/w25-01-q2.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-01-q3.webp",
+    "path": "assets/video/secret/w25-01-q3.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-01-q4.webp",
+    "path": "assets/video/secret/w25-01-q4.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-01-q5.webp",
+    "path": "assets/video/secret/w25-01-q5.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-01-q6.webp",
+    "path": "assets/video/secret/w25-01-q6.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-02.webp",
+    "path": "assets/scenes/w25-02.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-02.mp4",
+    "path": "assets/video/secret/w25-02.mp4",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-02-q1.webp",
+    "path": "assets/video/secret/w25-02-q1.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-02-q2.webp",
+    "path": "assets/video/secret/w25-02-q2.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-02-q3.webp",
+    "path": "assets/video/secret/w25-02-q3.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-02-q4.webp",
+    "path": "assets/video/secret/w25-02-q4.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-02-q5.webp",
+    "path": "assets/video/secret/w25-02-q5.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-02-q6.webp",
+    "path": "assets/video/secret/w25-02-q6.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-03.webp",
+    "path": "assets/scenes/w25-03.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-03.mp4",
+    "path": "assets/video/secret/w25-03.mp4",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-03-q1.webp",
+    "path": "assets/video/secret/w25-03-q1.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-03-q2.webp",
+    "path": "assets/video/secret/w25-03-q2.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-03-q3.webp",
+    "path": "assets/video/secret/w25-03-q3.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-03-q4.webp",
+    "path": "assets/video/secret/w25-03-q4.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-03-q5.webp",
+    "path": "assets/video/secret/w25-03-q5.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-03-q6.webp",
+    "path": "assets/video/secret/w25-03-q6.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-04.webp",
+    "path": "assets/scenes/w25-04.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-04.mp4",
+    "path": "assets/video/secret/w25-04.mp4",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-04-q1.webp",
+    "path": "assets/video/secret/w25-04-q1.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-04-q2.webp",
+    "path": "assets/video/secret/w25-04-q2.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-04-q3.webp",
+    "path": "assets/video/secret/w25-04-q3.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-04-q4.webp",
+    "path": "assets/video/secret/w25-04-q4.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-04-q5.webp",
+    "path": "assets/video/secret/w25-04-q5.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-04-q6.webp",
+    "path": "assets/video/secret/w25-04-q6.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-05.webp",
+    "path": "assets/scenes/w25-05.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-05.mp4",
+    "path": "assets/video/secret/w25-05.mp4",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-05-q1.webp",
+    "path": "assets/video/secret/w25-05-q1.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-05-q2.webp",
+    "path": "assets/video/secret/w25-05-q2.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-05-q3.webp",
+    "path": "assets/video/secret/w25-05-q3.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-05-q4.webp",
+    "path": "assets/video/secret/w25-05-q4.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-05-q5.webp",
+    "path": "assets/video/secret/w25-05-q5.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "w25-05-q6.webp",
+    "path": "assets/video/secret/w25-05-q6.webp",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "source": "stage-map-w25.webp",
+    "path": "assets/maps/stage-map-w25.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "w25-castle-bgm.mp3",
+    "path": "assets/audio/w25-castle-bgm.mp3"
   }
 ]

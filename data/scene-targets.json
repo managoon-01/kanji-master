@@ -1,6 +1,6 @@
 {
   "coordinateSystem": "normalized top-left xywh; regions union; inclusive edges",
-  "status": "world24_step06_local",
+  "status": "world25_step06_local",
   "stages": [
     {
       "id": "w01-01",
@@ -19159,6 +19159,856 @@
         }
       ],
       "storyRuby": "かにが 元気[げんき]に なると、さるは かにに {{会い}}に 来[き]ました。頭[あたま]を 下[さ]げて、「かきを なげて ごめんね」と {{話し}}ました。さると かには なかなおりし、かきを 二人[ふたり]で {{分け}}ました。みんなは ほかの かきも 切[き]って、いっしょに {{食べ}}ました。"
+    },
+    {
+      "id": "w25-01",
+      "title": "石の門",
+      "image": "assets/scenes/w25-01.webp",
+      "walkVideo": "assets/video/secret/w25-01.mp4",
+      "targets": [
+        {
+          "wordId": "u77f3-石だん",
+          "word": "石だん",
+          "reading": "いしだん",
+          "grade": 1,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "「いしだん」を 漢字を 使って 書いた ことば。",
+          "clueRuby": "「いしだん」を 漢字[かんじ]を 使[つか]って 書[か]いた ことば。",
+          "choices": [
+            "石だん",
+            "せきだん",
+            "いしだな"
+          ],
+          "walk": {
+            "time": 1.1,
+            "format": "kana",
+            "prompt": "「石だん」の 読み方は？",
+            "options": [
+              "せきだん",
+              "いしだん",
+              "いしだな"
+            ],
+            "answer": "いしだん",
+            "poster": "assets/video/secret/w25-01-q1.webp"
+          }
+        },
+        {
+          "wordId": "u4e0a-上",
+          "word": "上",
+          "reading": "うえ",
+          "grade": 1,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "石だんを のぼって「うえ」へ。どの 漢字？",
+          "clueRuby": "石[いし]だんを のぼって「うえ」へ。どの 漢字[かんじ]？",
+          "choices": [
+            "下",
+            "中",
+            "上"
+          ],
+          "walk": {
+            "time": 2.0,
+            "format": "choice",
+            "prompt": "石[いし]だんを のぼって「うえ」へ。どの 漢字[かんじ]？",
+            "options": [
+              "下",
+              "中",
+              "上"
+            ],
+            "answer": "上",
+            "poster": "assets/video/secret/w25-01-q2.webp"
+          }
+        },
+        {
+          "wordId": "u9580-門",
+          "word": "門",
+          "reading": "もん",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "お城の 入り口に ある「もん」。どの 漢字？",
+          "clueRuby": "お城[しろ]の 入[い]り口[ぐち]に ある「もん」。どの 漢字[かんじ]？",
+          "choices": [
+            "門",
+            "問",
+            "間"
+          ],
+          "walk": {
+            "time": 3.1,
+            "format": "choice",
+            "prompt": "お城[しろ]の 入[い]り口[ぐち]に ある「もん」。どの 漢字[かんじ]？",
+            "options": [
+              "門",
+              "問",
+              "間"
+            ],
+            "answer": "門",
+            "poster": "assets/video/secret/w25-01-q3.webp"
+          }
+        },
+        {
+          "wordId": "u958b-開く",
+          "word": "開く",
+          "reading": "あく",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "門が「あく」。どの 書き方？",
+          "clueRuby": "門[もん]が「あく」。どの 書[か]き方[かた]？",
+          "choices": [
+            "書く",
+            "開く",
+            "引く"
+          ],
+          "walk": {
+            "time": 4.45,
+            "format": "choice",
+            "prompt": "門[もん]が「あく」。どの 書[か]き方[かた]？",
+            "options": [
+              "書く",
+              "開く",
+              "引く"
+            ],
+            "answer": "開く",
+            "poster": "assets/video/secret/w25-01-q4.webp"
+          }
+        },
+        {
+          "wordId": "u5165-入る",
+          "word": "入る",
+          "reading": "はいる",
+          "grade": 1,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "門を くぐって 中へ「はいる」。どの 書き方？",
+          "clueRuby": "門[もん]を くぐって 中[なか]へ「はいる」。どの 書[か]き方[かた]？",
+          "choices": [
+            "出る",
+            "上る",
+            "入る"
+          ],
+          "walk": {
+            "time": 7.25,
+            "format": "choice",
+            "prompt": "門[もん]を くぐって 中[なか]へ「はいる」。どの 書[か]き方[かた]？",
+            "options": [
+              "出る",
+              "上る",
+              "入る"
+            ],
+            "answer": "入る",
+            "poster": "assets/video/secret/w25-01-q5.webp"
+          }
+        },
+        {
+          "wordId": "u53e3-入り口",
+          "word": "入り口",
+          "reading": "いりぐち",
+          "grade": 1,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "「いりぐち」を 漢字を 使って 書いた ことば。",
+          "clueRuby": "「いりぐち」を 漢字[かんじ]を 使[つか]って 書[か]いた ことば。",
+          "choices": [
+            "入り口",
+            "でぐち",
+            "いれくち"
+          ],
+          "walk": {
+            "time": 9.15,
+            "format": "kana",
+            "prompt": "「入り口」の 読み方は？",
+            "options": [
+              "いりぐち",
+              "でぐち",
+              "いれくち"
+            ],
+            "answer": "いりぐち",
+            "poster": "assets/video/secret/w25-01-q6.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w25-02",
+      "title": "ランプの回ろう",
+      "image": "assets/scenes/w25-02.webp",
+      "walkVideo": "assets/video/secret/w25-02.mp4",
+      "targets": [
+        {
+          "wordId": "u6b69-歩む",
+          "word": "歩む",
+          "reading": "あゆむ",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "中庭の 道を「あゆむ」。どの 書き方？",
+          "clueRuby": "中庭[なかにわ]の 道[みち]を「あゆむ」。どの 書[か]き方[かた]？",
+          "choices": [
+            "走る",
+            "進む",
+            "歩む"
+          ],
+          "walk": {
+            "time": 0.9,
+            "format": "choice",
+            "prompt": "中庭[なかにわ]の 道[みち]を「あゆむ」。どの 書[か]き方[かた]？",
+            "options": [
+              "走る",
+              "進む",
+              "歩む"
+            ],
+            "answer": "歩む",
+            "poster": "assets/video/secret/w25-02-q1.webp"
+          }
+        },
+        {
+          "wordId": "u591c-夜道",
+          "word": "夜道",
+          "reading": "よみち",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "「よみち」を 漢字を 使って 書いた ことば。",
+          "clueRuby": "「よみち」を 漢字[かんじ]を 使[つか]って 書[か]いた ことば。",
+          "choices": [
+            "夜道",
+            "やみち",
+            "よるみち"
+          ],
+          "walk": {
+            "time": 2.2,
+            "format": "kana",
+            "prompt": "「夜道」の 読み方は？",
+            "options": [
+              "やみち",
+              "よみち",
+              "よるみち"
+            ],
+            "answer": "よみち",
+            "poster": "assets/video/secret/w25-02-q2.webp"
+          }
+        },
+        {
+          "wordId": "u660e-明るくなった",
+          "word": "明るくなった",
+          "reading": "あかるくなった",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "ランプが ついた。回ろうは どうなった？",
+          "clueRuby": "ランプが ついた。回[かい]ろうは どうなった？",
+          "choices": [
+            "明るくなった",
+            "重くなった",
+            "広くなった"
+          ],
+          "walk": {
+            "time": 4.35,
+            "format": "choice",
+            "prompt": "ランプが ついた。回[かい]ろうは どうなった？",
+            "options": [
+              "明るくなった",
+              "重くなった",
+              "広くなった"
+            ],
+            "answer": "明るくなった",
+            "poster": "assets/video/secret/w25-02-q3.webp"
+          }
+        },
+        {
+          "wordId": "u5149-光る",
+          "word": "光る",
+          "reading": "ひかる",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "「ひかる」を 漢字を 使って 書いた ことば。",
+          "clueRuby": "「ひかる」を 漢字[かんじ]を 使[つか]って 書[か]いた ことば。",
+          "choices": [
+            "光る",
+            "てる",
+            "こうる"
+          ],
+          "walk": {
+            "time": 5.5,
+            "format": "kana",
+            "prompt": "「光る」の 読み方は？",
+            "options": [
+              "てる",
+              "こうる",
+              "ひかる"
+            ],
+            "answer": "ひかる",
+            "poster": "assets/video/secret/w25-02-q4.webp"
+          }
+        },
+        {
+          "wordId": "u9577-長い",
+          "word": "長い",
+          "reading": "ながい",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "回ろうは 奥まで つづいています。「ながい」は どれ？",
+          "clueRuby": "回[かい]ろうは 奥[おく]まで つづいています。「ながい」は どれ？",
+          "choices": [
+            "長い",
+            "短い",
+            "近い"
+          ],
+          "walk": {
+            "time": 6.55,
+            "format": "choice",
+            "prompt": "回[かい]ろうは 奥[おく]まで つづいています。「ながい」は どれ？",
+            "options": [
+              "長い",
+              "短い",
+              "近い"
+            ],
+            "answer": "長い",
+            "poster": "assets/video/secret/w25-02-q5.webp"
+          }
+        },
+        {
+          "wordId": "u901a-通る",
+          "word": "通る",
+          "reading": "とおる",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "アーチの 下を「とおる」。どの 書き方？",
+          "clueRuby": "アーチの 下[した]を「とおる」。どの 書[か]き方[かた]？",
+          "choices": [
+            "走る",
+            "通る",
+            "止まる"
+          ],
+          "walk": {
+            "time": 7.55,
+            "format": "choice",
+            "prompt": "アーチの 下[した]を「とおる」。どの 書[か]き方[かた]？",
+            "options": [
+              "走る",
+              "通る",
+              "止まる"
+            ],
+            "answer": "通る",
+            "poster": "assets/video/secret/w25-02-q6.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w25-03",
+      "title": "城の中庭",
+      "image": "assets/scenes/w25-03.webp",
+      "walkVideo": "assets/video/secret/w25-03.mp4",
+      "targets": [
+        {
+          "wordId": "u5916-外",
+          "word": "外",
+          "reading": "そと",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "回ろうを 出て 建物の「そと」へ。どの 漢字？",
+          "clueRuby": "回[かい]ろうを 出[で]て 建物[たてもの]の「そと」へ。どの 漢字[かんじ]？",
+          "choices": [
+            "内",
+            "外",
+            "門"
+          ],
+          "walk": {
+            "time": 0.95,
+            "format": "choice",
+            "prompt": "回[かい]ろうを 出[で]て 建物[たてもの]の「そと」へ。どの 漢字[かんじ]？",
+            "options": [
+              "内",
+              "外",
+              "門"
+            ],
+            "answer": "外",
+            "poster": "assets/video/secret/w25-03-q1.webp"
+          }
+        },
+        {
+          "wordId": "u6708-月",
+          "word": "月",
+          "reading": "つき",
+          "grade": 1,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "「つき」を 漢字を 使って 書いた ことば。",
+          "clueRuby": "「つき」を 漢字[かんじ]を 使[つか]って 書[か]いた ことば。",
+          "choices": [
+            "月",
+            "ほし",
+            "そら"
+          ],
+          "walk": {
+            "time": 4.1,
+            "format": "kana",
+            "prompt": "空[そら]に 丸[まる]い「月」が 見[み]えます。「月」の 読み方は？",
+            "options": [
+              "ほし",
+              "そら",
+              "つき"
+            ],
+            "answer": "つき",
+            "poster": "assets/video/secret/w25-03-q2.webp"
+          }
+        },
+        {
+          "wordId": "u82b1-花",
+          "word": "花",
+          "reading": "はな",
+          "grade": 1,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "花だんに「はな」が さいています。どの 漢字？",
+          "clueRuby": "花[か]だんに「はな」が さいています。どの 漢字[かんじ]？",
+          "choices": [
+            "花",
+            "草",
+            "葉"
+          ],
+          "walk": {
+            "time": 5.08,
+            "format": "choice",
+            "prompt": "花[か]だんに「はな」が さいています。どの 漢字[かんじ]？",
+            "options": [
+              "花",
+              "草",
+              "葉"
+            ],
+            "answer": "花",
+            "poster": "assets/video/secret/w25-03-q3.webp"
+          }
+        },
+        {
+          "wordId": "u661f-星",
+          "word": "星",
+          "reading": "ほし",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "「ほし」を 漢字を 使って 書いた ことば。",
+          "clueRuby": "「ほし」を 漢字[かんじ]を 使[つか]って 書[か]いた ことば。",
+          "choices": [
+            "星",
+            "ひかり",
+            "よぞら"
+          ],
+          "walk": {
+            "time": 6.03,
+            "format": "kana",
+            "prompt": "夜空[よぞら]に 光[ひか]る「星」。読み方は？",
+            "options": [
+              "ほし",
+              "ひかり",
+              "よぞら"
+            ],
+            "answer": "ほし",
+            "poster": "assets/video/secret/w25-03-q4.webp"
+          }
+        },
+        {
+          "wordId": "u5ead-庭",
+          "word": "庭",
+          "reading": "にわ",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "花だんの ある「にわ」。どの 漢字？",
+          "clueRuby": "花[か]だんの ある「にわ」。どの 漢字[かんじ]？",
+          "choices": [
+            "家",
+            "林",
+            "庭"
+          ],
+          "walk": {
+            "time": 6.94,
+            "format": "choice",
+            "prompt": "花[か]だんの ある「にわ」。どの 漢字[かんじ]？",
+            "options": [
+              "家",
+              "林",
+              "庭"
+            ],
+            "answer": "庭",
+            "poster": "assets/video/secret/w25-03-q5.webp"
+          }
+        },
+        {
+          "wordId": "u8fd1-近く",
+          "word": "近く",
+          "reading": "ちかく",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "歩くと、書この 入り口が「ちかく」なりました。どの 書き方？",
+          "clueRuby": "歩[ある]くと、書[しょ]この 入[い]り口[ぐち]が「ちかく」なりました。どの 書[か]き方[かた]？",
+          "choices": [
+            "遠く",
+            "近く",
+            "広く"
+          ],
+          "walk": {
+            "time": 7.8,
+            "format": "choice",
+            "prompt": "歩[ある]くと、書[しょ]この 入[い]り口[ぐち]が「ちかく」なりました。どの 書[か]き方[かた]？",
+            "options": [
+              "遠く",
+              "近く",
+              "広く"
+            ],
+            "answer": "近く",
+            "poster": "assets/video/secret/w25-03-q6.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w25-04",
+      "title": "古い書庫",
+      "image": "assets/scenes/w25-04.webp",
+      "walkVideo": "assets/video/secret/w25-04.mp4",
+      "targets": [
+        {
+          "wordId": "u53e4-古い",
+          "word": "古い",
+          "reading": "ふるい",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "昔から ある「ふるい」書こ。どの 書き方？",
+          "clueRuby": "昔[むかし]から ある「ふるい」書[しょ]こ。どの 書[か]き方[かた]？",
+          "choices": [
+            "古い",
+            "新しい",
+            "高い"
+          ],
+          "walk": {
+            "time": 0.95,
+            "format": "choice",
+            "prompt": "昔[むかし]から ある「ふるい」書[しょ]こ。どの 書[か]き方[かた]？",
+            "options": [
+              "古い",
+              "新しい",
+              "高い"
+            ],
+            "answer": "古い",
+            "poster": "assets/video/secret/w25-04-q1.webp"
+          }
+        },
+        {
+          "wordId": "u66f8-書物",
+          "word": "書物",
+          "reading": "しょもつ",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "「しょもつ」を 漢字を 使って 書いた ことば。",
+          "clueRuby": "「しょもつ」を 漢字[かんじ]を 使[つか]って 書[か]いた ことば。",
+          "choices": [
+            "書物",
+            "かきもの",
+            "しょぶつ"
+          ],
+          "walk": {
+            "time": 1.95,
+            "format": "kana",
+            "prompt": "「書物」の 読み方は？",
+            "options": [
+              "かきもの",
+              "しょぶつ",
+              "しょもつ"
+            ],
+            "answer": "しょもつ",
+            "poster": "assets/video/secret/w25-04-q2.webp"
+          }
+        },
+        {
+          "wordId": "u672c-本",
+          "word": "本",
+          "reading": "ほん",
+          "grade": 1,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "台の 上に 開いている「ほん」。どの 漢字？",
+          "clueRuby": "台[だい]の 上[うえ]に 開[ひら]いている「ほん」。どの 漢字[かんじ]？",
+          "choices": [
+            "木",
+            "本",
+            "文"
+          ],
+          "walk": {
+            "time": 3.25,
+            "format": "choice",
+            "prompt": "台[だい]の 上[うえ]に 開[ひら]いている「ほん」。どの 漢字[かんじ]？",
+            "options": [
+              "木",
+              "本",
+              "文"
+            ],
+            "answer": "本",
+            "poster": "assets/video/secret/w25-04-q3.webp"
+          }
+        },
+        {
+          "wordId": "u795e-神話",
+          "word": "神話",
+          "reading": "しんわ",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "「しんわ」を 漢字を 使って 書いた ことば。",
+          "clueRuby": "「しんわ」を 漢字[かんじ]を 使[つか]って 書[か]いた ことば。",
+          "choices": [
+            "神話",
+            "じんわ",
+            "かみわ"
+          ],
+          "walk": {
+            "time": 4.25,
+            "format": "kana",
+            "prompt": "神[かみ]さまについての 昔[むかし]からの お話[はなし]「神話」。読み方は？",
+            "options": [
+              "しんわ",
+              "じんわ",
+              "かみわ"
+            ],
+            "answer": "しんわ",
+            "poster": "assets/video/secret/w25-04-q4.webp"
+          }
+        },
+        {
+          "wordId": "u7a76-研究",
+          "word": "研究",
+          "reading": "けんきゅう",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "分からない ことを くわしく 調べることを、何という？",
+          "clueRuby": "分[わ]からない ことを くわしく 調[しら]べることを、何[なん]という？",
+          "choices": [
+            "見学",
+            "発表",
+            "研究"
+          ],
+          "walk": {
+            "time": 5.35,
+            "format": "choice",
+            "prompt": "分[わ]からない ことを くわしく 調[しら]べることを、何[なん]という？",
+            "options": [
+              "見学",
+              "発表",
+              "研究"
+            ],
+            "answer": "研究",
+            "poster": "assets/video/secret/w25-04-q5.webp"
+          }
+        },
+        {
+          "wordId": "u8aad-読む",
+          "word": "読む",
+          "reading": "よむ",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "本を「よむ」。どの 書き方？",
+          "clueRuby": "本[ほん]を「よむ」。どの 書[か]き方[かた]？",
+          "choices": [
+            "飲む",
+            "読む",
+            "休む"
+          ],
+          "walk": {
+            "time": 6.65,
+            "format": "choice",
+            "prompt": "本[ほん]を「よむ」。どの 書[か]き方[かた]？",
+            "options": [
+              "飲む",
+              "読む",
+              "休む"
+            ],
+            "answer": "読む",
+            "poster": "assets/video/secret/w25-04-q6.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w25-05",
+      "title": "見晴らし台",
+      "image": "assets/scenes/w25-05.webp",
+      "walkVideo": "assets/video/secret/w25-05.mp4",
+      "targets": [
+        {
+          "wordId": "u9ad8-高い",
+          "word": "高い",
+          "reading": "たかい",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "階だんを のぼって「たかい」ところへ。どの 書き方？",
+          "clueRuby": "階[かい]だんを のぼって「たかい」ところへ。どの 書[か]き方[かた]？",
+          "choices": [
+            "高い",
+            "低い",
+            "広い"
+          ],
+          "walk": {
+            "time": 0.9,
+            "format": "choice",
+            "prompt": "階[かい]だんを のぼって「たかい」ところへ。どの 書[か]き方[かた]？",
+            "options": [
+              "高い",
+              "低い",
+              "広い"
+            ],
+            "answer": "高い",
+            "poster": "assets/video/secret/w25-05-q1.webp"
+          }
+        },
+        {
+          "wordId": "u524d-前",
+          "word": "前",
+          "reading": "まえ",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "階だんの ほうへ、まっすぐ「まえ」に 進みます。どの 漢字？",
+          "clueRuby": "階[かい]だんの ほうへ、まっすぐ「まえ」に 進[すす]みます。どの 漢字[かんじ]？",
+          "choices": [
+            "上",
+            "後",
+            "前"
+          ],
+          "walk": {
+            "time": 2.2,
+            "format": "choice",
+            "prompt": "階[かい]だんの ほうへ、まっすぐ「まえ」に 進[すす]みます。どの 漢字[かんじ]？",
+            "options": [
+              "上",
+              "後",
+              "前"
+            ],
+            "answer": "前",
+            "poster": "assets/video/secret/w25-05-q2.webp"
+          }
+        },
+        {
+          "wordId": "u7a7a-夜空",
+          "word": "夜空",
+          "reading": "よぞら",
+          "grade": 1,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "「よぞら」を 漢字を 使って 書いた ことば。",
+          "clueRuby": "「よぞら」を 漢字[かんじ]を 使[つか]って 書[か]いた ことば。",
+          "choices": [
+            "夜空",
+            "よそら",
+            "よるぞら"
+          ],
+          "walk": {
+            "time": 4.3,
+            "format": "kana",
+            "prompt": "見晴[みは]らし台[だい]から 見上[みあ]げた「夜空」。読み方は？",
+            "options": [
+              "よそら",
+              "よぞら",
+              "よるぞら"
+            ],
+            "answer": "よぞら",
+            "poster": "assets/video/secret/w25-05-q3.webp"
+          }
+        },
+        {
+          "wordId": "u9060-遠く",
+          "word": "遠く",
+          "reading": "とおく",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "浮かぶ 島が「とおく」まで 見えます。どの 書き方？",
+          "clueRuby": "浮[う]かぶ 島[しま]が「とおく」まで 見[み]えます。どの 書[か]き方[かた]？",
+          "choices": [
+            "近く",
+            "高く",
+            "遠く"
+          ],
+          "walk": {
+            "time": 5.25,
+            "format": "choice",
+            "prompt": "浮[う]かぶ 島[しま]が「とおく」まで 見[み]えます。どの 書[か]き方[かた]？",
+            "options": [
+              "近く",
+              "高く",
+              "遠く"
+            ],
+            "answer": "遠く",
+            "poster": "assets/video/secret/w25-05-q4.webp"
+          }
+        },
+        {
+          "wordId": "u6a4b-橋",
+          "word": "橋",
+          "reading": "はし",
+          "grade": 3,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "「はし」を 漢字を 使って 書いた ことば。",
+          "clueRuby": "「はし」を 漢字[かんじ]を 使[つか]って 書[か]いた ことば。",
+          "choices": [
+            "橋",
+            "みち",
+            "さか"
+          ],
+          "walk": {
+            "time": 6.35,
+            "format": "kana",
+            "prompt": "島[しま]と 島[しま]を つなぐ「橋」。読み方は？",
+            "options": [
+              "はし",
+              "みち",
+              "さか"
+            ],
+            "answer": "はし",
+            "poster": "assets/video/secret/w25-05-q5.webp"
+          }
+        },
+        {
+          "wordId": "u5e83-広い",
+          "word": "広い",
+          "reading": "ひろい",
+          "grade": 2,
+          "mode": "meaning",
+          "reviewStatus": "approved_preview",
+          "clue": "見晴らし台から「ひろい」空を 見わたします。どの 書き方？",
+          "clueRuby": "見晴[みは]らし台[だい]から「ひろい」空[そら]を 見[み]わたします。どの 書[か]き方[かた]？",
+          "choices": [
+            "高い",
+            "広い",
+            "長い"
+          ],
+          "walk": {
+            "time": 7.65,
+            "format": "choice",
+            "prompt": "見晴[みは]らし台[だい]から「ひろい」空[そら]を 見[み]わたします。どの 書[か]き方[かた]？",
+            "options": [
+              "高い",
+              "広い",
+              "長い"
+            ],
+            "answer": "広い",
+            "poster": "assets/video/secret/w25-05-q6.webp"
+          }
+        }
+      ]
     }
   ]
 }
