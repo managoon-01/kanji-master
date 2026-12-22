@@ -1,0 +1,104 @@
+.world26{color-scheme:dark;color:#fbf8ec;background:#072e48;font:18px/1.5 "BIZ UDPGothic","Yu Gothic UI",Meiryo,sans-serif}
+.world26 *{box-sizing:border-box}
+.world26 [hidden]{display:none!important}
+.world26{width:min(100%,1350px);min-height:max(570px,100dvh);display:grid;grid-template-rows:auto minmax(260px,1fr) minmax(188px,33dvh);isolation:isolate;position:relative;background:#064768 var(--sea-scene) center/cover no-repeat}
+.world26 .sea-header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:10px max(12px,2vw);background:#082d46d9}
+.world26 .sea-header h1{margin:0;font-size:clamp(19px,3vw,27px)}
+.world26 .tools{display:flex;gap:7px;flex-wrap:wrap}
+.world26 button{font:inherit;font-weight:700;cursor:pointer;min-height:43px;border:1px solid #9fd6df;border-radius:9px;background:#14536b;color:#fff9e7;padding:6px 12px}
+.world26 button:hover:not(:disabled){background:#20738d}
+.world26 button:disabled{cursor:default;opacity:.58}
+.world26 button:focus-visible,.world26 [tabindex]:focus-visible{outline:3px solid #ffe982;outline-offset:4px}
+.world26 #pool{grid-area:2/1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;justify-items:center;gap:5px;padding:15px min(6vw,90px)}
+.world26 .bubble{--drift:9px;--delay:0s;display:grid;place-items:center;aspect-ratio:1;width:min(19vw,144px);padding:0;border-radius:50%;border:2px solid #c2fbff;color:#062c42;background:radial-gradient(circle at 31% 25%,#fff 0%,#fffcef 9%,#cafbff 48%,#59c7e7 83%,#118aa9 100%);box-shadow:inset -4px -7px 14px #0577a06b,0 4px 14px #033c5d91;font-size:clamp(34px,7vw,74px);line-height:1;animation:w26-float 4.3s ease-in-out var(--delay) infinite alternate;touch-action:manipulation}
+.world26 .bubble:nth-child(even){--drift:-10px;--delay:-1.6s}
+.world26 .bubble:nth-child(3){--delay:-2.2s}
+.world26 .bubble,.world26 .bubble:hover:not(:disabled){
+ position:relative;
+ border:1.6px solid #e7feffd8;
+ background:radial-gradient(ellipse at 30% 21%,#ffffffed 0%,#ffffff78 10%,#d6fdff19 24%,transparent 42%),
+ radial-gradient(ellipse at 73% 79%,#e2faff88 0%,#9efaff23 15%,transparent 32%),
+ radial-gradient(circle at 45% 46%,#e3ffff10 39%,#87eaff29 72%,#a5f6ffab 88%,#d1ffffe8 96%,#54a1d5bd 100%);
+ box-shadow:inset 2px 3px 9px #ffffff6e,inset -3px -4px 10px #04388373,0 4px 15px #083a5d68;
+ text-shadow:0 0 6px #e5fdff,0 0 11px #f6ffff,-1px 0 #efffff,1px 0 #efffff,0 1px #efffff;
+}
+.world26 .bubble::after{content:"";position:absolute;pointer-events:none;inset:8%;border-radius:50%;border-top:3px solid #fff9;border-right:1px solid #e5fcff44;transform:rotate(-26deg)}
+.world26 .bubble.selected{opacity:1;outline:4px solid #ffdf80;outline-offset:2px}
+.world26 #pool.parts{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:3px}
+.world26 #pool.parts .bubble{width:min(14vh,15vw,112px);font-size:clamp(26px,5vw,52px);min-width:54px}
+@media (max-width:600px){
+.world26 #pool.parts .bubble{width:min(24vw,95px)}
+}
+.world26 .bubble.pop{animation:w26-pop .21s ease-out forwards;opacity:1}
+@keyframes w26-float{from{translate:calc(var(--drift)*-1) 9px}to{translate:var(--drift) -15px}}
+@keyframes w26-pop{35%{scale:1.14;opacity:1}to{scale:.36;opacity:0}}
+.world26.still .bubble:not(.pop){animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){
+.world26 .bubble:not(.pop){animation:none}
+.world26 .bubble.pop{animation-duration:.01s}
+}
+.world26 #question-panel{grid-area:3/1;padding:12px max(16px,5vw);background:#082940ee;border-top:2px solid #97dce6;text-align:center}
+.world26 #stage-label,.world26 #progress{font-size:.83rem;color:#bcdfef;margin:0 0 3px}
+.world26 #prompt{font-size:clamp(23px,3.8vw,39px);line-height:1.42;margin:2px 0 8px}
+.world26 rt{color:#ffe27a;font-weight:700;text-shadow:0 1px 2px #071b27}
+.world26 #feedback{min-height:1.5em;margin:6px 0;color:#ffdb9e}
+.world26 #feedback[data-correct="true"]{color:#c9ffe1}
+.world26 #prompt .hint{display:block;font-size:.65em;margin-top:4px;font-weight:600}
+.world26 #assembled{grid-area:2/1;place-self:center;z-index:1;pointer-events:none;display:grid;justify-items:center;gap:8px;text-align:center;padding:12px 30px 16px;border:1px solid #b3eef2;border-radius:20px;background:#072b45ef;box-shadow:0 5px 28px #0020397a}
+.world26 #assembled-glyph{font-size:clamp(78px,18vw,148px);line-height:1.1;color:#fff5ce;font-weight:700}
+.world26 #assembled-word{font-size:clamp(17px,3.8vw,26px);color:#e2f8ff}
+.world26 #pool.solved .bubble:not(.pop){opacity:.16;animation-play-state:paused}
+.world26 #slots{display:flex;justify-content:center;gap:8px}
+.world26 #slots > span{min-width:54px;background:#11475c;border:1px dashed #b5e5e8;border-radius:7px;padding:4px 8px;font-size:clamp(18px,2.4vw,24px)}
+.world26 #slots > span[data-active="true"]{border:2px solid #ffe27a}
+.world26 #sheet{grid-row:2/4;align-self:center;justify-self:center;background:#082b44f2;border:1px solid #a7d8e3;border-radius:17px;width:min(calc(100% - 28px),630px);padding:clamp(15px,4vw,32px);text-align:center}
+.world26 #sheet h2{font-size:clamp(23px,4vw,36px);margin:0 0 10px}
+.world26 #sheet p{margin:8px 0 13px}
+.world26 #stages{display:grid;gap:7px;margin-block:12px}
+.world26 #award{width:min(190px,40vw);max-height:175px;object-fit:contain}
+.world26 .primary{background:#ffe18b;color:#143244;border-color:#ffe18b}
+.world26 .primary:hover:not(:disabled){background:#fff0b7}
+@media (max-width:600px){
+.world26{grid-template-rows:auto minmax(260px,1fr) minmax(210px,33dvh)}
+.world26 #pool{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:4px}
+.world26 .bubble{width:min(27vw,112px)}
+.world26 #question-panel{padding:10px 12px}
+}
+.world26 #stage-map{grid-area:2/1/4/2;position:relative;isolation:isolate;aspect-ratio:1672/941;width:100%;background:#103e62}
+.world26 #map-art{display:block;width:100%;height:100%;object-fit:contain}
+.world26 #stages{position:absolute;inset:0;display:block;margin:0}
+.world26 .map-bubble,.world26 .map-bubble:hover:not(:disabled){
+ position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);
+ width:clamp(87px,10.25cqw,133px);aspect-ratio:1;padding:7px;display:flex;
+ flex-direction:column;justify-content:center;align-items:center;gap:1px;border-radius:50%;
+ border:1.5px solid #bdeeffd9;color:#fff;
+ background:radial-gradient(ellipse at 31% 19%,#ffffffce 0%,#d7fbff20 15%,transparent 33%),
+ radial-gradient(circle at 46% 44%,#0a416a98 26%,#0c476f48 60%,#6ee1f277 79%,#e7fbfff2 94%,#58aece 100%);
+ box-shadow:inset 2px 3px 9px #ecfdff7a,inset -3px -5px 9px #1c659485,0 4px 12px #06243892;
+ text-shadow:0 1px 4px #061b32,0 0 2px #031629;
+}
+.world26 #stage-map{container-type:inline-size}
+.world26 .map-bubble::before{content:"";position:absolute;pointer-events:none;inset:7%;border-radius:50%;border-top:2px solid #fff8;transform:rotate(-24deg)}
+.world26 .map-bubble:hover:not(:disabled),.world26 .map-bubble:focus-visible{border-color:#fff3a0;box-shadow:0 0 18px #a4f5ffc4,inset 0 0 9px #fff9}
+.world26 .map-bubble:disabled{opacity:.82}
+.world26 .map-bubble[data-ready="true"]{border-color:#fff0a0;box-shadow:0 0 16px #b6faff9a,inset 0 0 7px #ffffff8a}
+.world26 .map-bubble-special{border-color:#ead8ff}
+.world26 .map-number{font-size:clamp(22px,3.1cqw,39px);line-height:1}
+.world26 .map-name{font-size:clamp(10px,1.42cqw,17px);line-height:1.18;white-space:nowrap;text-align:center}
+.world26 .map-status{font-size:clamp(9px,1.15cqw,13px);line-height:1.15;color:#fcf5bc}
+.world26.map-open{min-height:0;grid-template-rows:auto auto}
+.world26.map-open #stage-map{grid-row:2}
+@media (max-width:680px){
+.world26 #stage-map{aspect-ratio:auto;padding-bottom:8px}
+.world26 #map-art{height:auto}
+.world26 #stages{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));justify-items:center;gap:10px 5px;padding:8px}
+.world26 .map-bubble,.world26 .map-bubble:hover:not(:disabled){position:relative;left:auto;top:auto;transform:none;width:min(27vw,104px)}
+.world26 .map-name{font-size:11px}
+}
+body.world26-view #app{width:100%;max-width:none;margin:0;padding:0}
+.world26{margin:0 auto;max-width:1350px;align-items:stretch}
+.world26 .sea-header{position:static;z-index:auto;width:auto}
+.world26 .sea-header h1{border:0;padding:0;color:#fff;background:transparent}
+.world26 #feedback{font-weight:650}
+.world26 .tools button{min-height:44px}
+.world26 #map-art{margin:0;border:0;border-radius:0}
