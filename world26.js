@@ -794,8 +794,10 @@ return function(root){
 <button id="sound" aria-pressed="true">音 ON</button><button id="motion" aria-pressed="false">泡を止める</button><button id="map" hidden>ステージマップ</button>
 </div></div>
 <section id="stage-map" aria-label="海底王国のステージマップ">
+<div class="sea-map-frame">
 <img id="map-art" width="1672" height="941" alt="海藻と魚が広がる海の奥に、金色の屋根の王宮が見える" src="assets/maps/stage-map-w26.webp">
 <nav id="stages" aria-label="ステージを選ぶ"></nav>
+</div>
 </section>
 <div id="pool" aria-label="漢字の泡" hidden></div>
 <div id="assembled" role="status" aria-live="polite" aria-atomic="true" hidden>
@@ -814,7 +816,7 @@ return function(root){
 <img id="award" hidden src="assets/globes/w26.png" alt="海底王国のスノードーム">
 <button id="next" class="primary" hidden></button>
 </section>
-<audio id="music" preload="none" loop src="assets/audio/w26-sea-bgm.mp3"></audio>`;
+<audio id="music" preload="none" loop src="assets/audio/w26-sea-bgm.mp3?v=338c31f8d833"></audio>`;
 const $=id=>root.querySelector("#"+id);
 const music=$('music');
 let sound=cfg().sound;
