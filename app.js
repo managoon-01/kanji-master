@@ -408,19 +408,297 @@ function settings(onClose=backHome,inLearning=false,reviewOnly=false){
 
 
 const groups=[['花と木',4,'🌷🌻🌼🌸🌹🪻🌱🌿🍀🌳','チューリップ,ひまわり,白い花,桜,バラ,ラベンダー,芽,ハーブ,クローバー,木'],['どうぶつ',6,'','うさぎ,りす,ことり,ねこ,いぬ,ひつじ,くま,きつね,かめ,はりねずみ'],['庭の道具',5,'','ベンチ,じょうろ,植木鉢,鳥の家,風車,ランタン,小さな橋,噴水,柵,石の道'],['おやつ',3,'','りんご,いちご,ぶどう,みかん,さくらんぼ,ケーキ,クッキー,プリン,ドーナツ,アイス'],['空と海',8,'','星,月,太陽,雲,虹,貝がら,魚,イルカ,帆船,灯台'],['学校の宝物',5,'','本,絵本,色鉛筆,折り紙,ノート,筆箱,地球儀,時計,絵の具,ランドセル']];
-const icons=[['🌷','🌻','🌼','🌸','🌹','🪻','🌱','🌿','🍀','🌳'],['🐇','🐿️','🐦','🐈','🐕','🐑','🐻','🦊','🐢','🦔'],['🪑','🚿','🪴','🏠','🎡','🏮','🌉','⛲','🧱','🪨'],['🍎','🍓','🍇','🍊','🍒','🍰','🍪','🍮','🍩','🍦'],['⭐','🌙','☀️','☁️','🌈','🐚','🐟','🐬','⛵','🗼'],['📕','📖','🖍️','🦢','📓','✏️','🌍','🕰️','🎨','🎒']];
-const items=groups.flatMap((g,i)=>g[3].split(',').map((name,j)=>({id:`${i}-${j}`,name,group:g[0],price:g[1]+Math.floor(j/3)*2,icon:icons[i][j]})));
+const treasurePrices = [
+ [5,5,5,7,8,7,9,9,10,14],
+ [7,7,7,10,10,10,13,13,13,16],
+ [6,6,7,9,10,10,12,15,11,12],
+ [4,4,4,6,6,6,8,9,9,11],
+ [9,10,10,12,14,13,15,16,16,20],
+ [6,7,6,8,8,9,13,12,12,15],
+ [20,23,25,24,48,20],
+ [12,14,16,17,20,26],
+ [26,30,34,38,44,120],
+ [4,5,5,6,6,9],
+ [10,11,12,13,14,18]
+];
+const treasureSeries = [
+ ...groups.map(([label,,,names])=>[label,names]),
+ ['宝石','ルビー,サファイア,エメラルド,アメジスト,ダイヤモンド,アクアマリン'],
+ ['星の砂','朝焼け,夕焼け,星空,月明かり,オーロラ,銀河'],
+ ['ミニスノードーム','花畑,森林,海,星空,月夜,お城'],
+ ['こんぺいとう','桜色,水色,若草色,すみれ色,たまご色,虹色'],
+ ['ぬいぐるみ','くま,うさぎ,ねこ,きつね,ペンギン,恐竜']
+].map(([label,names],series)=>({
+ label,
+ items:names.split(',').map((name,index)=>({
+  id:`${series}-${index}`,name,series,price:treasurePrices[series][index]
+ }))
+}));
+const items = treasureSeries.flatMap(series=>series.items);
+const treasureById = new Map(items.map(item=>[item.id,item]));
+const treasurePages = treasureSeries.flatMap((series,index)=>Array.from(
+ {length:Math.ceil(series.items.length/6)},(_,page)=>({series:index,page,items:series.items.slice(page*6,page*6+6)})
+));
+function treasureImage(item){
+ const picture=el('img',undefined,'treasure-picture');
+ picture.alt='';
+ picture.src='assets/treasures/'+item.id+'.webp?v=step07-r2';
+ picture.decoding='async';
+ picture.draggable=false;
+ return picture;
+}
+function treasureName(item){
+ return item.series>=7?item.name+'の'+treasureSeries[item.series].label:item.name;
+}
+function treasureDetails(item,fromShop){
+ const owned=state.owned.includes(item.id);
+ const dialog=el('dialog',undefined,'treasure-dialog');
+ const title=el('h2',treasureName(item));
+ title.id='treasure-detail-title';
+ dialog.setAttribute('aria-labelledby',title.id);
+ dialog.append(title,treasureImage(item));
+ if(fromShop){
+  const rank=1+[10,20,30,60].filter(price=>item.price>=price).length;
+  const cost=owned?'交換ずみ':`星 ${item.price} 個　（もっている星 ${balance()} 個）`;
+  dialog.append(el('p',cost),el('p','レア度 '+ '★'.repeat(rank)));
+  if(!owned){
+   if(balance()<item.price)dialog.append(el('p','星が あと '+(item.price-balance())+' 個 ひつようだよ。'));
+   else dialog.append(btn('交換する',()=>{
+    if(!purchase(item.id))return;
+    dialog.close();
+    playCue('item');
+    shop(treasureName(item)+' を手に入れたよ！');
+   },'primary'));
+  }
+ }
+ dialog.append(btn('とじる',()=>dialog.close()));
+ dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+ document.body.append(dialog);
+ dialog.showModal();
+}
 function page(title,sub){clear();app.append(operationLabel(btn('',worlds),'back','ホーム'),el('h1',title),el('p',sub))}
 function wallet(){return el('p',`つかえる星 ★ ${balance()}　／　集めた星 ★ ${total()}`,'wallet')}
-function itemCard(it){const c=el('article',undefined,'treasure');c.append(el('div',it.icon,'treasureicon'),el('strong',it.name));return c}
-function purchase(id){const it=items.find(x=>x.id===id);if(!it||state.owned.includes(id)||balance()<it.price)return false;state.spent+=it.price;state.owned.push(id);save();return true}
-function room(id,title,back,refresh){clear();document.body.classList.add('worldmap','rewardroom');const map=el('section',undefined,'worldcanvas roomcanvas room-'+id);const bg=el('img',undefined,'worldbackground');bg.src='assets/home/'+id+'.webp';bg.alt=title;map.append(bg);const hud=el('div',undefined,'maphud areahud');const w=el('div',undefined,'mapwallet');const star=el('img');star.src='assets/icons/star.png';star.alt='星';w.append(star,el('strong',String(balance())));hud.append(iconButton('もどる','back',back,'mapsettings'),el('h1',title,'areatitle'),w,iconButton('設定','settings',()=>settings(refresh),'mapsettings'));map.append(hud);const nav=el('nav',undefined,'mapnav');for(const [label,icon,fn] of [['ぼうけん','adventure',worlds],['自分の家','home',houseEntry],['ふく習','review',review],['学習記ろく','records',records]])nav.append(iconButton(label,icon,fn,'mapnavbutton'));nav.children[1].setAttribute('aria-current','page');app.append(map,nav);return map}
+function purchase(id){const it=treasureById.get(id);if(!it||state.owned.includes(id)||balance()<it.price)return false;state.spent+=it.price;state.owned.push(id);save();return true}
+function room(id,title,back,refresh){clear();document.body.classList.add('worldmap','rewardroom');const map=el('section',undefined,'worldcanvas roomcanvas room-'+id);const bg=el('img',undefined,'worldbackground');bg.src='assets/home/'+id+'.webp'+(id==='shop'?'?v=treasure07':id==='garden'?'?v=treasure-release':'');bg.alt=title;map.append(bg);const hud=el('div',undefined,'maphud areahud');const w=el('div',undefined,'mapwallet');const star=el('img');star.src='assets/icons/star.png';star.alt='星';w.append(star,el('strong',String(balance())));hud.append(iconButton('もどる','back',back,'mapsettings'),el('h1',title,'areatitle'),w,iconButton('設定','settings',()=>settings(refresh),'mapsettings'));map.append(hud);const nav=el('nav',undefined,'mapnav');for(const [label,icon,fn] of [['ぼうけん','adventure',worlds],['自分の家','home',houseEntry],['ふく習','review',review],['学習記ろく','records',records]])nav.append(iconButton(label,icon,fn,'mapnavbutton'));nav.children[1].setAttribute('aria-current','page');app.append(map,nav);return map}
 let shopPage=0, bookPage=0, selectedItem=null, gardenPage=0;
-function pager(map,index,max,change,label){const bar=el('div',undefined,'roompager');const prev=btn('◀',()=>change(index-1)),next=btn('▶',()=>change(index+1));prev.disabled=index===0;next.disabled=index>=max-1;bar.append(prev,el('strong',label),next);map.append(bar)}
-function shop(message=''){const map=room('shop','お店',houseEntry,shop);const slots=[];for(const [xs,ys,w] of [[[185,240],[165,209],52],[[327,386,445,504],[131,176,220,257],56],[[575,624],[165,209,253],43],[[700,775],[176,218,257],67]])for(const y of ys)for(const x of xs)slots.push({x,y,w});const count=slots.length;const max=Math.ceil(items.length/count);shopPage=Math.max(0,Math.min(shopPage,max-1));const grid=el('div',undefined,'shopdisplay');for(const [i,it] of items.slice(shopPage*count,shopPage*count+count).entries()){const owned=state.owned.includes(it.id);const c=btn('',()=>{if(purchase(it.id)){playCue('item');shop(it.name+'を手に入れたよ！')}},'shelfproduct');c.classList.toggle('owned',owned);const slot=slots[i];c.style.left=(slot.x/824*100)+'%';c.style.top=(slot.y/464*100)+'%';c.style.width=(slot.w/824*100)+'%';c.style.maxWidth=c.style.width;c.append(el('span',it.icon,'shelficon'),el('strong',it.name,'shelfname'),(owned?el('small','交換ずみ','shelfprice'):operationLabel(el('small',undefined,'shelfprice'),'star',String(it.price))));c.disabled=owned||balance()<it.price;c.setAttribute('aria-label',it.name+' '+(owned?'交換ずみ':it.price+'個の星で交換'));grid.append(c)}map.append(grid);const msg=el('p',message||'商品をタッチして交換しよう','roommessage');msg.setAttribute('role','status');map.append(msg);pager(map,shopPage,max,n=>{shopPage=n;shop()},`${shopPage+1} / ${max}`)}
-function collection(){const map=room('collection','たからもの図鑑',houseEntry,collection);const list=items.slice(bookPage*10,bookPage*10+10);for(let side=0;side<2;side++){const grid=el('div',undefined,'bookpage bookside'+side);for(const it of list.slice(side*5,side*5+5)){const c=state.owned.includes(it.id)?itemCard(it):el('article','？','treasure unknown');grid.append(c)}map.append(grid)}pager(map,bookPage,6,n=>{bookPage=n;collection()},`${groups[bookPage][0]}　${state.owned.length}/60`)}
-function place(slot,id){if(!Number.isInteger(slot)||slot<0||slot>=12||!state.owned.includes(id))return false;for(const k of Object.keys(state.garden))if(state.garden[k]===id)delete state.garden[k];state.garden[slot]=id;save();return true}
-function garden(){const map=room('garden','自分の庭',houseEntry,garden);const grid=el('div',undefined,'gardenplots');for(let i=0;i<12;i++){const it=items.find(x=>x.id===state.garden[i]);const b=btn(it?it.icon:'＋',()=>{if(selectedItem){if(place(i,selectedItem))playCue('garden');selectedItem=null}else if(it){delete state.garden[i];save();playCue('garden')}garden()},'plot');b.setAttribute('aria-label',`${i+1}番 ${it?it.name:'空き'}`);grid.append(b)}map.append(grid);const owned=items.filter(x=>state.owned.includes(x.id));const max=Math.max(1,Math.ceil(owned.length/5));gardenPage=Math.min(gardenPage,max-1);const shelf=el('div',undefined,'gardenshelf');for(const it of owned.slice(gardenPage*5,gardenPage*5+5)){const b=btn(it.icon+' '+it.name,()=>{selectedItem=selectedItem===it.id?null:it.id;garden()});b.setAttribute('aria-pressed',String(selectedItem===it.id));shelf.append(b)}if(!owned.length)shelf.append(btn('お店へ',shop));map.append(shelf,el('p',selectedItem?'置く場所を選んでね。':'たからものを選ぼう。置いたものはタップで片付け。','roommessage'));pager(map,gardenPage,max,n=>{gardenPage=n;garden()},`${gardenPage+1} / ${max}`)}
+function shop(message=''){
+ const map=room('shop','お店',houseEntry,shop);
+ const current=treasurePages[shopPage];
+ const tools=el('div',undefined,'treasure-shop-tools');
+ const select=el('select');
+ select.setAttribute('aria-label','宝物の種類');
+ for(const [index,group] of treasureSeries.entries()){
+  const option=el('option',group.label);
+  option.value=String(index);
+  select.append(option);
+ }
+ select.value=String(current.series);
+ select.onchange=()=>{
+  shopPage=treasurePages.findIndex(page=>page.series===Number(select.value));
+  shop();
+  app.querySelector('.treasure-shop-tools select')?.focus();
+ };
+ const prev=btn('〈',()=>{shopPage--;shop();app.querySelector('.shop-prev:not(:disabled)')?.focus()},'shop-edge shop-prev');
+ const next=btn('〉',()=>{shopPage++;shop();app.querySelector('.shop-next:not(:disabled)')?.focus()},'shop-edge shop-next');
+ prev.setAttribute('aria-label','前の商品ページ');
+ next.setAttribute('aria-label','次の商品ページ');
+ prev.disabled=shopPage===0;
+ next.disabled=shopPage===treasurePages.length-1;
+ tools.append(select);
+ map.append(tools,prev,next);
+ const shelf=el('div',undefined,'treasure-shelves');
+ for(const item of current.items){
+  const owned=state.owned.includes(item.id);
+  const product=btn('',()=>treasureDetails(item,true),'treasure-product');
+  product.classList.toggle('owned',owned);
+  product.disabled=owned;
+  product.append(treasureImage(item),el('strong',item.name),el('span',owned?'交換ずみ':'★ '+item.price));
+  shelf.append(product);
+ }
+ map.append(shelf);
+ if(typeof message==='string'&&message){
+  const status=el('p',message,'treasure-shop-status');
+  status.setAttribute('role','status');
+  map.append(status);
+ }
+}
+const bookPageSize=6;
+function collection(){
+ const map=room('collection','たからもの図鑑',houseEntry,collection);
+ const spreadSize=bookPageSize*2;
+ const spreadCount=Math.ceil(items.length/spreadSize);
+ for(const side of [0,1]){
+  const start=bookPage*spreadSize+side*bookPageSize;
+  const sheet=el('div',undefined,'treasure-sheet treasure-sheet-'+side);
+  for(const item of items.slice(start,start+bookPageSize)){
+   if(state.owned.includes(item.id)){
+    const entry=btn('',()=>treasureDetails(item,false),'treasure-entry');
+    entry.append(treasureImage(item),el('strong',treasureName(item)));
+    sheet.append(entry);
+   }else{
+    const unknown=el('span','？','treasure-entry treasure-unknown');
+    unknown.setAttribute('aria-label','まだ見つけていない宝物');
+    sheet.append(unknown);
+   }
+  }
+  map.append(sheet);
+ }
+ const prev=btn('〈',()=>{bookPage--;collection();app.querySelector('.treasure-prev:not(:disabled)')?.focus()},'treasure-edge treasure-prev');
+ const next=btn('〉',()=>{bookPage++;collection();app.querySelector('.treasure-next:not(:disabled)')?.focus()},'treasure-edge treasure-next');
+ prev.setAttribute('aria-label','前の見開き');
+ next.setAttribute('aria-label','次の見開き');
+ prev.disabled=bookPage===0;
+ next.disabled=bookPage>=spreadCount-1;
+ const found=items.filter(item=>state.owned.includes(item.id)).length;
+ const left=bookPage*2+1;
+ const last=Math.ceil(items.length/bookPageSize);
+ const pages=left===last?String(left):left+'–'+(left+1);
+ map.append(prev,next,el('p',`宝もの ${found} / ${items.length}　・　${pages} / ${last} ページ`,'treasure-book-count'));
+}
+
+const gardenZones=[
+ ['花だん','planter',3],
+ ['家のそばの木の台','bonsai',4],
+ ['どうぶつの広場','animals',3],
+ ['おやつのテーブル','table',4],
+ ['庭の道具置き場','tools',4],
+ ['切り株と石の台','display',4]
+];
+const gardenZoneOffsets=gardenZones.map((_,zone)=>gardenZones.slice(0,zone).reduce((sum,[,,count])=>sum+count,0));
+const gardenPageSize=gardenZones.reduce((sum,[,,count])=>sum+count,0);
+function zoneForTreasure(item){
+ if(item.series===0)return ['0-6','0-8','0-9'].includes(item.id)?0:1;
+ if(item.series===1)return 2;
+ if(item.series===3||item.series===9)return 3;
+ if(item.series===2)return 4;
+ return 5;
+}
+function gardenSlot(page,zone,index){
+ return page*gardenPageSize+gardenZoneOffsets[zone]+index;
+}
+function firstFreeGardenSlot(zone){
+ for(let page=0;;page++){
+  for(let index=0;index<gardenZones[zone][2];index++){
+   const slot=gardenSlot(page,zone,index);
+   if(!state.garden[slot])return slot;
+  }
+ }
+}
+function migrateGarden(){
+ if(state.gardenZonesV2)return;
+ const oldPlacements=Object.entries(state.garden);
+ state.garden={};
+ if(state.gardenZonesV1){
+  // Preserve the position of every item from the earlier three-slot layout.
+  const oldSlotsPerZone=3;
+  const oldPageSize=gardenZones.length*oldSlotsPerZone;
+  for(const [key,id] of oldPlacements){
+   const slot=Number(key);
+   if(!Number.isSafeInteger(slot)||slot<0||!treasureById.has(id))continue;
+   const zone=Math.floor((slot%oldPageSize)/oldSlotsPerZone);
+   state.garden[gardenSlot(Math.floor(slot/oldPageSize),zone,slot%oldSlotsPerZone)]=id;
+  }
+ }else{
+  for(const id of new Set(oldPlacements.map(([,id])=>id))){
+   const item=treasureById.get(id);
+   if(item)state.garden[firstFreeGardenSlot(zoneForTreasure(item))]=id;
+  }
+ }
+ state.gardenZonesV2=true;
+}
+function place(slot,id){
+ const item=treasureById.get(id);
+ if(!item||!state.owned.includes(id)||!Number.isSafeInteger(slot)||slot<0)return false;
+ const zone=zoneForTreasure(item);
+ const relativeSlot=slot%gardenPageSize-gardenZoneOffsets[zone];
+ if(relativeSlot<0||relativeSlot>=gardenZones[zone][2])return false;
+ if(state.garden[slot]&&state.garden[slot]!==id)return false;
+ for(const key of Object.keys(state.garden)){
+  if(state.garden[key]===id)delete state.garden[key];
+ }
+ state.garden[slot]=id;
+ save();
+ return true;
+}
+function garden(){
+ migrateGarden();
+ const map=room('garden','自分の庭',houseEntry,garden);
+ const selected=treasureById.get(selectedItem);
+ const wantedZone=selected?zoneForTreasure(selected):null;
+ const usedPages=1+Math.floor(Math.max(0,...Object.keys(state.garden).map(Number))/gardenPageSize);
+ const neededPage=selected?1+Math.floor(firstFreeGardenSlot(wantedZone)/gardenPageSize):1;
+ const pageCount=Math.max(usedPages,neededPage);
+ gardenPage=Math.min(gardenPage,pageCount-1);
+ for(const [zone,[label,className,count]] of gardenZones.entries()){
+  const group=el('div',undefined,'garden-zone garden-zone-'+className);
+  group.setAttribute('role','group');
+  group.setAttribute('aria-label',label);
+  for(let index=0;index<count;index++){
+   const slot=gardenSlot(gardenPage,zone,index);
+   const item=treasureById.get(state.garden[slot]);
+   const allowed=selected&&(wantedZone===zone)&&(!item||item===selected);
+   const target=btn(item?'':'+',()=>{
+    if(selected){
+     if(!place(slot,selected.id))return;
+     selectedItem=null;
+    }else{
+     delete state.garden[slot];
+     save();
+    }
+    playCue('garden');
+    garden();
+   },'garden-target');
+   target.disabled=selected?!allowed:!item;
+   target.classList.toggle('garden-target-ready',Boolean(allowed));
+   target.classList.toggle('garden-target-filled',Boolean(item));
+   target.setAttribute('aria-label',item?`${label}、${treasureName(item)}`:`${label}、空き ${index+1}`);
+   if(item)target.append(treasureImage(item));
+   group.append(target);
+  }
+  map.append(group);
+ }
+ const controls=el('div',undefined,'garden-controls');
+ const select=el('select');
+ select.setAttribute('aria-label','庭に置く宝もの');
+ const initial=el('option','宝ものを えらぶ');
+ initial.value='';
+ select.append(initial);
+ for(const series of treasureSeries){
+  const owned=series.items.filter(item=>state.owned.includes(item.id));
+  if(!owned.length)continue;
+  const group=el('optgroup');
+  group.label=series.label;
+  for(const item of owned){
+   const option=el('option',treasureName(item));
+   option.value=item.id;
+   group.append(option);
+  }
+  select.append(group);
+ }
+ select.disabled=!state.owned.length;
+ select.value=selectedItem||'';
+ select.onchange=()=>{
+  selectedItem=select.value||null;
+  const item=treasureById.get(selectedItem);
+  if(item)gardenPage=Math.floor(firstFreeGardenSlot(zoneForTreasure(item))/gardenPageSize);
+  garden();
+  app.querySelector('.garden-controls select')?.focus();
+ };
+ controls.append(select);
+ if(!state.owned.length)controls.append(btn('お店へ',shop));
+ if(pageCount>1){
+  const prev=btn('〈',()=>{gardenPage--;garden()});
+  const next=btn('〉',()=>{gardenPage++;garden()});
+  prev.disabled=gardenPage===0;
+  next.disabled=gardenPage>=pageCount-1;
+  prev.setAttribute('aria-label','前の庭');
+  next.setAttribute('aria-label','次の庭');
+  controls.append(prev,el('span',`${gardenPage+1} / ${pageCount}`),next);
+ }
+ const instruction=el('p',selected?treasureName(selected)+'を「'+gardenZones[wantedZone][0]+'」に置こう。':'置いた宝ものは タップで 片付けられるよ。','garden-instruction');
+ instruction.setAttribute('role','status');
+ map.append(instruction,controls);
+}
 let medalPage=0;
 function globeName(id){return areas.secret[1].find(w=>w[0]===id)?.[1]||''}
 function globeImage(id){const im=el('img',undefined,'globe-image');im.src='assets/globes/'+id+'.png';im.alt=globeName(id)+'のスノードーム';return im}

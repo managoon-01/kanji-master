@@ -1,0 +1,302 @@
+.treasure-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  pointer-events: none;
+}
+.treasure-shop-tools {
+  position: absolute;
+  z-index: 3;
+  top: 10.5%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: stretch;
+  gap: .4cqw;
+}
+.treasure-shop-tools select, .shop-edge, .treasure-edge {
+  color: #482d18;
+  background: #fff0cb;
+  border: 1px solid #985d32;
+  font: inherit;
+}
+.treasure-shop-tools select {
+  min-height: 24px;
+  border-radius: .6rem;
+  padding: 0 .75cqw;
+  font-size: clamp(10px, 1.65cqw, 20px);
+}
+.treasure-shelves {
+  position: absolute;
+  inset: 19.4% 9.25% 18.4%;
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  grid-template-rows: repeat(2,minmax(0,1fr));
+  gap: 3.1cqw 1.4cqw;
+}
+.treasure-shelves .treasure-product {
+  align-self: stretch;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0 .4cqw .22cqw;
+  display: grid;
+  justify-items: center;
+  grid-template-rows: minmax(0,1fr) auto auto;
+  gap: .14cqw;
+  background: transparent;
+  border: 1px solid transparent;
+  box-shadow: none;
+  color: #492714;
+  font-size: clamp(10px,1.45cqw,20px);
+  line-height: 1.1;
+  text-align: center;
+}
+.treasure-product:not(:disabled):hover, .treasure-product:focus-visible {
+  outline: solid 2px #7d4d29;
+  outline-offset: -2px;
+  background: #fff1d555;
+}
+.treasure-product span {
+  color: #fff4cf;
+  background: #6b3a1f;
+  padding: .2em .7em;
+  border-radius: 1em;
+  font-size: .87em;
+}
+.treasure-shop-status {
+  position: absolute;
+  z-index: 4;
+  bottom: .6%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  max-width: 90%;
+  padding: .2em .85em;
+  border-radius: .5em;
+  background: #fff2d3;
+  color: #482d18;
+  text-align: center;
+  font-size: clamp(10px,1.6cqw,20px);
+}
+.treasure-sheet {
+  position: absolute;
+  top: 19%;
+  bottom: 18%;
+  width: 31%;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  grid-template-rows: repeat(3,minmax(0,1fr));
+  gap: .8cqw .65cqw;
+}
+.treasure-sheet-0 { left: 17%; }
+.treasure-sheet-1 { left: 52%; }
+.treasure-sheet .treasure-entry {
+  min-width: 0;
+  min-height: 0;
+  padding: .22cqw;
+  display: grid;
+  justify-items: center;
+  grid-template-rows: minmax(0,1fr) auto;
+  align-items: center;
+  color: #342e21;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: center;
+  font-size: clamp(9px,1.45cqw,19px);
+  line-height: 1.12;
+}
+.treasure-entry strong { overflow-wrap: anywhere; }
+.treasure-sheet .treasure-unknown { color: #6c7259; font-size: clamp(18px,3cqw,44px); }
+.treasure-edge {
+  position: absolute;
+  top: 50%;
+  min-height: 28px;
+  width: 5%;
+  padding: 0;
+  border-radius: 1em;
+  font-size: clamp(14px,2.45cqw,32px);
+}
+.treasure-prev { left: 11%; }
+.treasure-next { right: 11%; }
+.treasure-book-count {
+  position: absolute;
+  bottom: 7%;
+  left: 50%;
+  margin: 0;
+  transform: translateX(-50%);
+  padding: .1em .65em;
+  border-radius: .5em;
+  background: #fff8e9;
+  font-size: clamp(10px,1.55cqw,20px);
+  white-space: nowrap;
+}
+.treasure-dialog {
+  width: min(90vw,420px);
+  max-height: 90dvh;
+  padding: 1rem;
+  box-sizing: border-box;
+  background: #fff5df;
+  color: #38291d;
+  border: 2px solid #a67d46;
+  border-radius: 1rem;
+  font: inherit;
+  text-align: center;
+}
+.treasure-dialog::backdrop { background: #261a12a8; }
+.treasure-dialog h2 { margin: 0; }
+.treasure-dialog .treasure-picture { height: min(37vh,210px); }
+.treasure-dialog button { margin: .25rem; }
+.room-shop .shop-edge {
+  position: absolute;
+  z-index: 4;
+  top: 50.7%;
+  transform: translateY(-50%);
+  width: clamp(28px,4.3cqw,62px);
+  aspect-ratio: 1;
+  min-height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: clamp(16px,2.65cqw,37px);
+  line-height: 1;
+}
+.shop-prev { left: 2.4%; }
+.shop-next { right: 2.4%; }
+.treasure-shelves .treasure-product.owned {
+  opacity: 1;
+  cursor: default;
+}
+.treasure-product.owned .treasure-picture {
+  filter: grayscale(1);
+  opacity: .7;
+}
+.treasure-product.owned strong { color: #514d44; }
+.treasure-product.owned span { background: #665f52; color: #fff9ed; }
+/* Placement points follow the surfaces in the garden illustration. */
+.garden-zone {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.garden-zone-planter { --item-width: 4.4%; --item-height: 10%; }
+.garden-zone-bonsai { --item-width: 4.6%; --item-height: 12%; }
+.garden-zone-animals { --item-width: 8%; --item-height: 15%; }
+.garden-zone-table { --item-width: 4.6%; --item-height: 10%; }
+.garden-zone-tools { --item-width: 5.3%; --item-height: 12.5%; }
+.garden-zone-display { --item-width: 4%; --item-height: 10%; }
+.garden-zone-planter .garden-target:nth-child(1) { --x: 19.9%; --y: 61%; }
+.garden-zone-planter .garden-target:nth-child(2) { --x: 23.2%; --y: 59.7%; }
+.garden-zone-planter .garden-target:nth-child(3) { --x: 26.7%; --y: 58%; }
+.garden-zone-bonsai .garden-target:nth-child(1) { --x: 31.9%; --y: 36.2%; }
+.garden-zone-bonsai .garden-target:nth-child(2) { --x: 35.9%; --y: 35.1%; }
+.garden-zone-bonsai .garden-target:nth-child(3) { --x: 39.8%; --y: 33.6%; }
+.garden-zone-animals .garden-target:nth-child(1) { --x: 68.2%; --y: 38.6%; }
+.garden-zone-animals .garden-target:nth-child(2) { --x: 77.2%; --y: 40.9%; }
+.garden-zone-animals .garden-target:nth-child(3) { --x: 83.7%; --y: 35.5%; }
+.garden-zone-table .garden-target:nth-child(1) { --x: 70%; --y: 63.5%; }
+.garden-zone-table .garden-target:nth-child(2) { --x: 73.3%; --y: 63%; }
+.garden-zone-table .garden-target:nth-child(3) { --x: 76.7%; --y: 61.7%; }
+.garden-zone-tools .garden-target:nth-child(1) { --x: 38.8%; --y: 70%; }
+.garden-zone-tools .garden-target:nth-child(2) { --x: 40.1%; --y: 74%; }
+.garden-zone-tools .garden-target:nth-child(3) { --x: 47.3%; --y: 71.6%; }
+.garden-zone-display .garden-target:nth-child(1) { --x: 53.1%; --y: 48%; }
+.garden-zone-display .garden-target:nth-child(2) { --x: 56.2%; --y: 47.2%; }
+.garden-zone-display .garden-target:nth-child(3) { --x: 59.4%; --y: 47.8%; }
+.garden-zone-bonsai .garden-target:nth-child(4) { --x: 43.5%; --y: 32.6%; }
+.garden-zone-table .garden-target:nth-child(4) { --x: 80.2%; --y: 61.3%; }
+.garden-zone-tools .garden-target:nth-child(4) { --x: 50.5%; --y: 78%; }
+.garden-zone-display .garden-target:nth-child(4) { --x: 92.9%; --y: 42%; }
+.garden-zone .garden-target {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  transform: translate(-50%,-100%);
+  display: grid;
+  place-items: end center;
+  width: max(26px,var(--item-width));
+  height: max(26px,var(--item-height));
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: .55rem;
+  background: transparent;
+  box-shadow: none;
+  pointer-events: auto;
+}
+.garden-zone .garden-target:disabled:not(.garden-target-filled) { visibility: hidden; }
+.garden-zone .garden-target-filled:disabled { opacity: .85; }
+.garden-zone .garden-target-ready:not(.garden-target-filled) {
+  width: clamp(24px,3cqw,42px);
+  height: auto;
+  aspect-ratio: 1;
+  place-items: center;
+  background: #f8e6aff0;
+  color: #43351d;
+  border: 1px solid #806437;
+  border-radius: 50%;
+  font-size: clamp(14px,2.2cqw,29px);
+  line-height: 1;
+}
+.garden-zone .garden-target-ready.garden-target-filled {
+  outline: 2px solid #f5db8b;
+  outline-offset: -2px;
+}
+.garden-zone .treasure-picture {
+  align-self: end;
+  max-height: 100%;
+  object-position: center bottom;
+  filter: drop-shadow(0 2px 2px #37240e66);
+}
+.garden-controls, .garden-instruction {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: .6em;
+  color: #38271a;
+  background: #fff5e2ef;
+  font-size: clamp(10px,1.55cqw,19px);
+}
+.garden-controls {
+  bottom: 3%;
+  display: flex;
+  align-items: center;
+  gap: .45em;
+  padding: .15em .55em;
+  white-space: nowrap;
+}
+.garden-controls select, .garden-controls button {
+  color: inherit;
+  background: #fff9ed;
+  font: inherit;
+  min-height: 28px;
+  border: 1px solid #92663f;
+  border-radius: .45em;
+}
+.garden-controls button { padding: 0 .55em; }
+.garden-instruction {
+  bottom: 15%;
+  width: max-content;
+  max-width: 92%;
+  margin: 0;
+  padding: .2em .8em;
+  text-align: center;
+}
+@media (max-width:600px) {
+  .treasure-shop-tools { top: 9%; }
+  .garden-instruction { bottom: 19%; }
+}
+
+@media (max-width: 600px) {
+  .garden-zone .garden-target { width: max(14px,var(--item-width)); }
+  .garden-zone .garden-target-ready:not(.garden-target-filled) {
+    width: clamp(16px,3.5cqw,24px);
+    min-height: 0;
+  }
+}
