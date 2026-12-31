@@ -313,23 +313,44 @@
   .garden-zone-pond .garden-floats img { animation: none; }
 }
 
+body.worldmap #app:has(> .room-garden) {
+  width: min(100%, calc((100dvh - 88px) * 16 / 9));
+}
 .garden-controls {
+  position: absolute;
+  inset: auto 8% 2%;
+  z-index: 4;
   display: grid;
   gap: 4px;
-  padding: 5px 8px 7px;
   color: #3f2b1e;
-  background: #fbf0d7;
-  border: 1px solid #c9a870;
-  font-size: clamp(11px,1.4vw,16px);
+  font-size: clamp(11px, 1.7cqw, 16px);
+  pointer-events: none;
 }
-.garden-actions, .garden-pager, .garden-picker-categories {
+.garden-controls-open, .garden-controls-active {
+  box-sizing: border-box;
+  padding: 4px 6px;
+  background: rgb(255 255 255 / .86);
+  border: 1px solid rgb(98 91 67 / .62);
+  border-radius: 4px;
+  pointer-events: auto;
+}
+.garden-actions, .garden-pager {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   gap: 4px;
 }
-.garden-actions { justify-content: space-between; }
-.garden-instruction { margin: 0; line-height: 1.35; }
+.garden-actions { justify-content: center; }
+.garden-controls-open .garden-actions { justify-content: space-between; }
+.garden-picker-toggle { flex-shrink: 0; pointer-events: auto; }
+.garden-pager { flex-shrink: 0; margin-inline-start: auto; white-space: nowrap; }
+.garden-instruction {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1.3;
+}
 .garden-controls button {
   padding: .2em .48em;
   color: inherit;
@@ -355,6 +376,15 @@
   gap: 5px;
 }
 .garden-picker p { margin: 0; }
+.garden-picker-categories {
+  display: grid;
+  grid-template-columns: repeat(6,minmax(0,1fr));
+  gap: 3px;
+}
+.garden-controls .garden-picker-categories button {
+  min-width: 0;
+  padding-inline: 1px;
+}
 .garden-picker-row {
   display: grid;
   align-items: center;
@@ -391,5 +421,27 @@
   padding: 2px;
 }
 .garden-picker-item .treasure-picture { width: min(100%,65px); max-height: 100%; }
-.garden-picker-name { overflow-wrap: anywhere; line-height: 1.15; }
+.garden-picker-name {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  line-height: 1.12;
+}
 .garden-picker-placed { color: #38512b; font-size: .82em; }
+
+
+@media (max-width: 600px) {
+  .garden-controls { inset-inline: 3%; }
+}
+@media (max-height: 450px) and (orientation: landscape) {
+  body.worldmap #app:has(> .room-garden) {
+    width: min(100%, calc((100dvh - 54px) * 16 / 9));
+  }
+  .room-garden + .mapnav .mapnavbutton { min-height: 38px; flex-direction: row; }
+  .room-garden + .mapnav .mapnavbutton img { width: 24px; }
+  .garden-controls { gap: 2px; }
+  .garden-controls .garden-picker-item { grid-template-rows: 26px auto; }
+  .garden-controls .garden-picker-categories button { min-height: 24px; }
+}
