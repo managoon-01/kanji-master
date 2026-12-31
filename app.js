@@ -479,7 +479,7 @@ function treasureDetails(item,fromShop){
 function page(title,sub){clear();app.append(operationLabel(btn('',worlds),'back','ホーム'),el('h1',title),el('p',sub))}
 function wallet(){return el('p',`つかえる星 ★ ${balance()}　／　集めた星 ★ ${total()}`,'wallet')}
 function purchase(id){const it=treasureById.get(id);if(!it||state.owned.includes(id)||balance()<it.price)return false;state.spent+=it.price;state.owned.push(id);save();return true}
-function room(id,title,back,refresh){clear();document.body.classList.add('worldmap','rewardroom');const map=el('section',undefined,'worldcanvas roomcanvas room-'+id);const bg=el('img',undefined,'worldbackground');bg.src='assets/home/'+id+'.webp'+(id==='shop'?'?v=treasure07':id==='garden'?'?v=treasure-release':'');bg.alt=title;map.append(bg);const hud=el('div',undefined,'maphud areahud');const w=el('div',undefined,'mapwallet');const star=el('img');star.src='assets/icons/star.png';star.alt='星';w.append(star,el('strong',String(balance())));hud.append(iconButton('もどる','back',back,'mapsettings'),el('h1',title,'areatitle'),w,iconButton('設定','settings',()=>settings(refresh),'mapsettings'));map.append(hud);const nav=el('nav',undefined,'mapnav');for(const [label,icon,fn] of [['ぼうけん','adventure',worlds],['自分の家','home',houseEntry],['ふく習','review',review],['学習記ろく','records',records]])nav.append(iconButton(label,icon,fn,'mapnavbutton'));nav.children[1].setAttribute('aria-current','page');app.append(map,nav);return map}
+function room(id,title,back,refresh){clear();document.body.classList.add('worldmap','rewardroom');const map=el('section',undefined,'worldcanvas roomcanvas room-'+id);const bg=el('img',undefined,'worldbackground');bg.src='assets/home/'+id+'.webp'+(id==='shop'?'?v=treasure07':id==='garden'?'?v=garden-pond-bench-v4':'');bg.alt=title;map.append(bg);const hud=el('div',undefined,'maphud areahud');const w=el('div',undefined,'mapwallet');const star=el('img');star.src='assets/icons/star.png';star.alt='星';w.append(star,el('strong',String(balance())));hud.append(iconButton('もどる','back',back,'mapsettings'),el('h1',title,'areatitle'),w,iconButton('設定','settings',()=>settings(refresh),'mapsettings'));map.append(hud);const nav=el('nav',undefined,'mapnav');for(const [label,icon,fn] of [['ぼうけん','adventure',worlds],['自分の家','home',houseEntry],['ふく習','review',review],['学習記ろく','records',records]])nav.append(iconButton(label,icon,fn,'mapnavbutton'));nav.children[1].setAttribute('aria-current','page');app.append(map,nav);return map}
 let shopPage=0, bookPage=0, selectedItem=null, gardenPage=0;
 function shop(message=''){
  const map=room('shop','お店',houseEntry,shop);
@@ -558,61 +558,88 @@ function collection(){
 
 const gardenZones=[
  ['花だん','planter',3],
- ['家のそばの木の台','bonsai',4],
+ ['木の台の上段','bonsai',4],
  ['どうぶつの広場','animals',3],
- ['おやつのテーブル','table',4],
- ['庭の道具置き場','tools',4],
- ['切り株と石の台','display',4]
+ ['丸テーブル','table',4],
+ ['庭の石と道具置き場','tools',4],
+ ['切り株と石の台','display',4],
+ ['芝生','lawn',3],
+ ['小道わき','pathside',2],
+ ['池','pond',3],
+ ['木の台の手前の段','bonsai-front',4]
 ];
 const gardenZoneOffsets=gardenZones.map((_,zone)=>gardenZones.slice(0,zone).reduce((sum,[,,count])=>sum+count,0));
 const gardenPageSize=gardenZones.reduce((sum,[,,count])=>sum+count,0);
-function zoneForTreasure(item){
- if(item.series===0)return ['0-6','0-8','0-9'].includes(item.id)?0:1;
+const gardenPlantIds=new Set(['0-6','0-8','0-9']);
+const gardenWaterIds=new Set(['4-6','4-7','4-8']);
+const gardenGroundIds=new Set(['2-0','2-2','2-3','2-4','2-6','2-7','2-8','2-9']);
+const gardenPickerGroups=[
+ ['すべて',null],['花と木',0],['動物',1],['庭の道具',2],['おやつ',3],
+ ['空と海',4],['学校',5],['宝石',6],['星の砂',7],['スノードーム',8],
+ ['こんぺいとう',9],['ぬいぐるみ',10]
+];
+let gardenPickerGroup=0, gardenPickerScroll=0;
+function legacyGardenZone(item){
+ if(item.series===0)return gardenPlantIds.has(item.id)?0:1;
  if(item.series===1)return 2;
  if(item.series===3||item.series===9)return 3;
  if(item.series===2)return 4;
  return 5;
 }
+function fittingGardenZones(item){
+ if(gardenWaterIds.has(item.id))return [8,3,5];
+ if(item.id==='2-6'||item.id==='2-9')return [7,6];
+ if(item.series===2)return gardenGroundIds.has(item.id)?[4,6,7]:[1,3,4,5,7];
+ if(item.series===0)return gardenPlantIds.has(item.id)?[0,6]:[1,9,5,6];
+ if(item.series===1)return [2,6];
+ if(item.series===3||item.series===9)return [3,1,5];
+ return [5,3,1];
+}
 function gardenSlot(page,zone,index){
  return page*gardenPageSize+gardenZoneOffsets[zone]+index;
 }
-function firstFreeGardenSlot(zone){
+function firstFreeGardenSlot(zones){
  for(let page=0;;page++){
-  for(let index=0;index<gardenZones[zone][2];index++){
-   const slot=gardenSlot(page,zone,index);
-   if(!state.garden[slot])return slot;
+  for(const zone of zones){
+   for(let index=0;index<gardenZones[zone][2];index++){
+    const slot=gardenSlot(page,zone,index);
+    if(!state.garden[slot])return slot;
+   }
   }
  }
 }
 function migrateGarden(){
- if(state.gardenZonesV2)return;
+ if(state.gardenZonesV4)return;
  const oldPlacements=Object.entries(state.garden);
  state.garden={};
- if(state.gardenZonesV1){
-  // Preserve the position of every item from the earlier three-slot layout.
-  const oldSlotsPerZone=3;
-  const oldPageSize=gardenZones.length*oldSlotsPerZone;
+ if(state.gardenZonesV3||state.gardenZonesV2||state.gardenZonesV1){
+  // Appended zones retain every existing position within each page.
+  const oldPageSize=state.gardenZonesV3?30:state.gardenZonesV2?22:18;
   for(const [key,id] of oldPlacements){
    const slot=Number(key);
    if(!Number.isSafeInteger(slot)||slot<0||!treasureById.has(id))continue;
-   const zone=Math.floor((slot%oldPageSize)/oldSlotsPerZone);
-   state.garden[gardenSlot(Math.floor(slot/oldPageSize),zone,slot%oldSlotsPerZone)]=id;
+   const offset=slot%oldPageSize;
+   const page=Math.floor(slot/oldPageSize);
+   const position=oldPageSize===18?gardenSlot(0,Math.floor(offset/3),offset%3):offset;
+   state.garden[page*gardenPageSize+position]=id;
   }
  }else{
   for(const id of new Set(oldPlacements.map(([,id])=>id))){
    const item=treasureById.get(id);
-   if(item)state.garden[firstFreeGardenSlot(zoneForTreasure(item))]=id;
+   if(item)state.garden[firstFreeGardenSlot([legacyGardenZone(item)])]=id;
   }
  }
- state.gardenZonesV2=true;
+ state.gardenZonesV4=true;
+}
+function gardenSlotAllowed(slot,item,zones=fittingGardenZones(item)){
+ if(state.garden[slot])return state.garden[slot]===item.id;
+ const offset=slot%gardenPageSize;
+ return zones.some(zone=>offset>=gardenZoneOffsets[zone]&&offset<gardenZoneOffsets[zone]+gardenZones[zone][2]);
 }
 function place(slot,id){
  const item=treasureById.get(id);
  if(!item||!state.owned.includes(id)||!Number.isSafeInteger(slot)||slot<0)return false;
- const zone=zoneForTreasure(item);
- const relativeSlot=slot%gardenPageSize-gardenZoneOffsets[zone];
- if(relativeSlot<0||relativeSlot>=gardenZones[zone][2])return false;
- if(state.garden[slot]&&state.garden[slot]!==id)return false;
+ if(!gardenSlotAllowed(slot,item))return false;
  for(const key of Object.keys(state.garden)){
   if(state.garden[key]===id)delete state.garden[key];
  }
@@ -620,13 +647,91 @@ function place(slot,id){
  save();
  return true;
 }
-function garden(){
+function gardenItemClass(item,zone){
+ if(zone===8)return 'garden-floats';
+ if(zone===0)return 'garden-bed-plant';
+ if(item.id==='2-6')return 'garden-bridge';
+ if(item.id==='2-9')return 'garden-paving';
+ if(gardenGroundIds.has(item.id))return 'garden-large';
+ if(item.series===0)return gardenPlantIds.has(item.id)?'garden-seedling':'garden-potted';
+ if(item.series===1)return 'garden-animal';
+ if(item.series===3||item.series===6||item.series===9)return 'garden-mini';
+ return 'garden-ornament';
+}
+function gardenPicker(owned,selected){
+ const panel=el('div',undefined,'garden-picker');
+ panel.setAttribute('aria-label','庭に置く宝もの');
+ if(!owned.length){
+  panel.append(el('p','お店で宝ものを手に入れると、ここに並ぶよ。'),btn('お店へ',shop));
+  return panel;
+ }
+ const categories=el('div',undefined,'garden-picker-categories');
+ categories.setAttribute('role','group');
+ categories.setAttribute('aria-label','宝ものの種類');
+ const matches=([,series],item)=>series===null||series===item.series;
+ for(const [index,group] of gardenPickerGroups.entries()){
+  if(!owned.some(item=>matches(group,item)))continue;
+  const button=btn(group[0],()=>{
+   gardenPickerGroup=index;
+   gardenPickerScroll=0;
+   garden('category-'+index);
+  });
+  button.dataset.gardenFocus='category-'+index;
+  button.setAttribute('aria-pressed',String(index===gardenPickerGroup));
+  categories.append(button);
+ }
+ const row=el('div',undefined,'garden-picker-row');
+ const track=el('div',undefined,'garden-picker-track');
+ track.setAttribute('role','group');
+ track.setAttribute('aria-label','持っている宝もの');
+ const placed=new Set(Object.values(state.garden));
+ for(const item of owned.filter(item=>matches(gardenPickerGroups[gardenPickerGroup],item))){
+  const button=btn('',()=>{
+   gardenPickerScroll=track.scrollLeft;
+   selectedItem=selected?.id===item.id?null:item.id;
+   if(selectedItem){
+    const start=gardenPage*gardenPageSize;
+    const reachable=Array.from({length:gardenPageSize},(_,offset)=>start+offset).some(slot=>gardenSlotAllowed(slot,item));
+    if(!reachable)gardenPage=Math.floor(firstFreeGardenSlot(fittingGardenZones(item))/gardenPageSize);
+   }
+   garden(item.id);
+  },'garden-picker-item');
+  button.dataset.gardenFocus=item.id;
+  button.setAttribute('aria-pressed',String(selected?.id===item.id));
+  button.setAttribute('aria-label',treasureName(item)+(placed.has(item.id)?'、配置ずみ':''));
+  button.append(treasureImage(item),el('span',treasureName(item),'garden-picker-name'));
+  if(placed.has(item.id))button.append(el('small','配置ずみ','garden-picker-placed'));
+  track.append(button);
+ }
+ const scroll=direction=>track.scrollBy({left:direction*track.clientWidth,behavior:'auto'});
+ const prev=btn('〈',()=>scroll(-1),'garden-picker-arrow');
+ const next=btn('〉',()=>scroll(1),'garden-picker-arrow');
+ prev.setAttribute('aria-label','前の宝ものを見る');
+ next.setAttribute('aria-label','次の宝ものを見る');
+ function updateArrows(){
+  prev.disabled=track.scrollLeft<2;
+  next.disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-2;
+ }
+ track.addEventListener('scroll',()=>{
+  gardenPickerScroll=track.scrollLeft;
+  updateArrows();
+ },{passive:true});
+ row.append(prev,track,next);
+ panel.append(categories,row);
+ requestAnimationFrame(()=>{
+  if(!track.isConnected)return;
+  track.scrollLeft=gardenPickerScroll;
+  updateArrows();
+ });
+ return panel;
+}
+function garden(focusId=''){
  migrateGarden();
  const map=room('garden','自分の庭',houseEntry,garden);
  const selected=treasureById.get(selectedItem);
- const wantedZone=selected?zoneForTreasure(selected):null;
+ const wantedZones=selected?fittingGardenZones(selected):[];
  const usedPages=1+Math.floor(Math.max(0,...Object.keys(state.garden).map(Number))/gardenPageSize);
- const neededPage=selected?1+Math.floor(firstFreeGardenSlot(wantedZone)/gardenPageSize):1;
+ const neededPage=selected?1+Math.floor(firstFreeGardenSlot(wantedZones)/gardenPageSize):1;
  const pageCount=Math.max(usedPages,neededPage);
  gardenPage=Math.min(gardenPage,pageCount-1);
  for(const [zone,[label,className,count]] of gardenZones.entries()){
@@ -636,7 +741,7 @@ function garden(){
   for(let index=0;index<count;index++){
    const slot=gardenSlot(gardenPage,zone,index);
    const item=treasureById.get(state.garden[slot]);
-   const allowed=selected&&(wantedZone===zone)&&(!item||item===selected);
+   const allowed=selected&&gardenSlotAllowed(slot,selected,wantedZones);
    const target=btn(item?'':'+',()=>{
     if(selected){
      if(!place(slot,selected.id))return;
@@ -646,58 +751,49 @@ function garden(){
      save();
     }
     playCue('garden');
-    garden();
+    garden((selected||item)?.id);
    },'garden-target');
    target.disabled=selected?!allowed:!item;
    target.classList.toggle('garden-target-ready',Boolean(allowed));
    target.classList.toggle('garden-target-filled',Boolean(item));
-   target.setAttribute('aria-label',item?`${label}、${treasureName(item)}`:`${label}、空き ${index+1}`);
-   if(item)target.append(treasureImage(item));
+   target.setAttribute('aria-label',item?`${label}、${treasureName(item)}`:`${label}、置き場所 ${index+1}`);
+   if(item){
+    target.classList.add(gardenItemClass(item,zone));
+    target.append(treasureImage(item));
+   }
    group.append(target);
   }
   map.append(group);
  }
  const controls=el('div',undefined,'garden-controls');
- const select=el('select');
- select.setAttribute('aria-label','庭に置く宝もの');
- const initial=el('option','宝ものを えらぶ');
- initial.value='';
- select.append(initial);
- for(const series of treasureSeries){
-  const owned=series.items.filter(item=>state.owned.includes(item.id));
-  if(!owned.length)continue;
-  const group=el('optgroup');
-  group.label=series.label;
-  for(const item of owned){
-   const option=el('option',treasureName(item));
-   option.value=item.id;
-   group.append(option);
-  }
-  select.append(group);
- }
- select.disabled=!state.owned.length;
- select.value=selectedItem||'';
- select.onchange=()=>{
-  selectedItem=select.value||null;
-  const item=treasureById.get(selectedItem);
-  if(item)gardenPage=Math.floor(firstFreeGardenSlot(zoneForTreasure(item))/gardenPageSize);
-  garden();
-  app.querySelector('.garden-controls select')?.focus();
- };
- controls.append(select);
- if(!state.owned.length)controls.append(btn('お店へ',shop));
+ const actions=el('div',undefined,'garden-actions');
+ const instructions=selected?treasureName(selected)+'を置く場所の「＋」をタップ。':'絵を横に送って、置きたい宝ものをえらぼう。';
+ const instruction=el('p',instructions,'garden-instruction');
+ instruction.setAttribute('role','status');
+ actions.append(instruction);
+ if(selected)actions.append(btn('えらび直す',()=>{
+  selectedItem=null;
+  garden(selected.id);
+ }));
  if(pageCount>1){
-  const prev=btn('〈',()=>{gardenPage--;garden()});
-  const next=btn('〉',()=>{gardenPage++;garden()});
+  const pages=el('div',undefined,'garden-pager');
+  const prev=btn('〈',()=>{gardenPage--;garden('page-prev')});
+  const next=btn('〉',()=>{gardenPage++;garden('page-next')});
   prev.disabled=gardenPage===0;
   next.disabled=gardenPage>=pageCount-1;
+  prev.dataset.gardenFocus='page-prev';
+  next.dataset.gardenFocus='page-next';
   prev.setAttribute('aria-label','前の庭');
   next.setAttribute('aria-label','次の庭');
-  controls.append(prev,el('span',`${gardenPage+1} / ${pageCount}`),next);
+  pages.append(prev,el('span',`庭 ${gardenPage+1} / ${pageCount}`),next);
+  actions.append(pages);
  }
- const instruction=el('p',selected?treasureName(selected)+'を「'+gardenZones[wantedZone][0]+'」に置こう。':'置いた宝ものは タップで 片付けられるよ。','garden-instruction');
- instruction.setAttribute('role','status');
- map.append(instruction,controls);
+ const owned=items.filter(item=>state.owned.includes(item.id));
+ controls.append(actions,gardenPicker(owned,selected));
+ map.after(controls);
+ if(typeof focusId==='string'&&focusId){
+  controls.querySelector('[data-garden-focus="'+focusId+'"]')?.focus({preventScroll:true});
+ }
 }
 let medalPage=0;
 function globeName(id){return areas.secret[1].find(w=>w[0]===id)?.[1]||''}

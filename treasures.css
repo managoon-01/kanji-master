@@ -182,18 +182,19 @@
   inset: 0;
   pointer-events: none;
 }
-.garden-zone-planter { --item-width: 4.4%; --item-height: 10%; }
+.garden-zone-planter { --item-width: 5.6%; --item-height: 12%; }
 .garden-zone-bonsai { --item-width: 4.6%; --item-height: 12%; }
+.garden-zone-bonsai-front { --item-width: 4%; --item-height: 11%; }
 .garden-zone-animals { --item-width: 8%; --item-height: 15%; }
 .garden-zone-table { --item-width: 4.6%; --item-height: 10%; }
 .garden-zone-tools { --item-width: 5.3%; --item-height: 12.5%; }
 .garden-zone-display { --item-width: 4%; --item-height: 10%; }
-.garden-zone-planter .garden-target:nth-child(1) { --x: 19.9%; --y: 61%; }
-.garden-zone-planter .garden-target:nth-child(2) { --x: 23.2%; --y: 59.7%; }
-.garden-zone-planter .garden-target:nth-child(3) { --x: 26.7%; --y: 58%; }
-.garden-zone-bonsai .garden-target:nth-child(1) { --x: 31.9%; --y: 36.2%; }
-.garden-zone-bonsai .garden-target:nth-child(2) { --x: 35.9%; --y: 35.1%; }
-.garden-zone-bonsai .garden-target:nth-child(3) { --x: 39.8%; --y: 33.6%; }
+.garden-zone-planter .garden-target:nth-child(1) { --x: 20.2%; --y: 63.6%; }
+.garden-zone-planter .garden-target:nth-child(2) { --x: 23.2%; --y: 60.3%; }
+.garden-zone-planter .garden-target:nth-child(3) { --x: 27%; --y: 59.6%; }
+.garden-zone-bonsai .garden-target:nth-child(1) { --x: 30.6%; --y: 36.35%; }
+.garden-zone-bonsai .garden-target:nth-child(2) { --x: 34.7%; --y: 35.05%; }
+.garden-zone-bonsai .garden-target:nth-child(3) { --x: 38.8%; --y: 34%; }
 .garden-zone-animals .garden-target:nth-child(1) { --x: 68.2%; --y: 38.6%; }
 .garden-zone-animals .garden-target:nth-child(2) { --x: 77.2%; --y: 40.9%; }
 .garden-zone-animals .garden-target:nth-child(3) { --x: 83.7%; --y: 35.5%; }
@@ -206,10 +207,14 @@
 .garden-zone-display .garden-target:nth-child(1) { --x: 53.1%; --y: 48%; }
 .garden-zone-display .garden-target:nth-child(2) { --x: 56.2%; --y: 47.2%; }
 .garden-zone-display .garden-target:nth-child(3) { --x: 59.4%; --y: 47.8%; }
-.garden-zone-bonsai .garden-target:nth-child(4) { --x: 43.5%; --y: 32.6%; }
+.garden-zone-bonsai .garden-target:nth-child(4) { --x: 42.9%; --y: 32.85%; }
 .garden-zone-table .garden-target:nth-child(4) { --x: 80.2%; --y: 61.3%; }
 .garden-zone-tools .garden-target:nth-child(4) { --x: 50.5%; --y: 78%; }
 .garden-zone-display .garden-target:nth-child(4) { --x: 92.9%; --y: 42%; }
+.garden-zone-bonsai-front .garden-target:nth-child(1) { --x: 32.5%; --y: 40.7%; }
+.garden-zone-bonsai-front .garden-target:nth-child(2) { --x: 36.7%; --y: 39.65%; }
+.garden-zone-bonsai-front .garden-target:nth-child(3) { --x: 40.9%; --y: 38.5%; }
+.garden-zone-bonsai-front .garden-target:nth-child(4) { --x: 45.15%; --y: 37.4%; }
 .garden-zone .garden-target {
   position: absolute;
   left: var(--x);
@@ -253,46 +258,6 @@
   object-position: center bottom;
   filter: drop-shadow(0 2px 2px #37240e66);
 }
-.garden-controls, .garden-instruction {
-  position: absolute;
-  z-index: 4;
-  left: 50%;
-  transform: translateX(-50%);
-  border-radius: .6em;
-  color: #38271a;
-  background: #fff5e2ef;
-  font-size: clamp(10px,1.55cqw,19px);
-}
-.garden-controls {
-  bottom: 3%;
-  display: flex;
-  align-items: center;
-  gap: .45em;
-  padding: .15em .55em;
-  white-space: nowrap;
-}
-.garden-controls select, .garden-controls button {
-  color: inherit;
-  background: #fff9ed;
-  font: inherit;
-  min-height: 28px;
-  border: 1px solid #92663f;
-  border-radius: .45em;
-}
-.garden-controls button { padding: 0 .55em; }
-.garden-instruction {
-  bottom: 15%;
-  width: max-content;
-  max-width: 92%;
-  margin: 0;
-  padding: .2em .8em;
-  text-align: center;
-}
-@media (max-width:600px) {
-  .treasure-shop-tools { top: 9%; }
-  .garden-instruction { bottom: 19%; }
-}
-
 @media (max-width: 600px) {
   .garden-zone .garden-target { width: max(14px,var(--item-width)); }
   .garden-zone .garden-target-ready:not(.garden-target-filled) {
@@ -300,3 +265,131 @@
     min-height: 0;
   }
 }
+
+.garden-zone-lawn { --item-width: 8%; --item-height: 16%; }
+.garden-zone-pathside { --item-width: 8%; --item-height: 15%; }
+.garden-zone-pond { --item-width: 6%; --item-height: 10%; z-index: 1; }
+.garden-zone-lawn .garden-target:nth-child(1) { --x: 33%; --y: 71%; }
+.garden-zone-lawn .garden-target:nth-child(2) { --x: 59.5%; --y: 63%; }
+.garden-zone-lawn .garden-target:nth-child(3) { --x: 87%; --y: 74%; }
+.garden-zone-pathside .garden-target:nth-child(1) { --x: 32.6%; --y: 49%; }
+.garden-zone-pathside .garden-target:nth-child(2) { --x: 59%; --y: 75%; --ground-angle: 14deg; }
+.garden-zone-pond .garden-target:nth-child(1) { --x: 75.8%; --y: 48.8%; }
+.garden-zone-pond .garden-target:nth-child(2) { --x: 80.2%; --y: 49.9%; }
+.garden-zone-pond .garden-target:nth-child(3) { --x: 84.7%; --y: 48.4%; }
+
+.garden-zone .garden-target-filled { place-items: end center; }
+.garden-target .treasure-picture {
+  width: var(--object-width, 100%);
+  height: var(--object-height, 100%);
+  transform-origin: 50% 90%;
+}
+.garden-mini { --object-width: 78%; --object-height: 72%; }
+.garden-bed-plant { --object-width: 100%; --object-height: 100%; }
+.garden-seedling { --object-width: 83%; --object-height: 80%; }
+.garden-ornament { --object-width: 94%; --object-height: 89%; }
+.garden-animal, .garden-potted { --object-width: 100%; --object-height: 100%; }
+.garden-zone .garden-large { --item-width: 6.8%; --item-height: 14%; }
+.garden-zone .garden-bridge, .garden-zone .garden-paving {
+  --item-width: 11%;
+  --item-height: 14%;
+}
+.garden-zone .garden-bridge img { transform: rotate(var(--ground-angle,-8deg)); }
+.garden-zone .garden-paving img {
+  transform: rotate(var(--ground-angle,-12deg)) scaleY(.65);
+  filter: drop-shadow(0 1px 1px #37240e4d);
+}
+.garden-zone-pond .garden-target-filled { transform: translate(-50%,-82%); }
+.garden-zone-pond .garden-floats img {
+  animation: garden-water-float 3s ease-in-out infinite;
+  filter: drop-shadow(0 2px 2px #244d4d80);
+}
+.garden-zone-pond .garden-target:nth-child(2) img { animation-delay: -.8s; }
+.garden-zone-pond .garden-target:nth-child(3) img { animation-delay: -1.7s; }
+@keyframes garden-water-float {
+  50% { transform: translateY(-2px) rotate(2deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .garden-zone-pond .garden-floats img { animation: none; }
+}
+
+.garden-controls {
+  display: grid;
+  gap: 4px;
+  padding: 5px 8px 7px;
+  color: #3f2b1e;
+  background: #fbf0d7;
+  border: 1px solid #c9a870;
+  font-size: clamp(11px,1.4vw,16px);
+}
+.garden-actions, .garden-pager, .garden-picker-categories {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+.garden-actions { justify-content: space-between; }
+.garden-instruction { margin: 0; line-height: 1.35; }
+.garden-controls button {
+  padding: .2em .48em;
+  color: inherit;
+  background: #fffaf0;
+  border: 1px solid #a58452;
+  border-radius: .55em;
+  box-shadow: none;
+  font: inherit;
+  line-height: 1.2;
+  min-height: 28px;
+}
+.garden-controls button[aria-pressed=true] {
+  border-color: #6b4e24;
+  background: #f7dc96;
+  color: #31210b;
+}
+.garden-controls button:focus-visible {
+  outline: 2px solid #3c602d;
+  outline-offset: -2px;
+}
+.garden-picker {
+  display: grid;
+  gap: 5px;
+}
+.garden-picker p { margin: 0; }
+.garden-picker-row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  gap: 4px;
+}
+.garden-picker-track {
+  --picker-gap: 5px;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 4 * var(--picker-gap)) / 5);
+  gap: var(--picker-gap);
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  padding-bottom: 2px;
+}
+.garden-controls .garden-picker-arrow {
+  min-width: 24px;
+  min-height: 36px;
+}
+.garden-controls .garden-picker-item {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  grid-template-rows: clamp(27px,4.5vw,45px) auto;
+  gap: 2px;
+  min-width: 0;
+  scroll-snap-align: start;
+  text-align: center;
+  overflow: hidden;
+  padding: 2px;
+}
+.garden-picker-item .treasure-picture { width: min(100%,65px); max-height: 100%; }
+.garden-picker-name { overflow-wrap: anywhere; line-height: 1.15; }
+.garden-picker-placed { color: #38512b; font-size: .82em; }
