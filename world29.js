@@ -19,7 +19,7 @@ const candyWorld = (() => {
    new Set(run.order).size===run.order.length&&run.order.every(n=>Number.isInteger(n)&&Boolean(stage.questions[n]));
  };
  let recipeId=null, ingredients=new Set(), bookOpen=false, recipePage=0, pickedMaterial=null, design=[0,0,0], designHistory=[];
- let selected=null, removing=false, feedback='', hint=false;
+ let selected=null, feedback='', hint=false;
  let takeOrder=null, collectionPage=0;
  const bowlColors={
   sugar:[245,238,221],syrup:[177,39,55],flour:[238,225,201],eggs:[246,183,69],
@@ -55,7 +55,7 @@ const candyWorld = (() => {
 
  const bag=()=>state.world29;
  const config=()=>cfg();
- let music=null, effect=null, currentTrack='';
+ let music=null, effect=null, currentTrack='', resting=false;
  function soundVolume(){return config().sound?config().volume/100:0;}
  function updateMusic(track=currentTrack){
   if(!track)return;
@@ -66,11 +66,11 @@ const candyWorld = (() => {
    currentTrack=track;
   }
   music.volume=.23*soundVolume();
-  if(music.volume&&music.paused)music.play().catch(()=>{});
-  if(!music.volume){music.pause();effect?.pause();}
+  if(music.volume&&!resting&&music.paused)music.play().catch(()=>{});
+  if(!music.volume||resting){music.pause();effect?.pause();}
  }
  function cookingSound(name){
-  if(!soundVolume())return;
+  if(!soundVolume()||resting)return;
   effect?.pause();
   effect=new Audio(root+'audio/'+name+'.mp3');
   effect.volume=.55*soundVolume();
@@ -99,6 +99,7 @@ const candyWorld = (() => {
   updateMusic(map||background.startsWith('stage-')?'trail':'workshop');
   document.body.classList.add('world29-view');
   const screen=el('section',undefined,'cw-screen'+(map?' cw-map':''));
+  if(!map&&!background.startsWith('stage-'))screen.dataset.studyOption='true';
   screen.style.setProperty('--cw-scene','url("'+root+background+'.webp")');
   const top=el('div',undefined,'cw-top');
   const heading=el('div',undefined,'cw-heading');
@@ -124,7 +125,7 @@ const candyWorld = (() => {
   button.style.left=x+'%';button.style.top=y+'%';
  }
  function screenChange(fn){
-  feedback='';selected=null;removing=false;fn();
+  feedback='';selected=null;fn();
  }
  function mapView(){
   if(pendingGlobe('w29'))return globeAward('w29',pendingAreaGlobe('secret')?'secret':null,mapView);
@@ -272,7 +273,7 @@ const candyWorld = (() => {
   activeArea='secret';reviewing=false;
   normalize();
   recipeId=null;ingredients=new Set();bookOpen=false;recipePage=0;pickedMaterial=null;design=[0,0,0];designHistory=[];
-  feedback='';selected=null;removing=false;takeOrder=null;hint=false;collectionPage=0;
+  feedback='';selected=null;takeOrder=null;hint=false;collectionPage=0;
   mapView();
  }
  function recipeScreen(id){
@@ -304,13 +305,14 @@ const candyWorld = (() => {
    book.append(page);
   }
   const turn=offset=>{recipePage+=offset;book.remove();recipeBook(screen);};
-  const prev=plain('‹',()=>turn(-1)),next=plain('›',()=>turn(1));
+  const prev=plain('‹',()=>turn(-1),'book-edge cw-book-prev'),next=plain('›',()=>turn(1),'book-edge cw-book-next');
   prev.setAttribute('aria-label','前のレシピ');next.setAttribute('aria-label','次のレシピ');
   prev.disabled=recipePage===0;next.disabled=(recipePage+1)*2>=candyRecipes.length;
   const close=plain('本を とじる',()=>{bookOpen=false;book.remove();screen.querySelector('.cw-closed-book').focus();});
-  const pages=row(prev,el('span',`${recipePage+1} / ${Math.ceil(candyRecipes.length/2)}`),next,close);
-  pages.classList.add('cw-book-controls');
-  book.append(pages);
+  const controls=row(close);
+  controls.classList.add('cw-book-controls');
+  book.append(prev,next,controls);
+  book.setAttribute('aria-label',`お菓子のレシピ本 ${recipePage+1} / ${Math.ceil(candyRecipes.length/2)}`);
   screen.append(book);
   (prev.disabled?next:prev).focus({preventScroll:true});
  }
@@ -494,11 +496,7 @@ const candyWorld = (() => {
    row(plain('お店に 飾る',()=>screenChange(shop),'primary'),plain('図鑑を見る',()=>screenChange(collection)),plain('もう一度 作る',workshop)));
  }
  function cakePart(group,value){
-  if(group===2&&value===8){
-   const fruit=el('span',undefined,'cw-fruit-mix');
-   for(const id of [5,0,6,7])fruit.append(image('party','2-'+id));
-   return fruit;
-  }
+  if(group===2&&value===8)return image('party','2-8');
   const recolor=group<2&&value===3;
   const layer=image('party',group+'-'+(recolor?0:value));
   if(recolor)layer.classList.add(group===0?'cw-matcha-sponge':'cw-chocolate-cream');
@@ -508,12 +506,14 @@ const candyWorld = (() => {
   const cake=el('div',undefined,'cw-cake');
   cake.setAttribute('role','img');
   cake.setAttribute('aria-label',parts.map((value,group)=>candyCakeParts[group][1][value]).join('・'));
+  const stack=el('div',undefined,'cw-cake-stack');
   for(const [group,value] of parts.entries()){
    const layer=cakePart(group,value);
    layer.classList.add('cw-layer','cw-layer-'+group);
    if(group===2&&[3,4].includes(value))layer.classList.add('cw-layer-sprinkles');
-   cake.append(layer);
+   stack.append(layer);
   }
+  cake.append(stack);
   return cake;
  }
  function decorate(){
@@ -620,7 +620,7 @@ const candyWorld = (() => {
   if(index>=0)return {name:'自由ケーキ '+(index+1),art:cakeArt(bag().cakes[index]),count:1};
   return null;
  }
- function shop(){
+ function shop(scrollLeft=0){
   const screen=shell('自分のお菓子屋さん','shop');
   screen.classList.add('cw-shop');
   const slots=shopUnlocked()?candyShopSlots:candyShopSlots.slice(0,6);
@@ -628,23 +628,18 @@ const candyWorld = (() => {
    const id=bag().displays[i], item=product(id);
    const slot=plain('',()=>setDisplay(i),'slot');
    if(i>=6)slot.classList.add('cw-slot-side');
-   slot.setAttribute('aria-label',`展示 ${i+1} ${item?.name||'空き'}`);
+   slot.setAttribute('aria-label',item?`${item.name}を 棚から 片付ける`:`展示 ${i+1} 空き`);
    if(item)slot.append(item.art);
    else if(selected)slot.append(el('span','＋'));
-   slot.disabled=removing?!item:!selected;
+   slot.disabled=!item&&!selected;
    position(slot,spot);screen.append(slot);
   }
   const box=el('section',undefined,'cw-shop-panel');
   screen.append(box);
   const actions=row();
-  const remove=plain(removing?'片付けを やめる':'片付ける',()=>{
-   selected=null;removing=!removing;feedback='';shop();
-  });
-  remove.disabled=!bag().displays.some(Boolean);
-  actions.append(remove);
   if(shopUnlocked())actions.append(plain('注文を 見る',()=>screenChange(orders)));
   const ids=[...candyRecipes.filter(({id})=>bag().goods[id]>0).map(({id})=>id),...bag().cakes.map(cakeKey)];
-  const hint=removing?'片付ける場所を タップ。':selected?'飾る場所を タップ。':ids.length?'飾りたいお菓子を えらぼう。':'工房で お菓子を 作ると 飾れるよ。';
+  const hint=selected?'空いている場所を タップ。':ids.length?'飾りたいお菓子を えらぼう。棚のお菓子を タップすると 片付けられるよ。':'工房で お菓子を 作ると 飾れるよ。';
   const message=el('p',feedback||hint);
   message.setAttribute('role','status');
   actions.prepend(message);
@@ -654,21 +649,18 @@ const candyWorld = (() => {
   for(const id of ids){
    const item=product(id);
    const choice=plain('',()=>{
-    removing=false;
     selected=selected===id?null:id;
-    const left=list.scrollLeft;
-    feedback='';shop();
-    app.querySelector('.cw-shop-panel .cw-tray').scrollLeft=left;
+    feedback='';shop(list.scrollLeft);
    },'item');
    choice.setAttribute('aria-pressed',String(selected===id));
    choice.append(item.art,el('span',item.name));
    list.append(choice);
   }
-  if(ids.length)box.append(list);
+  if(ids.length){box.append(list);list.scrollLeft=scrollLeft;}
   else actions.append(plain('工房へ',workshop,'primary'));
  }
  function setDisplay(index){
-  if(removing){
+  if(bag().displays[index]){
    bag().displays[index]=null;
    feedback='片付けました。';
   }else if(selected){
@@ -679,9 +671,10 @@ const candyWorld = (() => {
    if(displays[index]!==selected&&copies>=piece.count)displays[displays.indexOf(selected)]=null;
    displays[index]=selected;
    feedback='お店に 飾ったよ！';
+   selected=null;
   }else return;
-  selected=null;removing=false;
-  save();playCue('item');shop();
+  const scrollLeft=app.querySelector('.cw-shop-panel .cw-tray')?.scrollLeft||0;
+  save();playCue('item');shop(scrollLeft);
  }
  function orders(){
   if(!shopUnlocked())return shop();
@@ -719,7 +712,7 @@ const candyWorld = (() => {
   box.append(art,el('h3',recipe.name),hasSpare()?serve:plain('工房で 作る',()=>recipeScreen(recipe.id)));
 
  }
- return {open,stopMusic};
+ return {open,stopMusic,setResting(value){resting=value;updateMusic();}};
 })();
 
 function world29(){

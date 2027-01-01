@@ -674,3 +674,23 @@ body[data-animation=on] .cw-award-reveal { animation:cw-award-arrival .55s ease-
  .cw-shop-panel .cw-item { height:clamp(45px,13dvh,70px); grid-template-rows:minmax(0,1fr) 1.2em; }
  .cw-shop-panel .cw-item > span { font-size:clamp(.56rem,2vmin,.8rem); }
 }
+
+.cw-open-book { padding-inline:clamp(35px,4vw,72px); }
+.cw-workshop .cw-book-edge {
+ position:absolute; top:50%; transform:translateY(-50%); z-index:1;
+ width:clamp(30px,3.3vw,55px); min-height:48px; padding:0;
+ background:#fff4dbd9; color:#694530; font-size:clamp(25px,4vmin,42px); line-height:1;
+}
+.cw-book-prev { left:.22em; }
+.cw-book-next { right:.22em; }
+.cw-cake { container-type:size; display:grid; place-items:end center; }
+.cw-cake-stack {
+ position:relative;
+ width:min(100cqw,106cqh);
+ aspect-ratio:1.06;
+}
+.cw-shop-panel .cw-item > .cw-cake {
+ min-height:0; height:100%; width:100%; align-self:stretch;
+}
+.cw-shop-panel .cw-item > .cw-cake .cw-cake-stack { width:min(94cqw,100cqh); }
+.cw-chocolate-cream { filter:grayscale(1) sepia(1) saturate(2.65) hue-rotate(-13deg) brightness(.47); }
