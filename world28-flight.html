@@ -1081,6 +1081,7 @@ function answer(){
   rejectShot(kind);
   return;
  }
+ host?.correctAnswer?.();
  fly();
 }
 byId('form').addEventListener('submit',event=>{

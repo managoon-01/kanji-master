@@ -1,12 +1,42 @@
 'use strict';
 
 // All times are measured in the visible app. The rest deadline continues while away.
-(() => {
+const studyRhythm=(() => {
  const nudgeAfter=90_000;
  const restAfter=600_000;
  const restLength=60_000;
  let last=performance.now(), used=0, withoutStudy=0;
- let overlay=null, rest=null;
+ let overlay=null, rest=null, studyRequired=false;
+ const gateKey='kanji-master-study-required';
+ try{studyRequired=sessionStorage.getItem(gateKey)==='1';}catch{}
+
+ function setStudyRequired(value){
+  studyRequired=value;
+  try{
+   if(value)sessionStorage.setItem(gateKey,'1');
+   else sessionStorage.removeItem(gateKey);
+  }catch{}
+ }
+
+ function confirmAnswer(){
+  if(studyRequired){setStudyRequired(false);withoutStudy=0;}
+ }
+
+ function allowPlay(){
+  if(!studyRequired)return true;
+  if(document.querySelector('.study-play-notice[open]'))return false;
+  const dialog=el('dialog',undefined,'study-rhythm-dialog study-play-notice');
+  const title=el('h2','先に ステージで 学習しよう');
+  title.id='study-play-notice-title';
+  dialog.setAttribute('aria-labelledby',title.id);
+  const close=btn('わかった',()=>dialog.close());
+  close.autofocus=true;
+  dialog.append(title,el('p','漢字の問題に １問 正解すると、また 遊べるよ。'),close);
+  dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+  document.body.append(dialog);
+  dialog.showModal();
+  return false;
+ }
 
  function onStudyScreen(){
   if(app.classList.contains('settingsview')||app.querySelector('.secret-settings-dialog[open]'))return false;
@@ -54,6 +84,7 @@
  }
 
  function nudge(){
+  setStudyRequired(true);
   const dialog=show('そろそろ 漢字の 学習にもどらない？');
   const go=btn('漢字の 学習へ',()=>{
    withoutStudy=0;
@@ -125,7 +156,7 @@
   if(onStudyScreen()||document.body.classList.contains('titlepage'))withoutStudy=0;
   else if(!overlay)withoutStudy+=elapsed;
   if(used>=restAfter){beginRest();return;}
-  if(withoutStudy>=nudgeAfter&&!overlay)nudge();
+  if(withoutStudy>=nudgeAfter&&!overlay&&!studyRequired)nudge();
  }
 
  document.addEventListener('visibilitychange',()=>{
@@ -133,4 +164,5 @@
   if(rest)updateRest();
  });
  setInterval(update,250);
+ return {allowPlay,confirmAnswer};
 })();

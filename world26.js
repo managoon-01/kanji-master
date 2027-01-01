@@ -1026,6 +1026,7 @@ function answer(node,char){
    return;
   }
   busy=true;
+  studyRhythm.confirmAnswer();
   for(const selected of $('pool').querySelectorAll('.selected'))selected.classList.add('pop');
   $('feedback').dataset.correct='true';
   $('feedback').textContent='';
@@ -1040,6 +1041,7 @@ function answer(node,char){
  }
  busy=true;
  const right=char===target;
+ if(right)studyRhythm.confirmAnswer();
  node.classList.add('pop');node.disabled=true;
  $('feedback').dataset.correct=String(right);
  $('feedback').textContent=right?(item.word?item.word+'（'+item.reading+'）　正解！':'正解！'):'もう一度考えてみよう。';

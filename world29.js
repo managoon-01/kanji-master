@@ -203,7 +203,7 @@ const candyWorld = (() => {
     if(bag().run!==run||run.answered)return;
     const ok=answer===correct;
     logAnswer(run.level,questionIndex,ok);
-    if(ok)run.answered=true;
+    if(ok){run.answered=true;studyRhythm.confirmAnswer();}
     feedback=ok?'せいかい！':'もう一度 えらんでみよう。';
     save();playCue(ok?'correct':'wrong');quiz(ok);
    },'answer');
@@ -318,6 +318,7 @@ const candyWorld = (() => {
   (prev.disabled?next:prev).focus({preventScroll:true});
  }
  function workshop(){
+  if(!studyRhythm.allowPlay())return;
   const recipe=recipeById.get(recipeId);
   const leave=()=>{recipeId=null;ingredients.clear();bookOpen=false;pickedMaterial=null;mapView();};
   const screen=shell('お菓子工房','workshop-shelf',{previous:leave});
@@ -580,6 +581,7 @@ const candyWorld = (() => {
   box.append(showing,options);
  }
  function collection(){
+  if(!studyRhythm.allowPlay())return;
   const screen=shell('お菓子図鑑','workshop');
   screen.classList.add('cw-collection');
   const recipes=candyRecipes.filter(({id})=>bag().found.includes(id));
@@ -639,6 +641,7 @@ const candyWorld = (() => {
   return null;
  }
  function shop(scrollLeft=0){
+  if(!studyRhythm.allowPlay())return;
   const screen=shell('自分のお菓子屋さん','shop');
   screen.classList.add('cw-shop');
   const slots=shopUnlocked()?candyShopSlots:candyShopSlots.slice(0,6);

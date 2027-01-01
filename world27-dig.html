@@ -408,6 +408,7 @@ function answer(tile){
  if(busy)return;
  if(!tile){message('はじめに 漢字の石をえらぼう。');return;}
  if(tile.textContent!==round[current][0]){message('ちがう石みたい。もう一度 えらぼう。','wrong');return;}
+ host?.correctAnswer?.();
  busy=true;byId('slab-label').textContent='';
  const from=Math.floor(current*pieces.length/round.length);
  current++;

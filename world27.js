@@ -12,7 +12,7 @@ function world27() {
 
  const frame = el('iframe');
  frame.title = 'WORLD 27 恐竜 古生物発掘隊';
- frame.src = 'world27-dig.html?v=d35822df3b4e';
+ frame.src = 'world27-dig.html?v=68351b5baad7';
  frame.allow = 'autoplay';
  Object.assign(frame.style, {
   position: 'fixed', inset: '0', width: '100%', height: '100%',
@@ -36,6 +36,7 @@ function connectWorld27(child) {
   volume: Number(cfg().volume) / 100,
   animation: cfg().animation,
   wallet:()=>secretWallet(child.document),
+  correctAnswer(){if(active())studyRhythm.confirmAnswer();},
   settings(syncSound,restoreFocus) {
    if (active()) secretSettings(()=>syncSound(cfg().sound),()=>{
     if(active())restoreFocus();
