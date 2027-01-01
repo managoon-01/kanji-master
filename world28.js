@@ -42,11 +42,19 @@ function connectWorld28(child) {
   exit() {
    if (active()) areaEntry('secret');
   },
+  finishTimeAttack({seconds,correct}={}) {
+   if(!active()||!ids.every(id=>state.cleared.includes(id)))return 0;
+   if(![60,180,300].includes(seconds)||!Number.isInteger(correct)||correct<5)return 0;
+   const earned=awardDailyStars('challenge','space-time-attack:'+seconds);
+   if(earned)save();
+   return earned;
+  },
   stageClear(index) {
    if (!active() || !Number.isInteger(index) || !ids[index]) return;
    if (!ids.slice(0, index).every(id => state.cleared.includes(id))) return;
    studyRhythm.confirmStageClear();
    if (index === ids.length - 1) {
+    if (state.cleared.includes(ids[index])){earnClear(ids[index]);return;}
     if (!state.cleared.includes(ids[index]) && state.world28ReturnPending !== true) {
      state.world28ReturnPending = true;
      save();

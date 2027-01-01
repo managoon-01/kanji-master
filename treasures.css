@@ -269,10 +269,9 @@
 .garden-zone-lawn { --item-width: 8%; --item-height: 16%; }
 .garden-zone-pathside { --item-width: 8%; --item-height: 15%; }
 .garden-zone-pond { --item-width: 6%; --item-height: 10%; z-index: 1; }
-.garden-zone-lawn .garden-target:nth-child(1) { --x: 33%; --y: 71%; }
+.garden-zone-lawn .garden-target:nth-child(1) { --x: 32%; --y: 71.7%; }
 .garden-zone-lawn .garden-target:nth-child(2) { --x: 59.5%; --y: 63%; }
 .garden-zone-lawn .garden-target:nth-child(3) { --x: 87%; --y: 74%; }
-.garden-zone-pathside .garden-target:nth-child(1) { --x: 32.6%; --y: 49%; }
 .garden-zone-pathside .garden-target:nth-child(2) { --x: 59%; --y: 75%; --ground-angle: 14deg; }
 .garden-zone-pond .garden-target:nth-child(1) { --x: 75.8%; --y: 48.8%; }
 .garden-zone-pond .garden-target:nth-child(2) { --x: 80.2%; --y: 49.9%; }
@@ -296,7 +295,7 @@
 }
 .garden-zone .garden-bridge img { transform: rotate(var(--ground-angle,-8deg)); }
 .garden-zone .garden-paving img {
-  transform: rotate(var(--ground-angle,-12deg)) scaleY(.65);
+  transform: scaleY(.58) rotate(var(--paving-heading,-8deg));
   filter: drop-shadow(0 1px 1px #37240e4d);
 }
 .garden-zone-pond .garden-target-filled { transform: translate(-50%,-82%); }
@@ -454,7 +453,7 @@ body.worldmap #app:has(> .room-garden) {
 .garden-zone-pond .garden-target-ready:not(.garden-target-filled) { width: clamp(16px,2.2cqw,34px); }
 .garden-picker-item[draggable], .garden-target[draggable] { cursor: grab; }
 .garden-dragging .garden-drop-hover { box-shadow: 0 0 0 3px #ffd669; z-index: 4; }
-.garden-dragging .garden-target-filled:not(.garden-target-ready) { pointer-events: none; }
+.garden-placing .garden-target-filled:not(.garden-target-ready) { pointer-events: none; }
 
 .garden-zone-tools { --ground-angle: -7deg; }
 .garden-zone-lawn .garden-target:nth-child(1) { --ground-angle: -9deg; }
@@ -484,21 +483,21 @@ body.worldmap #app:has(> .room-garden) {
   object-fit: fill;
 }
 .garden-vegetable-bed { left: 12.7%; top: 52.1%; width: 19.8%; height: 15.8%; }
-.garden-wooden-planter { left: 32.5%; top: 49.4%; width: 14.8%; height: 11%; }
+.garden-wooden-planter { left: 13.3%; top: 41.2%; width: 12.4%; height: 10.4%; }
 .garden-zone-planter .garden-target:nth-child(1) { --x: 19.9%; --y: 62.6%; }
 .garden-zone-planter .garden-target:nth-child(2) { --x: 23.1%; --y: 59%; }
 .garden-zone-planter .garden-target:nth-child(3) { --x: 28.4%; --y: 60.2%; }
 .garden-zone-planter .garden-target:nth-child(4) { --x: 17.1%; --y: 61%; }
 .garden-zone-planter .garden-target:nth-child(5) { --x: 24.5%; --y: 64.4%; }
 .garden-zone-raised { --item-width: 4.8%; --item-height: 10%; }
-.garden-zone-raised .garden-target:nth-child(1) { --x: 36.5%; --y: 56.7%; }
-.garden-zone-raised .garden-target:nth-child(2) { --x: 40.4%; --y: 55.1%; }
-.garden-zone-raised .garden-target:nth-child(3) { --x: 43.9%; --y: 53.9%; }
+.garden-zone-raised .garden-target:nth-child(1) { --x: 16.6%; --y: 48.1%; }
+.garden-zone-raised .garden-target:nth-child(2) { --x: 19.9%; --y: 46.7%; }
+.garden-zone-raised .garden-target:nth-child(3) { --x: 23%; --y: 45.6%; }
 .garden-zone-lawn .garden-target:nth-child(4) { --x: 50%; --y: 59.5%; --ground-angle: 2deg; }
-.garden-zone-lawn .garden-target:nth-child(5) { --x: 29.8%; --y: 77%; --ground-angle: -8deg; }
+.garden-zone-lawn .garden-target:nth-child(5) { --x: 25.8%; --y: 79.5%; --ground-angle: -8deg; }
 .garden-zone-lawn .garden-target:nth-child(6) { --x: 62.6%; --y: 51%; --ground-angle: 2deg; }
 .garden-zone-lawn .garden-target:nth-child(7) { --x: 92%; --y: 56.4%; --ground-angle: 9deg; }
-.garden-zone-lawn .garden-target:nth-child(8) { --x: 53.6%; --y: 83%; --ground-angle: 0deg; }
+.garden-zone-lawn .garden-target:nth-child(8) { --x: 51.7%; --y: 81.5%; --ground-angle: 0deg; }
 .garden-zone-tree { --item-width: 4.3%; --item-height: 8%; }
 .garden-zone-tree .garden-target:nth-child(1) { --x: 9.5%; --y: 48.4%; }
 .garden-zone-tree .garden-target:nth-child(2) { --x: 89%; --y: 24.1%; }
@@ -551,4 +550,68 @@ body.worldmap #app:has(> .room-garden) {
 }
 @media (prefers-reduced-motion: reduce) {
  .garden-flames { animation: none; }
+}
+
+
+/* Additional anchors in the marked lawn areas, including the foreground. */
+.garden-zone-lawn .garden-target:nth-child(9) { --x: 54%; --y: 40.5%; }
+.garden-zone-lawn .garden-target:nth-child(10) { --x: 70%; --y: 34.2%; }
+.garden-zone-lawn .garden-target:nth-child(11) { --x: 77.5%; --y: 35.5%; }
+.garden-zone-lawn .garden-target:nth-child(12) { --x: 86%; --y: 39.9%; }
+.garden-zone-lawn .garden-target:nth-child(13) { --x: 38.5%; --y: 84.5%; }
+.garden-zone-lawn .garden-target:nth-child(14) { --x: 48.7%; --y: 91.9%; }
+.garden-zone-lawn .garden-target:nth-child(15) { --x: 62%; --y: 88.8%; }
+.garden-zone-lawn .garden-target:nth-child(16) { --x: 17%; --y: 93.5%; }
+.garden-zone-lawn .garden-target:nth-child(17) { --x: 33.6%; --y: 91%; }
+.garden-zone-lawn .garden-target:nth-child(18) { --x: 77.3%; --y: 93.5%; }
+.garden-zone-lawn .garden-target:nth-child(19) { --x: 88%; --y: 93.3%; }
+.garden-zone .garden-target-filled[data-garden-item="2-19"] {
+  --item-width: 5.8%;
+  --item-height: 10.7%;
+}
+.garden-dragging .garden-controls-open {
+  opacity: 0;
+  pointer-events: none;
+}
+.garden-dragging .garden-controls-open * { pointer-events: none; }
+
+
+.garden-target-filled .treasure-picture {
+ scale: var(--perspective-scale, 1);
+ rotate: var(--perspective-roll, 0deg);
+}
+.garden-picker-item { touch-action: pan-x; cursor: grab; user-select: none; }
+.garden-target-filled { touch-action: none; cursor: grab; user-select: none; }
+.garden-drag-ghost {
+ position: fixed;
+ z-index: 10000;
+ pointer-events: none;
+ inset: 0 auto auto 0;
+ width: clamp(50px,8vw,118px);
+ height: clamp(50px,8vw,118px);
+ object-fit: contain;
+ transform: translate(-50%,-62%);
+ filter: drop-shadow(0 6px 6px #35231080);
+}
+
+.garden-zone-lawn .garden-target:nth-child(20) { --x: 45.5%; --y: 47.7%; }
+.garden-zone-lawn .garden-target:nth-child(21) { --x: 38.1%; --y: 54%; }
+.garden-zone-lawn .garden-target:nth-child(22) { --x: 42.2%; --y: 60.5%; }
+
+.garden-zone-lawn .garden-target:nth-child(5),
+.garden-zone-lawn .garden-target:nth-child(13),
+.garden-zone-lawn .garden-target:nth-child(21) { --path-heading: 90deg; }
+.garden-zone-lawn .garden-target:nth-child(8),
+.garden-zone-lawn .garden-target:nth-child(14),
+.garden-zone-lawn .garden-target:nth-child(22) { --path-heading: 0deg; }
+.garden-zone-pathside .garden-target:nth-child(2) { --path-heading: 35deg; }
+
+.garden-target[data-garden-item="2-4"] img,
+.garden-target[data-garden-item="2-14"] img {
+ transform: scaleX(var(--fixture-facing, 1));
+}
+.garden-target[data-garden-item="2-7"] img,
+.garden-target[data-garden-item="2-12"] img,
+.garden-target[data-garden-item="2-18"] img {
+ transform: none;
 }

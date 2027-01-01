@@ -24,3 +24,18 @@
  content:""; position:absolute; z-index:-1; inset:9%; border-radius:50%; background:#fbf8e9;
 }
 .study-rest-timer strong { font-size:clamp(1.65rem,4vw,2.5rem); font-variant-numeric:tabular-nums; }
+
+.review-shelf > .review-star-progress {
+ position: absolute;
+ z-index: 2;
+ bottom: 5.5%;
+ left: 50%;
+ transform: translateX(-50%);
+ margin: 0;
+ padding: .24em .7em;
+ border-radius: .55em;
+ background: #f5e0ac;
+ color: #583a20;
+ white-space: nowrap;
+ font-size: clamp(10px, 1.2vw, 16px);
+}
