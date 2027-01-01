@@ -11,7 +11,7 @@ function world28() {
 
  const frame = el('iframe');
  frame.title = 'WORLD 28 宇宙 星の航路';
- frame.src = 'world28-flight.html?v=af44a46d4bfe';
+ frame.src = 'world28-flight.html?v=211a7f2bacac';
  frame.allow = 'autoplay';
  Object.assign(frame.style, {
   position: 'fixed', inset: '0', width: '100%', height: '100%',
@@ -33,6 +33,7 @@ function connectWorld28(child) {
   sound: cfg().sound,
   volume: Number(cfg().volume) / 100,
   animation: cfg().animation,
+  wallet:()=>secretWallet(child.document),
   settings(syncSound,restoreFocus) {
    if (active()) secretSettings(()=>syncSound(cfg().sound),()=>{
     if(active())restoreFocus();

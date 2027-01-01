@@ -101,7 +101,7 @@ body[data-screen=map] header #sound{pointer-events:auto}
 @media(max-width:650px){.survey{min-width:27px;min-height:27px;padding:2px}.survey .num{width:21px;height:21px}.map-head{gap:4px}.map-head h2{font-size:12px}}
 .header-actions{display:flex;gap:6px;align-items:center}.header-actions button{pointer-events:auto}
 body.no-motion *,body.no-motion *::before,body.no-motion *::after{animation:none!important;transition:none!important}
-</style><link rel="stylesheet" href="secret-nav.css?v=c96697dd7692"></head>
+</style><link rel="stylesheet" href="secret-nav.css?v=62a55a228f51"></head>
 <body data-screen="map"><main>
 <header>
  <button id="exit" class="secret-nav-control" type="button" hidden><img src="assets/icons/back.png" alt="">もどる</button>
@@ -489,6 +489,7 @@ const configure=byId('configure');
 if(host){
  document.querySelector('header').classList.add('secret-nav-header');
  byId('back').hidden=true;
+ configure.before(host.wallet());
  configure.hidden=false;
  configure.onclick=()=>host.settings(setSound,()=>configure.focus());
 }

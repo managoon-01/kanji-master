@@ -158,7 +158,7 @@ main > header h1{font-size:clamp(17px,2.8vw,32px)}
 .reward-panel p{font-size:clamp(13px,2.5vmin,18px);margin:0 0 8px}
 #close-reward{border-color:#bb8b40;color:#231b2d;background:linear-gradient(#fff4c6,#e5b965);min-height:38px;padding:6px 22px}
 </style>
-<link rel="stylesheet" href="secret-nav.css?v=c96697dd7692">
+<link rel="stylesheet" href="secret-nav.css?v=62a55a228f51">
 </head>
 <body>
 <main>
@@ -265,6 +265,7 @@ const configure=byId('configure');
 if(host){
  document.querySelector('header').classList.add('secret-nav-header');
  audioToggle.hidden=true;
+ configure.before(host.wallet());
  configure.hidden=false;
  configure.onclick=()=>host.settings(setSound,()=>configure.focus());
 }

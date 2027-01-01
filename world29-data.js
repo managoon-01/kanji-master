@@ -98,9 +98,9 @@ const candyRecipes = [
 ].map(([id,name,action,materials],index)=>({id,name,action,materials,stage:Math.floor(index/2)}));
 
 const candyCakeParts = [
- ['生地',['プレーン','チョコ','いちご']],
- ['クリーム',['生クリーム','いちご','抹茶']],
- ['トッピング',['いちご','チョコ','お花','カラフルシュガー','アラザン','マスカット','ブルーベリー','ラズベリー']]
+ ['生地',['プレーン','チョコ','いちご','抹茶']],
+ ['クリーム',['生クリーム','いちご','抹茶','チョコクリーム']],
+ ['トッピング',['いちご','チョコ','お花','カラフルシュガー','アラザン','マスカット','ブルーベリー','ラズベリー','フルーツミックス']]
 ];
 
 // The first eight positions keep their saved display indices.
@@ -108,4 +108,3 @@ const candyShopSlots = [
  [19,50],[36,50],[53,50],[19,68],[36,68],[53,68],[81,45],[81,64],
  [73,31],[81,31],[89,31],[73,45],[89,45],[73,63],[89,63]
 ];
-const candyOrderRecipes = ['butter-cookie','strawberry-tart','star-cake'];

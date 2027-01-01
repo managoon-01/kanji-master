@@ -1065,11 +1065,13 @@ $('sea-back-slot').replaceWith(secretControl('もどる','back',()=>{
  if(root.classList.contains('map-open'))areaEntry('secret');
  else shelf(true);
 }));
-$('sea-settings-slot').replaceWith(secretControl('設定','settings',()=>secretSettings(()=>{
+const right=el('div',undefined,'secret-nav-right');
+right.append(secretWallet(),secretControl('設定','settings',()=>secretSettings(()=>{
  sound=cfg().sound;
  if(!sound){endMusic();stopAudio();}
  else if(playing)startMusic();
 })));
+$('sea-settings-slot').replaceWith(right);
 root.classList.toggle('still',forceStill);
 $('motion').textContent=forceStill?'泡を動かす':'泡を止める';
 $('motion').setAttribute('aria-pressed',String(forceStill));

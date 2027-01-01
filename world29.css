@@ -544,3 +544,133 @@ body[data-animation=on] .cw-award-reveal { animation:cw-award-arrival .55s ease-
  .cw-recipe-pick img { height:clamp(40px,9vh,85px); }
  .cw-open-book { bottom:5%; }
 }
+
+.cw-workshop .cw-closed-book {
+ display:grid; place-items:center;
+ left:10%; top:72%; width:clamp(104px,18vw,258px); height:clamp(56px,19dvh,175px);
+ background:transparent url("assets/world29/recipe-book-cover.webp") center/contain no-repeat;
+ border:0; box-shadow:none; transform:none;
+ filter:drop-shadow(0 6px 5px #381e1c85);
+}
+.cw-workshop .cw-closed-book span {
+ display:inline-block; padding:.05em .28em; color:#fff3ce; background:#59282be4; border-radius:.3em;
+}
+.cw-workshop .cw-decoration-link { top:37%; left:39%; width:12%; height:16%; }
+.cw-pantry-shelf {
+ inset:29.8% 18.4% 55.1% 58.1%;
+ z-index:2;
+}
+.cw-pantry-note { position:absolute; inset:calc(100% + .15rem) auto auto 0; }
+.cw-pantry-rack {
+ width:100%; height:100%; box-sizing:border-box;
+ grid-template-columns:repeat(5,minmax(0,1fr));
+ grid-template-rows:repeat(3,minmax(0,1fr));
+ gap:0; padding:0; border:0; background:none;
+}
+.cw-workshop .cw-shelf-ingredient {
+ position:relative; display:flex; align-items:end; justify-content:center;
+ min-height:0; height:100%; border:0; border-radius:.22em;
+}
+.cw-shelf-ingredient img { width:94%; height:96%; object-position:center bottom; }
+.cw-shelf-ingredient:has(.cw-ingredient-count:not([hidden])) { z-index:2; }
+.cw-ingredient-count {
+ position:absolute; inset:auto auto 4%; left:50%; transform:translateX(-50%);
+ max-width:min(30vw,10rem); width:max-content; padding:.1em .35em;
+ border-radius:.3em; box-shadow:0 1px 5px #34211d77;
+ background:#fff4dc; color:#412820; font-size:clamp(.58rem,1.75vmin,.9rem);
+ pointer-events:none;
+}
+.cw-ingredient-count[hidden],.cw-pantry-note[hidden] { display:none; }
+
+.cw-open-book {
+ left:12%; right:12%; bottom:7%; gap:0;
+ overflow:hidden; padding:.6em .65em .45em;
+ border:3px solid #724333; border-radius:5% 5% 8% 8% / 11% 11% 12% 12%;
+ background:repeating-linear-gradient(0deg,#d9ba88 0px,#ebe0b9 1px,#d0ab78 2px,#f0dfb2 4px);
+ box-shadow:0 .42em 0 #6e4330,0 .85em 1.25em #4526198a,inset 0 .35em 0 #f5e4bc;
+}
+.cw-book-page {
+ position:relative; padding:1.2em .7em .9em;
+ border-radius:9% 4% 4% 11% / 9% 4% 7% 12%;
+ background:linear-gradient(90deg,#eddbb2 0%,#fff5d9 9%,#fff4d9 86%,#ddc79e 98%,#ae895e);
+ box-shadow:inset 0 0 .8em #ab783c4a;
+}
+.cw-book-page + .cw-book-page {
+ border-radius:4% 9% 11% 4% / 4% 9% 12% 7%;
+ background:linear-gradient(90deg,#b88f61,#dfc69a 5%,#fff4d9 17%,#fff5d9 89%,#eddbb2);
+}
+.cw-workshop .cw-recipe-pick {
+ border-color:transparent; background:transparent;
+ border-radius:.35em; padding:.18em;
+}
+.cw-workshop .cw-recipe-pick:hover,.cw-workshop .cw-recipe-pick:focus-visible {
+ background:#f6e5bb; border-color:#b68c62;
+}
+.cw-recipe-ingredients li { grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto; }
+.cw-book-controls { background:#fff2cfad; margin:.3em auto 0; padding:.18em .5em; border-radius:.45em; }
+
+.cw-workshop .cw-bowl { overflow:hidden; isolation:isolate; }
+.cw-bowl::before {
+ inset:0 1% auto; height:48%; box-sizing:border-box;
+ border-width:2px; z-index:0;
+}
+.cw-bowl::after {
+ content:""; position:absolute; inset:16% 1% auto; height:32%;
+ border-bottom:2px solid #f4ede0; border-radius:0 0 50% 50%; pointer-events:none;
+}
+.cw-bowl-fill {
+ position:absolute; inset:0 2% auto; width:auto; height:46%;
+ display:block; border-radius:50%; clip-path:ellipse(49% 49% at 50% 50%); pointer-events:none;
+}
+.cw-bowl-mixture {
+ position:absolute; inset:auto 5% 4%; height:calc(40% + var(--fill-level) * 13%);
+ border-radius:48% 51% 41% 44%; background:
+ radial-gradient(ellipse at 32% 25%,#fff9e773,transparent 58%),
+ radial-gradient(ellipse at 36% 17%,var(--mixture),color-mix(in srgb,var(--mixture),#674733 34%));
+ box-shadow:inset 0 1px 1px #ffe2aeaa;
+}
+.cw-bowl-piece {
+ position:absolute; width:11%; height:22%; border-radius:52% 45% 58% 43%;
+ background:linear-gradient(135deg,#fff6dc6b,var(--piece-color) 52%);
+ box-shadow:1px 1px 2px #3a210996;
+}
+.cw-shape-colored-sugar,.cw-shape-star-sugar {
+ width:8%; height:24%; clip-path:polygon(50% 0%,65% 27%,98% 30%,78% 55%,93% 95%,56% 75%,25% 99%,21% 64%,0 47%,31% 31%);
+}
+.cw-shape-butter { border-radius:2px; }
+.cw-shape-strawberry { border-radius:58% 58% 70% 68% / 40% 40% 70% 70%; }
+.cw-shape-moon-chocolate { border-radius:75% 30% 80% 40%; }
+
+.cw-layer-1 { bottom:34%; }
+.cw-layer-2 { bottom:58%; }
+.cw-layer-sprinkles { bottom:56%; }
+.cw-matcha-sponge { filter:sepia(.75) hue-rotate(30deg) saturate(1.15) brightness(.84); }
+.cw-chocolate-cream { filter:sepia(.85) saturate(1.45) brightness(.60); }
+.cw-fruit-mix {
+ position:relative; display:block; width:90%; height:clamp(29px,5vw,64px);
+}
+.cw-fruit-mix.cw-layer { position:absolute; width:54%; height:28%; }
+.cw-fruit-mix > img { position:absolute; width:47%;height:72%; object-fit:contain; object-position:center bottom; }
+.cw-fruit-mix > img:nth-child(1) { top:5%; left:4%; }
+.cw-fruit-mix > img:nth-child(2) { top:10%; left:28%; }
+.cw-fruit-mix > img:nth-child(3) { top:31%; left:58%; width:36%; }
+.cw-fruit-mix > img:nth-child(4) { top:36%; left:15%; width:40%; }
+.cw-shop-panel { display:flex; flex-direction:column; max-height:29%; overflow:hidden; }
+.cw-shop-panel .cw-row { flex:none; }
+.cw-shop-panel .cw-tray { min-height:0; overflow:auto hidden; }
+.cw-shop-panel .cw-item {
+ display:grid; grid-template-rows:minmax(0,1fr) 2.3em; justify-content:stretch;
+ width:100%; min-width:0; height:clamp(50px,14dvh,119px); gap:.12em;
+}
+.cw-shop-panel .cw-item > img,.cw-shop-panel .cw-item > .cw-cake {
+ justify-self:center; width:100%; max-width:9rem; height:100%; min-height:0; object-fit:contain;
+}
+.cw-shop-panel .cw-item > span { line-height:1.13; }
+@media(max-width:600px) {
+ .cw-open-book { left:5%; right:5%; }
+}
+@media(max-height:440px) {
+ .cw-shop-panel { max-height:29%; }
+ .cw-shop-panel .cw-item { height:clamp(45px,13dvh,70px); grid-template-rows:minmax(0,1fr) 1.2em; }
+ .cw-shop-panel .cw-item > span { font-size:clamp(.56rem,2vmin,.8rem); }
+}

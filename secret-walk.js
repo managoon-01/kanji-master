@@ -36,7 +36,7 @@ function startSecretWalk(level) {
  if (!stillMode) video.src = level.walkVideo;
 
  const toolbar = el('div', undefined, 'secret-walk-toolbar');
- toolbar.classList.add('secret-nav-header');
+ toolbar.classList.add('castle-study-toolbar');
  const heading = el('div',undefined,'secret-nav-heading');
  heading.append(el('h1',level.title));
  const back = secretControl('もどる','back',()=>world(worldId));
@@ -49,7 +49,7 @@ function startSecretWalk(level) {
  const tools=el('div',undefined,'secret-nav-tools');
  tools.append(skip);
  heading.append(tools);
- toolbar.append(back,heading,secretControl('設定','settings',configure));
+ toolbar.append(back,heading);
 
  const panel = el('section', undefined, 'secret-walk-panel');
  panel.hidden = true;
