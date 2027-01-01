@@ -19,7 +19,8 @@ const candyWorld = (() => {
  };
  let recipeId=null, ingredients=new Set(), design=[0,0,0], designHistory=[];
  let selected=null, removing=false, feedback='', hint=false;
- let takeOrder=null;
+ let takeOrder=null, collectionPage=0;
+ const quizMotifs=['fruit-candy','butter-cookie','chocolate-bites','macarons','strawberry-tart','star-cake'];
 
  function normalize(){
   const previous=state.world29||{};
@@ -61,8 +62,11 @@ const candyWorld = (() => {
   document.body.classList.add('world29-view');
   const screen=el('section',undefined,'cw-screen'+(map?' cw-map':''));
   screen.style.setProperty('--cw-scene','url("'+root+background+'.webp")');
-  const top=el('header',undefined,'cw-top');
-  top.append(plain('もどる',previous),el('h1',title),plain('せってい',()=>settings(refresh)));
+  const top=el('div',undefined,'cw-top');
+  const heading=el('div',undefined,'cw-heading');
+  heading.append(el('h1',title));
+  top.append(iconButton('もどる','back',previous,'cw-nav'),heading,
+   iconButton('設定','settings',()=>settings(refresh),'cw-nav'));
   screen.append(top);
   app.append(screen);
   return screen;
@@ -111,7 +115,19 @@ const candyWorld = (() => {
   }
   hint=false;feedback='';quiz();
  }
- function quiz(){
+ function burst(choice,motif){
+  for(let i=0;i<10;i++){
+   const angle=i*Math.PI/5;
+   const piece=image('recipe',motif);
+   piece.className='cw-burst';
+   piece.style.setProperty('--dx',(Math.cos(angle)*(58+i*3)).toFixed(1)+'px');
+   piece.style.setProperty('--dy',(Math.sin(angle)*(50+i*2)).toFixed(1)+'px');
+   piece.style.setProperty('--spin',(i*35-135)+'deg');
+   piece.addEventListener('animationend',()=>piece.remove(),{once:true});
+   choice.append(piece);
+  }
+ }
+ function quiz(showBurst=false){
   const run=bag().run;
   if(!validRun(run))return mapView();
   const stage=candyWorldStages[run.level];
@@ -122,7 +138,9 @@ const candyWorld = (() => {
   const progress=el('progress');
   progress.max=stage.questions.length;progress.value=run.step+Number(run.answered);
   progress.setAttribute('aria-label','正解した問題');
-  box.append(row(el('strong',`${run.step+1} / ${stage.questions.length} 問`),progress));
+  const meter=row(el('strong',`${run.step+1} / ${stage.questions.length} 問`),progress);
+  meter.classList.add('cw-quiz-progress');
+  screen.querySelector('.cw-heading').append(meter);
   const question=el('h2');
   // A reading question itself never reveals the reading of the character being tested.
   const readings={雪:'ゆき',生地:'きじ',点:'てん',夜空:'よぞら',赤:'あか',光:'ひか',字:'じ',前:'まえ',丸:'まる',入:'い'};
@@ -138,27 +156,43 @@ const candyWorld = (() => {
   box.append(question);
   const choices=[...wrong];choices.splice((questionIndex+run.level+1)%3,0,correct);
   const buttons=el('div',undefined,'cw-answers');
+  const motif=quizMotifs[run.level];
+  let correctChoice;
   for(const answer of choices){
-   const choice=plain(answer,()=>{
+   const choice=plain('',()=>{
     if(bag().run!==run||run.answered)return;
     const ok=answer===correct;
     logAnswer(run.level,questionIndex,ok);
     if(ok)run.answered=true;
     feedback=ok?'せいかい！':'もう一度 えらんでみよう。';
-    save();playCue(ok?'correct':'wrong');quiz();
-   });
+    save();playCue(ok?'correct':'wrong');quiz(ok);
+   },'answer');
+   const art=image('recipe',motif);
+   art.className='cw-answer-art';
+   choice.append(art,el('span',answer));
    choice.disabled=run.answered;
-   if(run.answered&&answer===correct)choice.classList.add('cw-answer-correct');
+   if(run.answered&&answer===correct){
+    correctChoice=choice;
+    choice.classList.add('cw-answer-correct');
+   }
    buttons.append(choice);
   }
   box.append(buttons);
+  const actions=el('div',undefined,'cw-quiz-actions');
+  const message=el('p',feedback,'cw-status');
+  message.setAttribute('role','status');
+  actions.append(message);
+  box.append(actions);
   if(run.answered){
-   const next=plain(run.step+1===stage.questions.length?'材料を 受け取る':'つぎの問題',()=>advance(run),'primary');
-   box.append(next);next.focus({preventScroll:true});
+   const next=plain(run.step+1===stage.questions.length?'材料を 手に入れる':'つぎの問題',()=>advance(run),'primary');
+   actions.append(next);
+   if(showBurst){
+    next.focus({preventScroll:true});
+    if(config().animation!==false&&!matchMedia('(prefers-reduced-motion: reduce)').matches)burst(correctChoice,motif);
+   }
   }else if(config().rubyMode==='hint'&&!prompt.includes('よみ')){
-   box.append(plain(hint?'ふりがなを けす':'ふりがなの ヒント',()=>{hint=!hint;quiz();}));
+   actions.append(plain(hint?'ふりがなを けす':'ふりがなの ヒント',()=>{hint=!hint;quiz();}));
   }
-  status(box);
  }
  function logAnswer(level,index,ok){
   const id=secretStageIds.w29[level]+':q'+(index+1);
@@ -179,20 +213,21 @@ const candyWorld = (() => {
   earnClear(secretStageIds.w29[run.level]);
   bag().run=null;
   save();playCue(['clear',...rewardCues(before,total())]);
-  earnedMaterials(run.level);
+  earnedMaterials(run.level,true);
  }
- function earnedMaterials(level){
-  const screen=shell('材料を 手に入れたよ！','stage-'+(level+1),{
+ function earnedMaterials(level,reveal=false){
+  const stage=candyWorldStages[level];
+  const screen=shell(stage.title,'stage-'+(level+1),{
    refresh:()=>earnedMaterials(level)
   });
-  const box=panel(screen,'cw-result');
-  const rewards=el('div',undefined,'cw-materials');
-  for(const id of candyWorldStages[level].materials){
-   const card=el('div',undefined,'cw-card');
-   card.append(image('ingredient',id),el('strong',candyIngredients[id]),el('span','＋２'));
-   rewards.append(card);
+  const box=panel(screen,'cw-result cw-award');
+  const rewards=el('div',undefined,'cw-materials cw-award-row'+(reveal?' cw-award-reveal':''));
+  for(const id of stage.materials){
+   const item=el('div',undefined,'cw-award-item');
+   item.append(image('ingredient',id),el('strong',candyIngredients[id]),el('span','＋２'));
+   rewards.append(item);
   }
-  box.append(rewards);
+  box.append(el('h2','材料ゲット！'),rewards);
   if(pendingGlobe('w29')){
    box.append(plain('スノードームを 受け取る',mapView,'primary'));
   }else box.append(row(plain('工房へ',()=>screenChange(workshop),'primary'),plain('マップへ',mapView)));
@@ -203,7 +238,7 @@ const candyWorld = (() => {
   activeArea='secret';reviewing=false;
   normalize();
   recipeId=null;ingredients=new Set();design=[0,0,0];designHistory=[];
-  feedback='';selected=null;removing=false;takeOrder=null;hint=false;
+  feedback='';selected=null;removing=false;takeOrder=null;hint=false;collectionPage=0;
   mapView();
  }
  function recipeScreen(id){
@@ -342,31 +377,43 @@ const candyWorld = (() => {
  }
  function collection(){
   const screen=shell('お菓子図鑑','workshop',{refresh:collection});
-  const box=panel(screen,'cw-craft');
-  box.append(el('h2',`レシピ ${bag().found.length} / ${candyRecipes.length}`));
-  const tray=el('div',undefined,'cw-tray');
-  tray.setAttribute('aria-label','お菓子図鑑の一覧');
-  for(const recipe of candyRecipes){
-   const found=bag().found.includes(recipe.id);
-   const card=plain('',()=>recipeScreen(recipe.id),'item');
-   card.append(image('recipe',recipe.id));
-   card.append(el('strong',found?recipe.name:'？'));
-   if(!found){card.disabled=true;card.classList.add('cw-unknown');card.setAttribute('aria-label','まだ作っていない お菓子');}
-   tray.append(card);
+  screen.classList.add('cw-collection');
+  const recipes=candyRecipes.filter(({id})=>bag().found.includes(id));
+  const entries=[
+   ...recipes.map(recipe=>({name:recipe.name,art:()=>image('recipe',recipe.id),open:()=>recipeScreen(recipe.id)})),
+   ...bag().cakes.map((parts,i)=>({name:'自由ケーキ '+(i+1),art:()=>cakeArt(parts),open:()=>removeCake(parts,i)})),
+  ];
+  const perPage=4;
+  const pages=Math.max(1,Math.ceil(entries.length/perPage));
+  collectionPage=Math.min(collectionPage,pages-1);
+  const table=el('section',undefined,'cw-collection-table');
+  table.setAttribute('aria-label','テーブルに並んだお菓子');
+  const items=el('div',undefined,'cw-collection-items');
+  for(const entry of entries.slice(collectionPage*perPage,(collectionPage+1)*perPage)){
+   const item=plain('',entry.open,'collection-item');
+   item.append(entry.art(),el('span',entry.name));
+   items.append(item);
   }
-  box.append(tray);
-  if(bag().cakes.length){
-   const works=el('div',undefined,'cw-tray');
-   works.setAttribute('aria-label','作品一覧');
-   box.append(el('h2','作品一覧'),works);
-   for(const [i,parts] of bag().cakes.entries()){
-    const card=el('div',undefined,'cw-item');
-    card.append(cakeArt(parts),el('strong','自由ケーキ '+(i+1)),
-     plain('片付ける',()=>removeCake(parts,i)));
-    works.append(card);
+  if(!entries.length)items.append(el('p','お菓子を 作ると、ここに 並ぶよ。','cw-collection-empty'));
+  table.append(items);
+  if(pages>1){
+   for(const [delta,mark,label] of [[-1,'‹','前のお菓子'],[1,'›','次のお菓子']]){
+    const turn=plain(mark,()=>{
+     collectionPage+=delta;collection();
+     const arrows=app.querySelectorAll('.cw-collection-arrow:not(:disabled)');
+     arrows[delta===1?arrows.length-1:0]?.focus({preventScroll:true});
+    },'collection-arrow');
+    turn.setAttribute('aria-label',label);
+    turn.disabled=delta<0?collectionPage===0:collectionPage===pages-1;
+    table.append(turn);
    }
   }
-  status(box);
+  const count=el('p',`レシピ ${recipes.length} / ${candyRecipes.length}　作品 ${bag().cakes.length}`+
+   (pages>1?`　${collectionPage+1} / ${pages} ページ`:''),'cw-collection-count');
+  count.setAttribute('role','status');
+  table.append(count);
+  status(table);
+  screen.append(table);
  }
  function removeCake(parts,index){
   const screen=shell('作品を 片付ける','workshop',{previous:collection,refresh:()=>removeCake(parts,index)});
@@ -394,6 +441,7 @@ const candyWorld = (() => {
   for(const [i,spot] of slots.entries()){
    const id=bag().displays[i], item=product(id);
    const slot=plain('',()=>setDisplay(i),'slot');
+   if(i>=6)slot.classList.add('cw-slot-side');
    slot.setAttribute('aria-label',`展示 ${i+1} ${item?.name||'空き'}`);
    if(item)slot.append(item.art);
    else if(selected)slot.append(el('span','＋'));
@@ -401,7 +449,7 @@ const candyWorld = (() => {
    position(slot,spot);screen.append(slot);
   }
   const box=el('section',undefined,'cw-shop-panel');
-  screen.after(box);
+  screen.append(box);
   const actions=row();
   const remove=plain(removing?'片付けを やめる':'片付ける',()=>{
    selected=null;removing=!removing;feedback='';shop();
@@ -411,7 +459,9 @@ const candyWorld = (() => {
   if(finished())actions.append(plain('注文を 見る',()=>screenChange(orders)));
   const ids=[...candyRecipes.filter(({id})=>bag().goods[id]>0).map(({id})=>id),...bag().cakes.map(cakeKey)];
   const hint=removing?'片付ける場所を タップ。':selected?'飾る場所を タップ。':ids.length?'飾りたいお菓子を えらぼう。':'工房で お菓子を 作ると 飾れるよ。';
-  actions.prepend(el('p',hint));
+  const message=el('p',feedback||hint);
+  message.setAttribute('role','status');
+  actions.prepend(message);
   box.append(actions);
   const list=el('div',undefined,'cw-tray');
   list.setAttribute('aria-label','飾れるお菓子');
@@ -427,8 +477,7 @@ const candyWorld = (() => {
    list.append(choice);
   }
   if(ids.length)box.append(list);
-  else box.append(plain('工房へ',workshop,'primary'));
-  status(box);
+  else actions.append(plain('工房へ',workshop,'primary'));
  }
  function setDisplay(index){
   if(removing){

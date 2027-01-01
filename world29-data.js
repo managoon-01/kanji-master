@@ -103,5 +103,9 @@ const candyCakeParts = [
  ['トッピング',['いちご','チョコ','お花','カラフルシュガー','アラザン','マスカット','ブルーベリー','ラズベリー']]
 ];
 
-const candyShopSlots = [[19,50],[36,50],[53,50],[19,68],[36,68],[53,68],[81,45],[81,64]];
+// The first eight positions keep their saved display indices.
+const candyShopSlots = [
+ [19,50],[36,50],[53,50],[19,68],[36,68],[53,68],[81,45],[81,64],
+ [73,31],[81,31],[89,31],[73,45],[89,45],[73,63],[89,63]
+];
 const candyOrderRecipes = ['butter-cookie','strawberry-tart','star-cake'];
