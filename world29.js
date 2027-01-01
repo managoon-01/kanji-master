@@ -203,7 +203,7 @@ const candyWorld = (() => {
     if(bag().run!==run||run.answered)return;
     const ok=answer===correct;
     logAnswer(run.level,questionIndex,ok);
-    if(ok){run.answered=true;studyRhythm.confirmAnswer();}
+    if(ok)run.answered=true;
     feedback=ok?'せいかい！':'もう一度 えらんでみよう。';
     save();playCue(ok?'correct':'wrong');quiz(ok);
    },'answer');
@@ -248,6 +248,7 @@ const candyWorld = (() => {
   const before=total();
   for(const id of stage.materials)bag().materials[id]+=2;
   earnClear(secretStageIds.w29[run.level]);
+  studyRhythm.confirmStageClear();
   bag().run=null;
   save();playCue(['clear',...rewardCues(before,total())]);
   earnedMaterials(run.level,true);

@@ -11,7 +11,7 @@ function world28() {
 
  const frame = el('iframe');
  frame.title = 'WORLD 28 宇宙 星の航路';
- frame.src = 'world28-flight.html?v=bdd7820a321e';
+ frame.src = 'world28-flight.html?v=a743208fa0e1';
  frame.allow = 'autoplay';
  Object.assign(frame.style, {
   position: 'fixed', inset: '0', width: '100%', height: '100%',
@@ -34,7 +34,6 @@ function connectWorld28(child) {
   volume: Number(cfg().volume) / 100,
   animation: cfg().animation,
   wallet:()=>secretWallet(child.document),
-  correctAnswer(){if(active())studyRhythm.confirmAnswer();},
   settings(syncSound,restoreFocus) {
    if (active()) secretSettings(()=>syncSound(cfg().sound),()=>{
     if(active())restoreFocus();
@@ -46,6 +45,7 @@ function connectWorld28(child) {
   stageClear(index) {
    if (!active() || !Number.isInteger(index) || !ids[index]) return;
    if (!ids.slice(0, index).every(id => state.cleared.includes(id))) return;
+   studyRhythm.confirmStageClear();
    if (index === ids.length - 1) {
     if (!state.cleared.includes(ids[index]) && state.world28ReturnPending !== true) {
      state.world28ReturnPending = true;

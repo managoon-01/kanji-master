@@ -18,7 +18,7 @@ const studyRhythm=(() => {
   }catch{}
  }
 
- function confirmAnswer(){
+ function confirmStageClear(){
   if(studyRequired){setStudyRequired(false);withoutStudy=0;}
  }
 
@@ -31,7 +31,7 @@ const studyRhythm=(() => {
   dialog.setAttribute('aria-labelledby',title.id);
   const close=btn('わかった',()=>dialog.close());
   close.autofocus=true;
-  dialog.append(title,el('p','漢字の問題に １問 正解すると、また 遊べるよ。'),close);
+  dialog.append(title,el('p','ステージを １つ クリアすると、また 遊べるよ。'),close);
   dialog.addEventListener('close',()=>dialog.remove(),{once:true});
   document.body.append(dialog);
   dialog.showModal();
@@ -61,7 +61,7 @@ const studyRhythm=(() => {
     worldStoryPages(id).some(stage=>eligible(stage).some(target=>!state.earned.includes(stage.id+':'+target.wordId)))));
    if(phase>=0){worldStoryMap(phase);return;}
   }
-  review();
+  areaEntry('nature');
  }
 
  function show(title){
@@ -92,7 +92,7 @@ const studyRhythm=(() => {
    returnToLearning();
   });
   go.autofocus=true;
-  dialog.append(el('p','まだ 学んでいない ところへ 行ってみよう。'),go);
+  dialog.append(el('p','ステージを １つ クリアしてみよう。'),go);
   dialog.showModal();
  }
 
@@ -164,5 +164,5 @@ const studyRhythm=(() => {
   if(rest)updateRest();
  });
  setInterval(update,250);
- return {allowPlay,confirmAnswer};
+ return {allowPlay,confirmStageClear};
 })();

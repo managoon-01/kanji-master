@@ -150,7 +150,7 @@ if(!state.reviewTrackingV2){for(const r of Object.values(state.records)){if(r.wr
 const balance=()=>Math.max(0,total()-state.spent);
 let reviewing=false, reviewMistakes=0;
 const recordKey=t=>stage.id+':'+t.wordId;
-function record(t,ok){if(ok)studyRhythm.confirmAnswer();const k=recordKey(t),r=state.records[k]||{attempts:0,correct:0,wrong:0,needsReview:false};r.attempts++;if(ok){r.correct++;if(reviewing)r.needsReview=false}else{r.wrong++;r.needsReview=true}r.last=new Date().toISOString();state.records[k]=r;if(!ok)masteryWrong(k,r.last);save()}
+function record(t,ok){const k=recordKey(t),r=state.records[k]||{attempts:0,correct:0,wrong:0,needsReview:false};r.attempts++;if(ok){r.correct++;if(reviewing)r.needsReview=false}else{r.wrong++;r.needsReview=true}r.last=new Date().toISOString();state.records[k]=r;if(!ok)masteryWrong(k,r.last);save()}
 
 function save(){if(storyUnlocked())state.japaneseStoryAccess=true;syncWorldStories();syncWorldMedals();syncSecretGlobes();syncAreaGlobes();syncMasterTitle();state.unlocked=thresholds.flatMap((n,i)=>conditionMet(n)?[i]:[]);try{localStorage.setItem(key,JSON.stringify(state))}catch(e){document.getElementById('save-warning').hidden=false}document.getElementById('stars').replaceChildren(operationImage('star'),document.createTextNode(' '+balance()));refreshStarWallets()}
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
@@ -459,8 +459,10 @@ function worldStudyNotice(id){
  }
  h.append(list);const a=areaOfStage(p.rows[0]?.sid);if(a&&pendingAreaGlobe(a))h.append(btn('エリアの宝物を うけとる',()=>areaGlobeAward(a)));h.append(btn('ステージをえらぶ',()=>world(id)),btn('世界をえらぶ',worlds));app.append(h);
 }
-function finish(){
- if(reviewing)return nextReview();clear();
+function finish(completedNow=true){
+ if(reviewing)return nextReview();
+ if(completedNow)studyRhythm.confirmStageClear();
+ clear();
  const before=total(),areaId=areaOfStage(stage.id),hadArea=hasAreaGlobe(areaId),fresh=earnClear(stage.id);
  save();
  const openWorldStories=areaId==='story'&&worldStoryIntroPending();
@@ -506,19 +508,20 @@ function settings(onClose=backHome,inLearning=false,reviewOnly=false,dialogOptio
 }
 
 
-const groups=[['花と木',4,'🌷🌻🌼🌸🌹🪻🌱🌿🍀🌳','チューリップ,ひまわり,白い花,桜,バラ,ラベンダー,芽,ハーブ,クローバー,木'],['どうぶつ',6,'','うさぎ,りす,ことり,ねこ,いぬ,ひつじ,くま,きつね,かめ,はりねずみ'],['庭の道具',5,'','ベンチ,じょうろ,植木鉢,鳥の家,風車,ランタン,小さな橋,噴水,柵,石の道'],['おやつ',3,'','りんご,いちご,ぶどう,みかん,さくらんぼ,ケーキ,クッキー,プリン,ドーナツ,アイス'],['空と海',8,'','星,月,太陽,雲,虹,貝がら,魚,イルカ,帆船,灯台'],['学校の宝物',5,'','本,絵本,色鉛筆,折り紙,ノート,筆箱,地球儀,時計,絵の具,ランドセル']];
+const groups=[['花と木',4,'🌷🌻🌼🌸🌹🪻🌱🌿🍀🌳','チューリップ,ひまわり,白い花,桜,バラ,ラベンダー,芽,ハーブ,クローバー,木,にんじん,レタス,ラディッシュ,パンジー,マーガレット'],['どうぶつ',6,'','うさぎ,りす,ことり,ねこ,いぬ,ひつじ,くま,きつね,かめ,はりねずみ,ハムスター,モルモット'],['庭の道具',5,'','ベンチ,じょうろ,植木鉢,鳥の家,風車,ランタン,小さな橋,噴水,柵,石の道,鳥の巣,手おし車,小鳥の水あび台,ピクニックシート,石のアーチ'],['おやつ',3,'','りんご,いちご,ぶどう,みかん,さくらんぼ,ケーキ,クッキー,プリン,ドーナツ,アイス'],['空と海',8,'','星,月,太陽,雲,虹,貝がら,魚,イルカ,帆船,灯台'],['学校の宝物',5,'','本,絵本,色鉛筆,折り紙,ノート,筆箱,地球儀,時計,絵の具,ランドセル']];
 const treasurePrices = [
- [5,5,5,7,8,7,9,9,10,14],
- [7,7,7,10,10,10,13,13,13,16],
- [6,6,7,9,10,10,12,15,11,12],
+ [12,14,11,18,17,15,12,13,14,22,12,13,14,16,15],
+ [18,18,16,22,23,21,25,25,23,24,21,23],
+ [23,13,12,20,28,22,36,40,25,28,17,21,23,19,32],
  [4,4,4,6,6,6,8,9,9,11],
- [9,10,10,12,14,13,15,16,16,20],
- [6,7,6,8,8,9,13,12,12,15],
- [20,23,25,24,48,20],
- [12,14,16,17,20,26],
- [26,30,34,38,44,120],
+ [16,18,18,17,23,19,24,28,33,36],
+ [12,13,12,11,12,14,22,21,18,24],
+ [39,42,45,41,72,35],
+ [24,26,30,29,34,39],
+ [48,54,60,66,74,135],
  [4,5,5,6,6,9],
- [10,11,12,13,14,18]
+ [20,19,21,25,25,33],
+ [20,31,15,19]
 ];
 const treasureSeries = [
  ...groups.map(([label,,,names])=>[label,names]),
@@ -526,29 +529,33 @@ const treasureSeries = [
  ['星の砂','朝焼け,夕焼け,星空,月明かり,オーロラ,銀河'],
  ['ミニスノードーム','花畑,森林,海,星空,月夜,お城'],
  ['こんぺいとう','桜色,水色,若草色,すみれ色,たまご色,虹色'],
- ['ぬいぐるみ','くま,うさぎ,ねこ,きつね,ペンギン,恐竜']
+ ['ぬいぐるみ','くま,うさぎ,ねこ,きつね,ペンギン,恐竜'],
+ ['池のなかま','金魚,こい,メダカ,ハス']
 ].map(([label,names],series)=>({
  label,
  items:names.split(',').map((name,index)=>({
   id:`${series}-${index}`,name,series,price:treasurePrices[series][index]
  }))
 }));
-const sellsTreasure=series=>series!==3&&series!==9;
-const retiredTreasureIds=new Set(treasureSeries.flatMap((series,index)=>
- sellsTreasure(index)?[]:series.items.map(item=>item.id)
+const isFoodSeries=series=>series===3||series===9;
+const retiredFoodIds=new Set(treasureSeries.flatMap((group,series)=>
+ isFoodSeries(series)?group.items.map(item=>item.id):[]
 ));
-const items=treasureSeries.flatMap((series,index)=>sellsTreasure(index)?series.items:[]);
+const discontinuedTreasureIds=new Set(['4-0','4-1','4-2','4-3','2-2','1-6','1-7','10-0','10-3']);
+const items=treasureSeries.flatMap(group=>group.items.filter(item=>!retiredFoodIds.has(item.id)));
+const shopItems=items.filter(item=>!discontinuedTreasureIds.has(item.id));
 const treasureById=new Map(items.map(item=>[item.id,item]));
 
 function removeRetiredFood(){
- state.owned=state.owned.filter(id=>!retiredTreasureIds.has(id));
+ state.owned=state.owned.filter(id=>!retiredFoodIds.has(id));
  for(const [slot,id] of Object.entries(state.garden)){
-  if(retiredTreasureIds.has(id))delete state.garden[slot];
+  if(retiredFoodIds.has(id))delete state.garden[slot];
  }
 }
-const treasurePages = treasureSeries.flatMap((series,index)=>sellsTreasure(index)?Array.from(
- {length:Math.ceil(series.items.length/6)},(_,page)=>({series:index,page,items:series.items.slice(page*6,page*6+6)})
-):[]);
+const treasurePages=treasureSeries.flatMap((_,series)=>{
+ const stock=shopItems.filter(item=>item.series===series);
+ return Array.from({length:Math.ceil(stock.length/6)},(_,page)=>({series,items:stock.slice(page*6,page*6+6)}));
+});
 function treasureImage(item){
  const picture=el('img',undefined,'treasure-picture');
  picture.alt='';
@@ -558,7 +565,7 @@ function treasureImage(item){
  return picture;
 }
 function treasureName(item){
- return item.series>=7?item.name+'の'+treasureSeries[item.series].label:item.name;
+ return item.series>=7&&item.series<=10?item.name+'の'+treasureSeries[item.series].label:item.name;
 }
 function treasureDetails(item,fromShop){
  const owned=state.owned.includes(item.id);
@@ -568,7 +575,7 @@ function treasureDetails(item,fromShop){
  dialog.setAttribute('aria-labelledby',title.id);
  dialog.append(title,treasureImage(item));
  if(fromShop){
-  const rank=1+[10,20,30,60].filter(price=>item.price>=price).length;
+  const rank=1+[18,30,45,70].filter(price=>item.price>=price).length;
   const cost=owned?'交換ずみ':`星 ${item.price} 個　（もっている星 ${balance()} 個）`;
   dialog.append(el('p',cost),el('p','レア度 '+ '★'.repeat(rank)));
   if(!owned){
@@ -588,7 +595,7 @@ function treasureDetails(item,fromShop){
 }
 function page(title,sub){clear();app.append(operationLabel(btn('',worlds),'back','ホーム'),el('h1',title),el('p',sub))}
 function wallet(){return el('p',`つかえる星 ★ ${balance()}　／　集めた星 ★ ${total()}`,'wallet')}
-function purchase(id){const it=treasureById.get(id);if(!it||state.owned.includes(id)||balance()<it.price)return false;state.spent+=it.price;state.owned.push(id);save();return true}
+function purchase(id){const it=treasureById.get(id);if(!it||discontinuedTreasureIds.has(id)||state.owned.includes(id)||balance()<it.price)return false;state.spent+=it.price;state.owned.push(id);save();return true}
 function room(id,title,back,refresh){clear();document.body.classList.add('worldmap','rewardroom');const map=el('section',undefined,'worldcanvas roomcanvas room-'+id);const bg=el('img',undefined,'worldbackground');bg.src='assets/home/'+id+'.webp'+(id==='shop'?'?v=treasure07':id==='garden'?'?v=garden-pond-bench-v4':'');bg.alt=title;map.append(bg);const hud=el('div',undefined,'maphud areahud');const w=el('div',undefined,'mapwallet');const star=el('img');star.src='assets/icons/star.png';star.alt='星';w.append(star,el('strong',String(balance())));hud.append(iconButton('もどる','back',back,'mapsettings'),el('h1',title,'areatitle'),w,iconButton('設定','settings',()=>settings(refresh),'mapsettings'));map.append(hud);const nav=el('nav',undefined,'mapnav');for(const [label,icon,fn] of [['ぼうけん','adventure',worlds],['自分の家','home',houseEntry],['ふく習','review',review],['学習記ろく','records',records]])nav.append(iconButton(label,icon,fn,'mapnavbutton'));nav.children[1].setAttribute('aria-current','page');app.append(map,nav);return map}
 let shopPage=0, bookPage=0, selectedItem=null, gardenPage=0;
 function shop(message=''){
@@ -598,7 +605,7 @@ function shop(message=''){
  const select=el('select');
  select.setAttribute('aria-label','宝物の種類');
  for(const [index,group] of treasureSeries.entries()){
-  if(!sellsTreasure(index))continue;
+  if(!treasurePages.some(page=>page.series===index))continue;
   const option=el('option',group.label);
   option.value=String(index);
   select.append(option);
@@ -636,12 +643,13 @@ function shop(message=''){
 const bookPageSize=6;
 function collection(){
  const map=room('collection','たからもの図鑑',houseEntry,collection);
+ const entries=items.filter(item=>!discontinuedTreasureIds.has(item.id)||state.owned.includes(item.id));
  const spreadSize=bookPageSize*2;
- const spreadCount=Math.ceil(items.length/spreadSize);
+ const spreadCount=Math.ceil(entries.length/spreadSize);
  for(const side of [0,1]){
   const start=bookPage*spreadSize+side*bookPageSize;
   const sheet=el('div',undefined,'treasure-sheet treasure-sheet-'+side);
-  for(const item of items.slice(start,start+bookPageSize)){
+  for(const item of entries.slice(start,start+bookPageSize)){
    if(state.owned.includes(item.id)){
     const entry=btn('',()=>treasureDetails(item,false),'treasure-entry');
     entry.append(treasureImage(item),el('strong',treasureName(item)));
@@ -660,15 +668,15 @@ function collection(){
  next.setAttribute('aria-label','次の見開き');
  prev.disabled=bookPage===0;
  next.disabled=bookPage>=spreadCount-1;
- const found=items.filter(item=>state.owned.includes(item.id)).length;
+ const found=entries.filter(item=>state.owned.includes(item.id)).length;
  const left=bookPage*2+1;
- const last=Math.ceil(items.length/bookPageSize);
+ const last=Math.ceil(entries.length/bookPageSize);
  const pages=left===last?String(left):left+'–'+(left+1);
- map.append(prev,next,el('p',`宝もの ${found} / ${items.length}　・　${pages} / ${last} ページ`,'treasure-book-count'));
+ map.append(prev,next,el('p',`宝もの ${found} / ${entries.length}　・　${pages} / ${last} ページ`,'treasure-book-count'));
 }
 
 const gardenZones=[
- ['花だん','planter',3],
+ ['花だん','planter',5],
  ['木の台の上段','bonsai',4],
  ['どうぶつの広場','animals',3],
  ['丸テーブル','table',4],
@@ -676,17 +684,18 @@ const gardenZones=[
  ['切り株と石の台','display',4],
  ['芝生','lawn',3],
  ['小道わき','pathside',2],
- ['池','pond',3],
+ ['池','pond',5],
  ['木の台の手前の段','bonsai-front',4]
 ];
 const gardenZoneOffsets=gardenZones.map((_,zone)=>gardenZones.slice(0,zone).reduce((sum,[,,count])=>sum+count,0));
 const gardenPageSize=gardenZones.reduce((sum,[,,count])=>sum+count,0);
-const gardenPlantIds=new Set(['0-6','0-8','0-9']);
+const gardenPlantIds=new Set(['0-6','0-8','0-9','0-10','0-11','0-12','0-13','0-14']);
 const gardenWaterIds=new Set(['4-6','4-7','4-8']);
-const gardenGroundIds=new Set(['2-0','2-2','2-3','2-4','2-6','2-7','2-8','2-9']);
+const pondTreasureSeries=11;
+const gardenGroundIds=new Set(['2-0','2-2','2-3','2-4','2-6','2-7','2-8','2-9','2-11','2-12','2-13','2-14']);
 const gardenPickerGroups=[
  ['植物',[0]],['動物',[1]],
- ['お庭',[2]],['小物',[5,6,7,8,10]],['その他',[4]]
+ ['お庭',[2]],['池',[11]],['小物',[5,6,7,8,10]],['その他',[4]]
 ];
 let gardenPickerGroup=0, gardenPickerScroll=0, gardenPickerOpen=false;
 function enterGarden(){
@@ -701,7 +710,9 @@ function legacyGardenZone(item){
  return 5;
 }
 function fittingGardenZones(item){
+ if(item.series===pondTreasureSeries)return [8];
  if(gardenWaterIds.has(item.id))return [8,3,5];
+ if(item.id==='2-10')return [5,6,7];
  if(item.id==='2-6'||item.id==='2-9')return [7,6];
  if(item.series===2)return gardenGroundIds.has(item.id)?[4,6,7]:[1,3,4,5,7];
  if(item.series===0)return gardenPlantIds.has(item.id)?[0,6]:[1,9,5,6];
@@ -722,19 +733,20 @@ function firstFreeGardenSlot(zones){
  }
 }
 function migrateGarden(){
- if(state.gardenZonesV4)return;
+ if(state.gardenZonesV5)return;
  const oldPlacements=Object.entries(state.garden);
  state.garden={};
- if(state.gardenZonesV3||state.gardenZonesV2||state.gardenZonesV1){
-  // Appended zones retain every existing position within each page.
-  const oldPageSize=state.gardenZonesV3?30:state.gardenZonesV2?22:18;
+ if(state.gardenZonesV4||state.gardenZonesV3||state.gardenZonesV2||state.gardenZonesV1){
+  const oldPageSize=state.gardenZonesV4?34:state.gardenZonesV3?30:state.gardenZonesV2?22:18;
+  const oldOffsets=[0,3,7,10,14,18,22,25,27,30];
   for(const [key,id] of oldPlacements){
    const slot=Number(key);
    if(!Number.isSafeInteger(slot)||slot<0||!treasureById.has(id))continue;
    const offset=slot%oldPageSize;
    const page=Math.floor(slot/oldPageSize);
-   const position=oldPageSize===18?gardenSlot(0,Math.floor(offset/3),offset%3):offset;
-   state.garden[page*gardenPageSize+position]=id;
+   const zone=oldPageSize===18?Math.floor(offset/3):oldOffsets.findLastIndex(start=>start<=offset);
+   const index=offset-(oldPageSize===18?zone*3:oldOffsets[zone]);
+   state.garden[gardenSlot(page,zone,index)]=id;
   }
  }else{
   for(const id of new Set(oldPlacements.map(([,id])=>id))){
@@ -742,7 +754,8 @@ function migrateGarden(){
    if(item)state.garden[firstFreeGardenSlot([legacyGardenZone(item)])]=id;
   }
  }
- state.gardenZonesV4=true;
+ state.gardenZonesV5=true;
+ save();
 }
 function gardenSlotAllowed(slot,item,zones=fittingGardenZones(item)){
  if(state.garden[slot])return state.garden[slot]===item.id;
@@ -761,7 +774,7 @@ function place(slot,id){
  return true;
 }
 function gardenItemClass(item,zone){
- if(zone===8)return 'garden-floats';
+ if(zone===8)return item.id==='11-3'?'garden-lotus':item.series===pondTreasureSeries?'garden-swimmer':'garden-floats';
  if(zone===0)return 'garden-bed-plant';
  if(item.id==='2-6')return 'garden-bridge';
  if(item.id==='2-9')return 'garden-paving';
@@ -771,7 +784,7 @@ function gardenItemClass(item,zone){
  if(item.series===6)return 'garden-mini';
  return 'garden-ornament';
 }
-function gardenPicker(owned,selected){
+function gardenPicker(owned,selected,onDrag){
  const panel=el('div',undefined,'garden-picker');
  panel.id='garden-item-picker';
  panel.setAttribute('aria-label','庭に置く宝もの');
@@ -820,6 +833,7 @@ function gardenPicker(owned,selected){
   button.setAttribute('aria-pressed',String(selected?.id===item.id));
   button.setAttribute('aria-label',treasureName(item)+(placed.has(item.id)?'、配置ずみ':''));
   button.append(treasureImage(item),el('span',treasureName(item),'garden-picker-name'));
+  onDrag(button,item);
   if(placed.has(item.id))button.append(el('small','配置ずみ','garden-picker-placed'));
   track.append(button);
  }
@@ -850,6 +864,38 @@ function garden(focusId=''){
  const map=room('garden','自分の庭',houseEntry,garden);
  const selected=treasureById.get(selectedItem);
  const wantedZones=selected?fittingGardenZones(selected):[];
+ const targets=new Map();
+ let dragged=null;
+ function updateTargets(item){
+  map.classList.toggle('garden-dragging',Boolean(dragged));
+  const zones=item?fittingGardenZones(item):[];
+  for(const [slot,target] of targets){
+   const ready=Boolean(item&&gardenSlotAllowed(slot,item,zones));
+   target.disabled=item?!ready&&!target.classList.contains('garden-target-filled'):!state.garden[slot];
+   target.classList.toggle('garden-target-ready',ready);
+   target.classList.remove('garden-drop-hover');
+  }
+ }
+ function addDragSource(button,item){
+  button.draggable=true;
+  button.addEventListener('dragstart',event=>{
+   dragged=item;
+   event.dataTransfer.effectAllowed='move';
+   event.dataTransfer.setData('text/plain',item.id);
+   updateTargets(item);
+  });
+  button.addEventListener('dragend',()=>{
+   dragged=null;
+   updateTargets(selected);
+  });
+ }
+ function finishPlacement(slot,item){
+  if(!place(slot,item.id))return;
+  gardenPickerOpen=false;
+  selectedItem=null;
+  playCue('garden');
+  garden('picker-toggle');
+ }
  const usedPages=1+Math.floor(Math.max(0,...Object.keys(state.garden).map(Number))/gardenPageSize);
  const neededPage=selected?1+Math.floor(firstFreeGardenSlot(wantedZones)/gardenPageSize):1;
  const pageCount=Math.max(usedPages,neededPage);
@@ -861,30 +907,55 @@ function garden(focusId=''){
   for(let index=0;index<count;index++){
    const slot=gardenSlot(gardenPage,zone,index);
    const item=treasureById.get(state.garden[slot]);
-   const allowed=selected&&gardenSlotAllowed(slot,selected,wantedZones);
    const target=btn(item?'':'+',()=>{
-    if(selected){
-     if(!place(slot,selected.id))return;
-     gardenPickerOpen=false;
-     selectedItem=null;
-    }else{
-     delete state.garden[slot];
-     save();
-    }
+    if(dragged)return;
+    if(selected){finishPlacement(slot,selected);return;}
+    if(!item)return;
+    delete state.garden[slot];
+    save();
     playCue('garden');
     garden('picker-toggle');
    },'garden-target');
-   target.disabled=selected?!allowed:!item;
-   target.classList.toggle('garden-target-ready',Boolean(allowed));
+   targets.set(slot,target);
+   target.addEventListener('dragover',event=>{
+    if(!dragged||!target.classList.contains('garden-target-ready'))return;
+    event.preventDefault();
+    event.dataTransfer.dropEffect='move';
+    target.classList.add('garden-drop-hover');
+   });
+   target.addEventListener('dragleave',()=>target.classList.remove('garden-drop-hover'));
+   target.addEventListener('drop',event=>{
+    if(!dragged||!target.classList.contains('garden-target-ready'))return;
+    event.preventDefault();
+    finishPlacement(slot,dragged);
+   });
    target.classList.toggle('garden-target-filled',Boolean(item));
    target.setAttribute('aria-label',item?`${label}、${treasureName(item)}`:`${label}、置き場所 ${index+1}`);
    if(item){
     target.classList.add(gardenItemClass(item,zone));
+    if(item.id==='2-10')target.classList.add('garden-nest');
+    if(item.id==='1-2')target.classList.add('garden-bird');
     target.append(treasureImage(item));
+    addDragSource(target,item);
    }
    group.append(target);
   }
   map.append(group);
+ }
+ updateTargets(selected);
+ const bird=map.querySelector('.garden-bird');
+ const nest=map.querySelector('.garden-nest');
+ if(bird&&nest){
+  const alignBird=()=>{
+   bird.style.setProperty('--nest-x',`${nest.offsetLeft-bird.offsetLeft}px`);
+   bird.style.setProperty('--nest-y',`${nest.offsetTop-bird.offsetTop-nest.offsetHeight*.34}px`);
+  };
+  const observer=new ResizeObserver(()=>{
+   if(map.isConnected)alignBird();
+   else observer.disconnect();
+  });
+  observer.observe(map);
+  bird.classList.add('garden-bird-with-nest');
  }
  const controls=el('div',undefined,'garden-controls');
  const actions=el('div',undefined,'garden-actions');
@@ -896,6 +967,9 @@ function garden(focusId=''){
  toggle.setAttribute('aria-expanded',String(gardenPickerOpen));
  if(gardenPickerOpen)toggle.setAttribute('aria-controls','garden-item-picker');
  actions.append(toggle);
+ if(gardenPickerOpen&&state.owned.length){
+  actions.append(el('p','宝ものを えらぶか、置き場所まで はこんでね。','garden-instruction'));
+ }
  if(selected&&!gardenPickerOpen){
   const instruction=el('p',treasureName(selected)+'を置く場所の「＋」をタップ。','garden-instruction');
   instruction.setAttribute('role','status');
@@ -906,7 +980,7 @@ function garden(focusId=''){
   cancel.setAttribute('aria-label','配置をやめる');
   actions.append(instruction,cancel);
  }
- if((gardenPickerOpen||selected)&&pageCount>1){
+ if(pageCount>1){
   const pages=el('div',undefined,'garden-pager');
   const prev=btn('〈',()=>{gardenPage--;garden('page-prev')});
   const next=btn('〉',()=>{gardenPage++;garden('page-next')});
@@ -924,7 +998,7 @@ function garden(focusId=''){
  controls.classList.toggle('garden-controls-active',Boolean(selected));
  if(gardenPickerOpen){
   const owned=items.filter(item=>state.owned.includes(item.id));
-  controls.append(gardenPicker(owned,selected));
+  controls.append(gardenPicker(owned,selected,addDragSource));
  }
  map.append(controls);
  if(typeof focusId==='string'&&focusId){
@@ -1148,7 +1222,7 @@ function openReviewNote(i,prefs=null,animate=true){if(i===1)return n2Open(prefs|
  const detail=el('details',undefined,'nb-details');detail.open=!!prefs?.expanded;detail.append(el('summary','くわしいせってい'));const detailChange=(k,v)=>{p[k]=v;save();openReviewNote(i,{expanded:true,exclude},false)};nbOptions(detail,'時間を目安にする',[[3,'短い 3分'],[5,'ふつう 5分'],[10,'長い 10分']],p.mode==='time'?p.minutes:-1,v=>{p.mode='time';detailChange('minutes',v)});detail.append(el('p','まちがえた問題が 出るよ。時間は 目安です。','nb-desc'));right.append(detail);
  const msg=p.mode==='time'?p.minutes+'分を目安に':Math.min(pool.length,p.count||pool.length)+'問に チャレンジ';right.append(el('p',pool.length?msg:exclude.length?'ほかの ふく習する問題は ないよ。':masteryCounts().counts[4]>0?'まちがえた問題が できるようになったね！':'まちがえた問題は まだないよ。','nb-desc'));if(!pool.length&&!active){right.append(btn('もどる',review),btn('ぼうけんへ',worlds))}const start=btn(active?'はじめから':'はじめる ▶',()=>{if(active&&!confirm('前回の学習を おわりにして、新しく はじめますか？'))return;if(active)notebookFinish(i,true,false);notebookStart(i,pool,p)},'primary');start.disabled=!pool.length;right.append(start)}
 function notebookStart(i,pool,p,replay=false){if(!pool.length)return;const id=notebookIds[i],m=masterySync();if(i===0){for(const x of pool)masteryEnsure(x.k);m.serial++}const keys=(i===0?(replay?[...new Map(pool.map(x=>[x.k,x])).values()]:masterySelect(pool,p)):shuffled(pool)).map(x=>x.k);const s={id:Date.now()+'-'+Math.random().toString(36).slice(2),note:id,preferences:{...p,grades:[1,2,3]},keys:replay||p.mode==='time'?keys:keys.slice(0,p.count||keys.length),index:0,current:null,results:[],elapsedMs:0,started:new Date().toISOString(),timeAcknowledged:false};notebookData().activeSessions[id]=s;save();notebookQuestion(i)}
-function notebookRecordAttempt(s,x,ok){if(ok)studyRhythm.confirmAnswer();const r=state.records[x.k]||{attempts:0,correct:0,wrong:0,needsReview:false};r.attempts++;if(ok){r.correct++;r.needsReview=false}else{r.wrong++;r.needsReview=true}r.last=new Date().toISOString();state.records[x.k]=r;if(!ok&&s.note==='note01')masteryWrong(x.k,r.last);}
+function notebookRecordAttempt(s,x,ok){const r=state.records[x.k]||{attempts:0,correct:0,wrong:0,needsReview:false};r.attempts++;if(ok){r.correct++;r.needsReview=false}else{r.wrong++;r.needsReview=true}r.last=new Date().toISOString();state.records[x.k]=r;if(!ok&&s.note==='note01')masteryWrong(x.k,r.last);}
 function notebookResolve(s,x,outcome){if(s.current.outcome)return false;s.current.outcome=outcome;pauseNotebookClock(false);if(['answer','skip'].includes(outcome)){const r=state.records[x.k]||{attempts:0,correct:0,wrong:0};r.needsReview=true;r.last=new Date().toISOString();state.records[x.k]=r}const d=notebookData();d.records[s.note] ||= {};const r=d.records[s.note][x.k]||{attempts:0,correct:0,wrong:0,independent:0,retry:0,hint:0,answer:0,skip:0};r.attempts+=s.current.wrong+(outcome==='answer'||outcome==='skip'?0:1);r.wrong+=s.current.wrong;r[outcome]=(r[outcome]||0)+1;if(['independent','retry','hint'].includes(outcome))r.correct++;r.needsReview=['answer','skip','hint'].includes(outcome);r.last=new Date().toISOString();d.records[s.note][x.k]=r;if(s.note==='note01')s.current.mastered=masteryOutcome(x.k,outcome);save();return true}
 function notebookAdvance(i){const id=notebookIds[i],s=notebookActive(id);if(!s?.current?.outcome)return;pauseNotebookClock();s.results.push({key:s.keys[s.index],outcome:s.current.outcome,wrong:s.current.wrong,hint:!!s.current.hint,mastered:!!s.current.mastered});s.index++;s.current=null;save();if(s.index>=s.keys.length)return notebookFinish(i);if(s.preferences.mode==='time'&&!s.timeAcknowledged&&s.elapsedMs>=s.preferences.minutes*60000)return notebookTimePrompt(i);notebookQuestion(i)}
 function notebookTimePrompt(i){const s=notebookActive(notebookIds[i]);if(!s)return openReviewNote(i);const {left,right}=notebookPanel(i,review,()=>notebookTimePrompt(i));notebookHeading(i,left);left.append(el('h3',s.preferences.minutes+'分 勉強できたね！'));right.append(el('p','もう少し つづける？'),btn('つづける',()=>{s.timeAcknowledged=true;save();notebookQuestion(i)},'primary'),btn('おわる',()=>notebookFinish(i)))}
@@ -1204,7 +1278,7 @@ function n2Question(){const s=n2Active();if(!s)return n2Open();if(s.index>=s.key
  const frontFace=makeFace(false),backFace=makeFace(true);card.append(frontFace,backFace);
  function renderCard(animate){frontFace.classList.toggle('n2-concealed',cur.flipped);backFace.classList.toggle('n2-concealed',!cur.flipped);frontFace.setAttribute('aria-hidden',String(cur.flipped));backFace.setAttribute('aria-hidden',String(!cur.flipped));card.setAttribute('aria-label',cur.flipped?'答え。タップして おもてへ':'問題。タップして 答えを見る');if(animate&&cfg().animation){card.classList.remove('n2-turn');void card.offsetWidth;card.classList.add('n2-turn')};hint.textContent=cur.hintVisible?'ヒントを とじる':'ヒント';hint.hidden=cur.flipped;hint.disabled=cur.flipped;hintText.hidden=!cur.hintVisible;hintText.classList.toggle('n2-concealed',cur.flipped);hintText.setAttribute('aria-hidden',String(cur.flipped||!cur.hintVisible));hintText.textContent=v.hint;speech.disabled=!cur.flipped&&m==='read';rating.hidden=!cur.flipped;status.textContent=cur.flipped?'思い出せたかな？':'';}
  renderCard(false);save();runNotebookClock(s);}
-function n2Rate(outcome){const s=n2Active();if(!s||!s.current?.flipped||s.current.outcome||!['known','again'].includes(outcome))return;if(outcome==='known')studyRhythm.confirmAnswer();pauseNotebookClock(false);const id=s.keys[s.index],mode=s.modes[s.index],r=n2Records()[n2RecordKey(id,mode)] ||= {cardId:id,mode,known:0,again:0,knownDays:0,lastKnownDay:null,hints:0};const day=masteryDay();r[outcome]++;if(outcome==='known'){if(r.lastKnownDay!==day){r.knownDays++;r.lastKnownDay=day}}else{r.knownDays=0;r.lastKnownDay=null}if(s.current.hintUsed)r.hints++;r.latest=outcome;r.last=new Date().toISOString();s.current.outcome=outcome;s.results.push({key:id,mode,outcome,hint:!!s.current.hintUsed});s.index++;s.current=null;save();if(s.index>=s.keys.length)return n2Finish();if(s.preferences.mode==='time'&&!s.timeAcknowledged&&s.elapsedMs>=s.preferences.minutes*60000)return n2TimePrompt();n2Question()}
+function n2Rate(outcome){const s=n2Active();if(!s||!s.current?.flipped||s.current.outcome||!['known','again'].includes(outcome))return;pauseNotebookClock(false);const id=s.keys[s.index],mode=s.modes[s.index],r=n2Records()[n2RecordKey(id,mode)] ||= {cardId:id,mode,known:0,again:0,knownDays:0,lastKnownDay:null,hints:0};const day=masteryDay();r[outcome]++;if(outcome==='known'){if(r.lastKnownDay!==day){r.knownDays++;r.lastKnownDay=day}}else{r.knownDays=0;r.lastKnownDay=null}if(s.current.hintUsed)r.hints++;r.latest=outcome;r.last=new Date().toISOString();s.current.outcome=outcome;s.results.push({key:id,mode,outcome,hint:!!s.current.hintUsed});s.index++;s.current=null;save();if(s.index>=s.keys.length)return n2Finish();if(s.preferences.mode==='time'&&!s.timeAcknowledged&&s.elapsedMs>=s.preferences.minutes*60000)return n2TimePrompt();n2Question()}
 function n2TimePrompt(){const s=n2Active();if(!s)return n2Open();const {left,right}=notebookPanel(1,review,n2TimePrompt);notebookHeading(1,left);left.append(el('h3',s.preferences.minutes+'分 勉強できたね！'));right.append(el('p','もう少し つづける？'),btn('つづける',()=>{s.timeAcknowledged=true;save();n2Question()},'primary'),btn('おわる',()=>n2Finish()))}
 function n2Finish(interrupted=false,render=true){const s=n2Active();if(!s)return n2Open();pauseNotebookClock();const d=notebookData(),r={id:s.id,note:n2Id,preferences:s.preferences,started:s.started,ended:new Date().toISOString(),elapsedMs:s.elapsedMs,keys:s.keys,results:s.results,interrupted};if(!d.sessions.some(x=>x.id===r.id)){d.sessions.push(r);const totals=d.note02Totals ||= {sessions:0,elapsedMs:0};totals.sessions++;totals.elapsedMs+=r.elapsedMs||0}if(d.sessions.length>300)d.sessions=d.sessions.slice(-300);delete d.activeSessions[n2Id];save();if(render)n2Result(r)}
 function n2Result(r){const {left,right}=notebookPanel(1,review,()=>n2Result(r));app.querySelector('.nb-clock').textContent=nbClockText(r.elapsedMs);notebookHeading(1,left);left.append(el('h3','よく がんばったね！'),el('strong',r.results.length+'枚','nb-amount'),el('p',notebookTime(r.elapsedMs)));const retry=r.results.filter(x=>x.outcome==='again'),known=r.results.filter(x=>x.outcome==='known');for(const [label,rows,cls] of [['おぼえた！',known,'n2-known-result'],['もう一度',retry,'n2-again-result']]){const section=el('div',undefined,'n2-result '+cls);section.append(el('strong',label+'：'+rows.length+'枚'),el('p',rows.slice(0,20).map(x=>n2Cards.get(x.key)?.word).filter(Boolean).join('・')+(rows.length>20?' ほか':'')));right.append(section)}const replay=rows=>n2Start(rows.map(x=>({c:n2Cards.get(x.key),mode:x.mode})).filter(x=>x.c),r.preferences);if(retry.length)right.append(btn('もう一度のカードを 勉強する',()=>replay(retry),'primary'));const same=btn('同じカードを もう一度',()=>replay(r.results));same.disabled=!r.results.length;right.append(same,btn('つぎのカードへ',()=>n2Open({exclude:r.results.map(x=>x.key)})),btn('もどる',review))}
@@ -1242,7 +1316,7 @@ function n3Open(opts={},animate=true){const p=n3Pref(),s=n3Active(),pool=n3Pool(
  const detail=el('details',undefined,'nb-details');detail.open=!!opts.expanded;detail.append(el('summary','くわしいせってい'));const change=(k,v)=>{p[k]=v;save();n3Open({expanded:true},false)};nbOptions(detail,'カードの数',[['easy','4枚'],['normal','8枚'],['hard','12枚']],p.difficulty,v=>change('difficulty',v));nbOptions(detail,'勉強する漢字',[['learned','学んだ漢字'],['all','すべての漢字']],p.scope,v=>change('scope',v));right.append(el('p','勉強できる じゅく語：'+pool.length+'語','nb-desc'));const start=btn(s?'新しく はじめる':'はじめる ▶',()=>{if(s&&s.index<s.keys.length&&!confirm('前回の学習を おわりにして、新しく はじめますか？'))return;if(s&&s.index<s.keys.length)n3Archive(s,true);n3Start(ids,p,s?.cards||[])},'primary');start.disabled=!ids;right.append(start,detail);if(!ids){detail.open=true;right.append(el('p','この設定では カードの組み合わせが まだないよ。カードの数や 勉強する漢字を 変えてね。','nb-desc'))}right.append(btn('もどる',review));}
 function n3Start(ids,p,oldCards=[]){if(!n3Valid(ids,n3Sizes[p.difficulty]))return n3Open();let cards=shuffled(ids.flatMap(id=>[...n3Words.get(id).word]));if(cards.join('')===oldCards.join(''))cards.push(cards.shift());const s={id:Date.now()+'-n3-'+Math.random().toString(36).slice(2),note:n3Id,preferences:{...p},keys:[...ids],cards,index:0,selected:-1,used:[],results:[],hints:[],retries:[],unmatched:[],mistakes:0,message:'',hintText:'',meaningId:null,elapsedMs:0,started:new Date().toISOString(),current:null};const d=notebookData();d.activeSessions[n3Id]=s;const exposure=d.note03Exposure||={};for(const id of ids){const e=exposure[id]||={count:0};e.count++;e.last=new Date().toISOString()}d.note03Recent=[...ids,...(d.note03Recent||[]).filter(id=>!ids.includes(id))].slice(0,24);save();n3Game()}
 function n3Archive(s,interrupted=false){pauseNotebookClock(false);const d=notebookData();if(s.archived||d.sessions.some(r=>r.id===s.id))return;s.archived=true;const r={id:s.id,note:n3Id,preferences:{...s.preferences},started:s.started,ended:new Date().toISOString(),elapsedMs:s.elapsedMs,keys:[...s.keys],results:s.results.map(r=>({...r})),mistakes:s.mistakes,unmatched:[...s.unmatched],interrupted};d.sessions.push(r);if(d.sessions.length>300)d.sessions=d.sessions.slice(-300);const t=d.note03Totals ||= {sessions:0,clears:0,elapsedMs:0,mistakes:0};t.sessions++;if(!interrupted)t.clears++;t.elapsedMs+=s.elapsedMs||0;t.mistakes+=s.mistakes;save()}
-function n3Record(s,id){studyRhythm.confirmAnswer();const d=notebookData(),records=d.records[n3Id] ||= {},r=records[id] ||= {wordId:id,independent:0,retry:0,hint:0};const outcome=s.hints.includes(id)?'hint':s.retries.includes(id)?'retry':'independent';r[outcome]++;r.last=new Date().toISOString();s.results.push({key:id,outcome});s.index=s.results.length;}
+function n3Record(s,id){const d=notebookData(),records=d.records[n3Id] ||= {},r=records[id] ||= {wordId:id,independent:0,retry:0,hint:0};const outcome=s.hints.includes(id)?'hint':s.retries.includes(id)?'retry':'independent';r[outcome]++;r.last=new Date().toISOString();s.results.push({key:id,outcome});s.index=s.results.length;}
 function n3Game(){const s=n3Active();if(!s)return n3Open();const {left,right,panel}=notebookPanel(2,review,n3Game);panel.classList.add('n3-game','nb-question');panel.dataset.note=n3Id;panel.dataset.count=String(s.cards.length);const progress=el('p',undefined,'nb-progress'),bar=el('progress');bar.max=s.keys.length;bar.setAttribute('aria-label','できた じゅく語');const completed=el('div',undefined,'n3-completed');completed.dataset.count=String(s.keys.length);left.append(progress,bar,completed);const meaning=el('p',undefined,'n3-meaning');meaning.setAttribute('aria-live','polite');left.append(meaning);
  const grid=el('div',undefined,'n3-grid');grid.dataset.count=String(s.cards.length);const status=el('p',undefined,'n3-status');status.setAttribute('aria-live','polite');const controls=el('div',undefined,'n3-controls');right.append(grid,status,controls);const cards=s.cards.map((c,i)=>{const b=btn(c,()=>choose(i),'nb-card n3-card');b.dataset.silent='1';b.setAttribute('aria-label',c);grid.append(b);return b});
  function draw(){const done=s.index===s.keys.length;progress.textContent=s.index+' / '+s.keys.length;bar.value=s.index;cards.forEach((b,i)=>{const used=s.used.includes(i);b.classList.toggle('n3-used',used);b.disabled=used||done;b.setAttribute('aria-pressed',String(s.selected===i));b.classList.toggle('n3-selected',s.selected===i)});completed.replaceChildren();for(let i=0;i<s.keys.length;i++){const r=s.results[i],slot=el('div',undefined,'n3-word'+(r?' n3-word-filled':''));if(r){const w=n3Words.get(r.key),text=btn('',()=>{s.meaningId=s.meaningId===w.id?null:w.id;save();draw()},'n3-word-text');text.append(el('strong',w.word),el('span',w.reading));text.setAttribute('aria-label',w.word+' の意味');slot.append(text,nbSpeaker(w.word+' の読み',()=>notebookSpeak(w.reading,status)));}else slot.append(el('span','―'));completed.append(slot)}meaning.textContent=s.meaningId?nbMeaning(n3Words.get(s.meaningId)?.meaning||''):'';status.textContent=done?'全部 できたね！':s.selected>=0?'つぎの 漢字は？':s.hintText||s.message||'漢字を 2つ えらぼう。';controls.replaceChildren();if(done){const next=btn('つぎのカードへ',()=>{const ids=n3Select(s.preferences,s.keys);if(ids&&[...ids].sort().join('|')!==[...s.keys].sort().join('|'))n3Start(ids,s.preferences,s.cards);else{status.textContent='この範囲では 新しいセットが ないよ。設定を 変えてね。'}},'primary');controls.append(next,btn('もう一度',()=>n3Start(s.keys,s.preferences,s.cards)),btn('おわる',review))}else{controls.append(btn('ヒント',()=>{const id=s.keys.find(k=>!s.results.some(r=>r.key===k)&&(s.selected<0||n3Words.get(k).word.includes(s.cards[s.selected])))||s.keys.find(k=>!s.results.some(r=>r.key===k));if(!id)return;const w=n3Words.get(id);if(!s.hints.includes(id))s.hints.push(id);s.selected=-1;s.hintText='「'+w.reading+'」を 作ってみよう。';s.message='';playCue('hint');save();draw()}),btn('あとで つづける',review))}}
@@ -1258,7 +1332,7 @@ function n4Active(){const s=notebookData().activeSessions[n4Id];if(!s||!Array.is
 function n4Open(opts={},animate=true){const p=notebookPref(n4Id),s=n4Active(),pool=n4Pool(p).filter(q=>!(opts.exclude||[]).includes(q.id));const {left,right,panel}=notebookPanel(3,review,()=>n4Open(opts,false),animate);panel.classList.add('n4-setup');notebookHeading(3,left);left.append(el('p','パーツを つなげて 漢字を 作ろう。','nb-desc'),el('strong',pool.length+'問','nb-amount'));const mini=el('div',undefined,'n4-mini');for(const c of ['日','＋','月','→','明'])mini.append(el('span',c));left.append(mini);if(s)left.append(btn('つづきから（'+s.index+' / '+s.keys.length+'問）',n4Resume,'primary'));const change=(k,v,expanded=false)=>{p[k]=v;save();n4Open({...opts,expanded},false)};nbOptions(right,'どのくらい 勉強する？',[[3,'3問'],[5,'5問'],[0,'全問']],p.mode==='count'?p.count:-1,v=>{p.mode='count';change('count',v)});const detail=el('details',undefined,'nb-details');detail.open=!!opts.expanded;detail.append(el('summary','くわしいせってい'));nbOptions(detail,'勉強する漢字',[['learned','学んだ漢字'],['all','すべての漢字']],p.scope,v=>change('scope',v,true));nbOptions(detail,'時間を目安にする',[[3,'短い 3分'],[5,'ふつう 5分'],[10,'長い 10分']],p.mode==='time'?p.minutes:-1,v=>{p.mode='time';change('minutes',v,true)});detail.append(el('p','時間は 目安です。','nb-desc'));right.append(detail);right.append(el('p',pool.length?(p.mode==='time'?p.minutes+'分を目安に':Math.min(pool.length,p.count||pool.length)+'問に チャレンジ'):'問題が まだないよ。勉強する漢字を 変えてね。','nb-desc'));const start=btn(s?'はじめから':'はじめる ▶',()=>{if(s&&!confirm('前回の学習を おわりにして、新しく はじめますか？'))return;if(s)n4Finish(true,false);n4Start(shuffled(pool).slice(0,p.mode==='time'||!p.count?pool.length:p.count).map(q=>q.id),p)},'primary');start.disabled=!pool.length;right.append(start);if(!pool.length&&opts.exclude?.length)right.append(btn('出題範囲を もどす',()=>n4Open({},false)));}
 function n4Start(keys,p){if(!keys.length||new Set(keys).size!==keys.length||!keys.every(k=>n4Puzzles.has(k)))return;const s={id:Date.now()+'-n4-'+Math.random().toString(36).slice(2),note:n4Id,keys:[...keys],preferences:{...p,difficulty:'normal'},index:0,current:null,results:[],elapsedMs:0,started:new Date().toISOString(),timeAcknowledged:false};notebookData().activeSessions[n4Id]=s;save();n4Question()}
 function n4Resume(){const s=n4Active();if(!s)return n4Open();if(s.index>=s.keys.length)return n4Finish();if(s.preferences.mode==='time'&&!s.timeAcknowledged&&s.elapsedMs>=s.preferences.minutes*60000&&!s.current)return n4TimePrompt();n4Question()}
-function n4Resolve(s,outcome){const c=s.current;if(c.outcome)return;if(['independent','retry','hint'].includes(outcome))studyRhythm.confirmAnswer();tickNotebookClock();c.outcome=outcome;const id=s.keys[s.index],r=(notebookData().records[n4Id]||={})[id]||={puzzleId:id,independent:0,retry:0,hint:0,answer:0,skip:0};r[outcome]++;r.last=new Date().toISOString();s.results.push({key:id,outcome,wrong:c.wrong,hint:!!c.hintUsed});pauseNotebookClock(false);save()}
+function n4Resolve(s,outcome){const c=s.current;if(c.outcome)return;tickNotebookClock();c.outcome=outcome;const id=s.keys[s.index],r=(notebookData().records[n4Id]||={})[id]||={puzzleId:id,independent:0,retry:0,hint:0,answer:0,skip:0};r[outcome]++;r.last=new Date().toISOString();s.results.push({key:id,outcome,wrong:c.wrong,hint:!!c.hintUsed});pauseNotebookClock(false);save()}
 function n4Next(){const s=n4Active();if(!s?.current?.outcome)return;s.index++;s.current=null;s.preferences.difficulty='normal';save();n4Resume()}
 function n4TimePrompt(){const s=n4Active();if(!s)return n4Open();const {left,right}=notebookPanel(3,review,n4TimePrompt);notebookHeading(3,left);left.append(el('h3',s.preferences.minutes+'分 勉強できたね！'));right.append(el('p','もう少し つづける？'),btn('つづける',()=>{s.timeAcknowledged=true;save();n4Question()},'primary'),btn('おわる',()=>n4Finish()))}
 function n4Finish(interrupted=false,render=true){const s=n4Active();if(!s)return;if(interrupted&&s.current&&!s.current.outcome&&(s.current.wrong||s.current.hintUsed||s.current.placed.some(i=>i!==null)))n4Resolve(s,'skip');pauseNotebookClock(false);const d=notebookData(),r={id:s.id,note:n4Id,preferences:{...s.preferences},started:s.started,ended:new Date().toISOString(),elapsedMs:s.elapsedMs,keys:[...s.keys],results:s.results.map(x=>({...x})),interrupted};if(!d.sessions.some(x=>x.id===r.id)){d.sessions.push(r);const t=d.note04Totals||={sessions:0,elapsedMs:0};t.sessions++;t.elapsedMs+=r.elapsedMs||0}if(d.sessions.length>300)d.sessions=d.sessions.slice(-300);delete d.activeSessions[n4Id];save();if(render)n4Result(r)}
@@ -1407,6 +1481,7 @@ function worldStoryOpenLearning(stageData,board){
 function worldStoryPageCleared(page,board){
  const book=worldStoryBookOf(page.id);
  if(!book||worldStoryTurnTimer!==null||!worldStoryState().unlocked)return;
+ studyRhythm.confirmStageClear();
  earnClear(page.id);save();resumeLearning=null;
  const pages=worldStoryPages(book.id),next=pages.slice(pages.indexOf(page)+1).find(s=>eligible(s).length);
  const fx=el('div',undefined,'world-story-turn');fx.setAttribute('aria-hidden','true');

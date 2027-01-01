@@ -16,7 +16,7 @@ function startSecretWalk(level) {
  const eligibleTargets = eligible(level);
  const answered = new Set(state.earned);
  const outstanding = eligibleTargets.filter(t => !answered.has(recordKey(t)));
- if (!outstanding.length && !state.cleared.includes(level.id)) return finish();
+ if (!outstanding.length && !state.cleared.includes(level.id)) return finish(false);
  const targets = (outstanding.length ? outstanding : eligibleTargets).slice(0, cfg().count || undefined);
  clear();
  document.body.classList.add('secret-walk-view');

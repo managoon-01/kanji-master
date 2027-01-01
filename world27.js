@@ -12,7 +12,7 @@ function world27() {
 
  const frame = el('iframe');
  frame.title = 'WORLD 27 恐竜 古生物発掘隊';
- frame.src = 'world27-dig.html?v=68351b5baad7';
+ frame.src = 'world27-dig.html?v=f8a06273584c';
  frame.allow = 'autoplay';
  Object.assign(frame.style, {
   position: 'fixed', inset: '0', width: '100%', height: '100%',
@@ -36,7 +36,6 @@ function connectWorld27(child) {
   volume: Number(cfg().volume) / 100,
   animation: cfg().animation,
   wallet:()=>secretWallet(child.document),
-  correctAnswer(){if(active())studyRhythm.confirmAnswer();},
   settings(syncSound,restoreFocus) {
    if (active()) secretSettings(()=>syncSound(cfg().sound),()=>{
     if(active())restoreFocus();
@@ -49,6 +48,7 @@ function connectWorld27(child) {
    if (!active() || !Number.isInteger(index) || index < 0 || index >= 19) return false;
    if (index < ids.length) {
     if (!ids.slice(0,index).every(id => state.cleared.includes(id))) return false;
+    studyRhythm.confirmStageClear();
     const before=total();
     if (earnClear(ids[index])) {
      save();
@@ -56,6 +56,7 @@ function connectWorld27(child) {
      if (cues.length) playCue(cues);
     }
    } else if (worldStagesCleared('w27')) {
+    studyRhythm.confirmStageClear();
     const found=discoveries();
     if (!found.includes(index)) {
      state.world27Discoveries=[...found,index];
