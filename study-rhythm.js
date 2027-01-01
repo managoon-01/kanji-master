@@ -90,9 +90,10 @@
   heading.tabIndex=-1;
   dialog.showModal();
   heading.focus();
-  const music=cfg().sound&&cfg().volume>0?new Audio('assets/audio/study-rest.mp3'):null;
+  const music=cfg().sound&&cfg().volume>0?new Audio('assets/audio/study-rest.mp3?v=3748e46dc238'):null;
   rest={until:Date.now()+restLength,timer,time,notebook,question,media,music};
   if(music){
+   music.loop=true;
    music.volume=.38*cfg().volume/100;
    music.play().catch(()=>{});
   }
