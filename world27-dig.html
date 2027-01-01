@@ -101,9 +101,13 @@ body[data-screen=map] header #sound{pointer-events:auto}
 @media(max-width:650px){.survey{min-width:27px;min-height:27px;padding:2px}.survey .num{width:21px;height:21px}.map-head{gap:4px}.map-head h2{font-size:12px}}
 .header-actions{display:flex;gap:6px;align-items:center}.header-actions button{pointer-events:auto}
 body.no-motion *,body.no-motion *::before,body.no-motion *::after{animation:none!important;transition:none!important}
-</style></head>
+</style><link rel="stylesheet" href="secret-nav.css?v=c96697dd7692"></head>
 <body data-screen="map"><main>
-<header><div><p class="caption">WORLD 27　恐竜</p><h1>古生物発掘隊</h1></div><div class="header-actions"><button class="control" id="exit" type="button" hidden>ひみつエリアへ</button><button class="control" id="sound" type="button" aria-pressed="true">音 ON</button></div></header>
+<header>
+ <button id="exit" class="secret-nav-control" type="button" hidden><img src="assets/icons/back.png" alt="">もどる</button>
+ <div class="secret-nav-heading"><p class="caption">WORLD 27　恐竜</p><h1>古生物発掘隊</h1></div>
+ <div class="header-actions"><button id="sound" class="control" type="button" aria-pressed="true">音 ON</button><button id="configure" class="secret-nav-control" type="button" hidden><img src="assets/icons/settings.png" alt="">設定</button></div>
+</header>
 <section id="map-section" aria-labelledby="map-title">
 <div class="map-head"><h2 id="map-title" tabindex="-1">発掘マップ</h2><span class="chip" id="collection"></span><button id="journal-open" class="control" type="button">化石図鑑</button></div>
 <div id="map">
@@ -476,9 +480,21 @@ slab.onclick=()=>answer(selected);
 byId('back').onclick=()=>showMap(true);
 byId('return').onclick=()=>{if(!awardReady||!host?.claim())showMap(true);};
 byId('exit').hidden=!host;
-byId('exit').onclick=()=>host?.exit();
+byId('exit').onclick=()=>{
+ if(!host)return;
+ if(!dig.hidden)showMap(true);
+ else host.exit();
+};
+const configure=byId('configure');
+if(host){
+ document.querySelector('header').classList.add('secret-nav-header');
+ byId('back').hidden=true;
+ configure.hidden=false;
+ configure.onclick=()=>host.settings(setSound,()=>configure.focus());
+}
 const music=byId('map-music'), soundButton=byId('sound');
 let soundOn=host?.sound!==false, audio=null;
+soundButton.hidden=Boolean(host);
 soundButton.textContent=soundOn?'音 ON':'音 OFF';
 soundButton.setAttribute('aria-pressed',String(soundOn));
 music.volume=.29*volume;
@@ -499,13 +515,14 @@ function engageAudio(){
   return audio;
  }catch{return null}
 }
-soundButton.onclick=()=>{
- soundOn=!soundOn;
+soundButton.onclick=()=>setSound(!soundOn);
+function setSound(enabled){
+ soundOn=enabled;
  soundButton.textContent=soundOn?'音 ON':'音 OFF';
  soundButton.setAttribute('aria-pressed',String(soundOn));
  if(soundOn){engageAudio();playMap();}
  else {music.pause();if(audio?.state==='running')audio.suspend().catch(()=>{});}
-};
+}
 document.addEventListener('pointerdown',()=>{
  if(soundOn){engageAudio();playMap();}
 },{passive:true});

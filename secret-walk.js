@@ -36,17 +36,27 @@ function startSecretWalk(level) {
  if (!stillMode) video.src = level.walkVideo;
 
  const toolbar = el('div', undefined, 'secret-walk-toolbar');
- const heading = el('h1', level.title);
- const back = btn('地図へ', () => world(worldId));
+ toolbar.classList.add('secret-nav-header');
+ const heading = el('div',undefined,'secret-nav-heading');
+ heading.append(el('h1',level.title));
+ const back = secretControl('もどる','back',()=>world(worldId));
  const skip = btn('次の問題へ', () => stop());
- toolbar.append(back, heading, skip);
+ const configure=()=>secretSettings(syncMusic,()=>{
+  if(moving&&!stillMode){video.play()?.catch(switchToStills);waitForPlayback();}
+ },()=>{
+  if(moving&&!stillMode){video.pause();clearTimeout(loadTimer);}
+ },true);
+ const tools=el('div',undefined,'secret-nav-tools');
+ tools.append(skip);
+ heading.append(tools);
+ toolbar.append(back,heading,secretControl('設定','settings',configure));
 
  const panel = el('section', undefined, 'secret-walk-panel');
  panel.hidden = true;
  panel.setAttribute('aria-label', '漢字の問題');
  board.append(fallback, video, toolbar, panel);
  app.append(board);
- resumeLearning = () => settings(() => startSecretWalk(level));
+ resumeLearning = configure;
 
  let index = 0;
  let frame = 0;
@@ -54,12 +64,15 @@ function startSecretWalk(level) {
  let loadTimer;
  let moving = false;
  const castle = worldId === 'w25';
- const bgm = castle && cfg().sound && cfg().volume ? new Audio('assets/audio/w25-castle-bgm.mp3?v=7a86271307b9') : null;
- if (bgm) {
-  bgm.loop = true;
-  bgm.volume = cueBaseGain * .60 * Number(cfg().volume) / 100;
-  bgm.play()?.catch(() => {});
+ const bgm = castle ? new Audio('assets/audio/w25-castle-bgm.mp3?v=7a86271307b9') : null;
+ if(bgm)bgm.loop=true;
+ function syncMusic(){
+  if(!bgm)return;
+  bgm.volume=cueBaseGain*.60*Number(cfg().volume)/100;
+  if(cfg().sound&&bgm.volume)bgm.play()?.catch(()=>{});
+  else bgm.pause();
  }
+ syncMusic();
  const previousTarget = level.targets[level.targets.indexOf(targets[0])-1];
  const startAt = outstanding.length && answered.has(level.id+':'+previousTarget?.wordId) ? previousTarget.walk.time : 0;
  let initialSeek = startAt > 0;

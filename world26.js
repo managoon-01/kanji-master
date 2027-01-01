@@ -790,9 +790,8 @@ function alternatives(item){
 
 return function(root){
  root.innerHTML=`
-<div class="sea-header"><h1>WORLD 26　海底王国</h1><div class="tools"><button id="sea-exit" type="button">ひみつエリアへ</button>
-<button id="sound" aria-pressed="true">音 ON</button><button id="motion" aria-pressed="false">泡を止める</button><button id="map" hidden>ステージマップ</button>
-</div></div>
+<div class="sea-header secret-nav-header"><span id="sea-back-slot"></span><div class="secret-nav-heading"><h1>WORLD 26　海底王国</h1><div class="secret-nav-tools">
+<button id="motion" aria-pressed="false">泡を止める</button></div></div><span id="sea-settings-slot"></span></div>
 <section id="stage-map" aria-label="海底王国のステージマップ">
 <div class="sea-map-frame">
 <img id="map-art" width="1672" height="941" alt="海藻と魚が広がる海の奥に、金色の屋根の王宮が見える" src="assets/maps/stage-map-w26.webp">
@@ -816,7 +815,7 @@ return function(root){
 <img id="award" hidden src="assets/globes/w26.png" alt="海底王国のスノードーム">
 <button id="next" class="primary" hidden></button>
 </section>
-<audio id="music" preload="none" loop src="assets/audio/w26-sea-bgm.mp3?v=338c31f8d833"></audio>`;
+<audio id="music" preload="none" loop src="assets/audio/w26-sea-bgm.mp3?v=8d73ae90120e"></audio>`;
 const $=id=>root.querySelector("#"+id);
 const music=$('music');
 let sound=cfg().sound;
@@ -872,7 +871,7 @@ const mapNames=[
 
 function shelf(moveFocus=false){
  generation+=1;playing=false;endMusic();
- $('pool').hidden=$('question-panel').hidden=$('map').hidden=$('assembled').hidden=true;
+ $('pool').hidden=$('question-panel').hidden=$('assembled').hidden=true;
  $('sheet').hidden=$('next').hidden=$('award').hidden=true;
  $('stage-map').hidden=false;
  root.classList.toggle('map-open',true);
@@ -918,7 +917,7 @@ function start(i){
  questions=drawRound(i);
  $('sheet').hidden=$('stage-map').hidden=true;
  root.classList.toggle('map-open',false);
- $('pool').hidden=$('question-panel').hidden=$('map').hidden=false;
+ $('pool').hidden=$('question-panel').hidden=false;
  root.style.setProperty('--sea-scene','url(assets/scenes/'+world26StageId(i)+'.webp)');
  startMusic();render();
 }
@@ -1057,23 +1056,20 @@ function answer(node,char){
   busy=false;
  },forceStill?20:210);
 }
-$('map').onclick=()=>shelf(true);
 $('motion').onclick=()=>{
  const still=root.classList.toggle('still');
  $('motion').textContent=still?'泡を動かす':'泡を止める';
  $('motion').setAttribute('aria-pressed',String(still));
 };
-$('sound').onclick=()=>{
- sound=!sound;
- $('sound').textContent=sound?'音 ON':'音 OFF';
- $('sound').setAttribute('aria-pressed',String(sound));
- state.config.sound=sound;
- save();
- if(!sound){endMusic();stopAudio();}else if(playing)startMusic();
-};
-$('sea-exit').onclick=()=>areaEntry('secret');
-$('sound').textContent=sound?'音 ON':'音 OFF';
-$('sound').setAttribute('aria-pressed',String(sound));
+$('sea-back-slot').replaceWith(secretControl('もどる','back',()=>{
+ if(root.classList.contains('map-open'))areaEntry('secret');
+ else shelf(true);
+}));
+$('sea-settings-slot').replaceWith(secretControl('設定','settings',()=>secretSettings(()=>{
+ sound=cfg().sound;
+ if(!sound){endMusic();stopAudio();}
+ else if(playing)startMusic();
+})));
 root.classList.toggle('still',forceStill);
 $('motion').textContent=forceStill?'泡を動かす':'泡を止める';
 $('motion').setAttribute('aria-pressed',String(forceStill));

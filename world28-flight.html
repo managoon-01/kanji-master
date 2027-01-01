@@ -158,10 +158,15 @@ main > header h1{font-size:clamp(17px,2.8vw,32px)}
 .reward-panel p{font-size:clamp(13px,2.5vmin,18px);margin:0 0 8px}
 #close-reward{border-color:#bb8b40;color:#231b2d;background:linear-gradient(#fff4c6,#e5b965);min-height:38px;padding:6px 22px}
 </style>
+<link rel="stylesheet" href="secret-nav.css?v=c96697dd7692">
 </head>
 <body>
 <main>
-<header><div><p class="world">WORLD 28 宇宙</p><h1>星の航路</h1></div><div class="header-tools"><button id="exit-world28" type="button" hidden>もどる</button><p id="progress"></p><button id="audio-toggle" type="button" aria-pressed="true">音 ON</button></div></header>
+<header>
+ <button id="exit-world28" class="secret-nav-control" type="button" hidden><img src="assets/icons/back.png" alt="">もどる</button>
+ <div class="secret-nav-heading"><p class="world">WORLD 28 宇宙</p><h1>星の航路</h1><p id="progress"></p></div>
+ <div class="header-tools"><button id="audio-toggle" type="button" aria-pressed="true">音 ON</button><button id="configure" class="secret-nav-control" type="button" hidden><img src="assets/icons/settings.png" alt="">設定</button></div>
+</header>
 <div class="cockpit-frame">
  <div id="view" data-scene="0" data-stage="0" aria-label="正面と左右の窓に続く飛行中の宇宙">
  
@@ -256,6 +261,13 @@ audioToggle.setAttribute('aria-pressed',String(listening));
 const exitWorld=byId('exit-world28');
 exitWorld.hidden=!host;
 exitWorld.onclick=()=>host?.exit();
+const configure=byId('configure');
+if(host){
+ document.querySelector('header').classList.add('secret-nav-header');
+ audioToggle.hidden=true;
+ configure.hidden=false;
+ configure.onclick=()=>host.settings(setSound,()=>configure.focus());
+}
 window.addEventListener?.('pagehide',()=>{
  music.pause();
  if(audio&&audio.state!=='closed')audio.close().catch(()=>{});
@@ -275,8 +287,9 @@ function activateAudio(){
  }
  playMusic();
 }
-audioToggle.onclick=()=>{
- listening=!listening;
+audioToggle.onclick=()=>setSound(!listening);
+function setSound(enabled){
+ listening=enabled;
  audioToggle.textContent=listening?'音 ON':'音 OFF';
  audioToggle.setAttribute('aria-pressed',String(listening));
  if(listening)activateAudio();
@@ -285,7 +298,7 @@ audioToggle.onclick=()=>{
   engineStop?.();
   if(audio?.state==='running')audio.suspend().catch(()=>{});
  }
-};
+}
 music.volume=.25*volume;
 function tone(frequency,endFrequency,duration,peak,type='sine',delay=0){
  if(!listening||!volume||audio?.state!=='running')return;
