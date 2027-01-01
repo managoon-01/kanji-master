@@ -2,7 +2,7 @@
 
 // All times are measured in the visible app. The rest deadline continues while away.
 const studyRhythm=(() => {
- const nudgeAfter=90_000;
+ const nudgeAfter=120_000;
  const restAfter=600_000;
  const restLength=60_000;
  let last=performance.now(), used=0, withoutStudy=0;

@@ -156,9 +156,9 @@ function save(){if(storyUnlocked())state.japaneseStoryAccess=true;syncWorldStori
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
 function btn(txt,fn,cls){const b=el('button',txt,cls);b.onclick=e=>{if(!b.classList.contains("matchcard")&&!b.classList.contains("plot")&&!b.dataset.silent)playCue("click");fn(e)};return b}
 let hintTimer, resumeLearning=null;
-let matchFaceObserver=null;
+let matchFaceObserver=null, disposeGardenMotion=null;
 
-function clear(keepCandyMusic=false){if(keepCandyMusic!==true)candyWorld.stopMusic();if(world27Frame){world27Frame.remove();world27Frame=null;}if(world28Frame){world28Frame.remove();world28Frame=null;}if(disposeWorld26){disposeWorld26();disposeWorld26=null;}document.body.classList.remove('world26-view','world29-view');if(disposeSecretWalk){disposeSecretWalk();disposeSecretWalk=null;}worldStoryCancelTurn();if(document.body.classList.contains('master-title-view')){stopAudio();document.body.classList.remove('master-title-view')}matchFaceObserver?.disconnect();matchFaceObserver=null;pauseNotebookClock();if(window.speechSynthesis)window.speechSynthesis.cancel();resumeLearning=null;app.classList.remove("settingsview");document.body.classList.remove("learning","titlepage","worldmap","stagemap","rewardroom","reviewroom","secret-walk-view");clearTimeout(hintTimer);window.scrollTo(0,0);if(drag){drag.g.remove();drag=null}app.replaceChildren();apply();save()}
+function clear(keepCandyMusic=false){disposeGardenMotion?.();disposeGardenMotion=null;if(keepCandyMusic!==true)candyWorld.stopMusic();if(world27Frame){world27Frame.remove();world27Frame=null;}if(world28Frame){world28Frame.remove();world28Frame=null;}if(disposeWorld26){disposeWorld26();disposeWorld26=null;}document.body.classList.remove('world26-view','world29-view');if(disposeSecretWalk){disposeSecretWalk();disposeSecretWalk=null;}worldStoryCancelTurn();if(document.body.classList.contains('master-title-view')){stopAudio();document.body.classList.remove('master-title-view')}matchFaceObserver?.disconnect();matchFaceObserver=null;pauseNotebookClock();if(window.speechSynthesis)window.speechSynthesis.cancel();resumeLearning=null;app.classList.remove("settingsview");document.body.classList.remove("learning","titlepage","worldmap","stagemap","rewardroom","reviewroom","secret-walk-view");clearTimeout(hintTimer);window.scrollTo(0,0);if(drag){drag.g.remove();drag=null}app.replaceChildren();apply();save()}
 function tile(s,txt,fn,disabled=false){const b=btn('',fn,'tile');b.disabled=disabled;const im=el('img');im.src=s.image;im.alt='';b.append(im,el('span',txt));return b}
 let menuOpened=false;
 const worldNames={w01:'自然',w02:'学校',w03:'家',w04:'町',w05:'動物園',w06:'海と水族館',w07:'買い物',w08:'運動会',w10:'夜空',w09:'田畑',w21:'春',w22:'夏祭り',w23:'秋',w24:'冬',w11:'桃太郎',w12:'浦島太郎',w13:'かぐや姫',w14:'花さかじいさん',w15:'おむすびころりん',w16:'かさじぞう',w17:'一寸ぼうし',w18:'かちかちやま',w19:'つるの恩返し',w20:'さるかに合戦'};
@@ -508,29 +508,35 @@ function settings(onClose=backHome,inLearning=false,reviewOnly=false,dialogOptio
 }
 
 
-const groups=[['花と木',4,'🌷🌻🌼🌸🌹🪻🌱🌿🍀🌳','チューリップ,ひまわり,白い花,桜,バラ,ラベンダー,芽,ハーブ,クローバー,木,にんじん,レタス,ラディッシュ,パンジー,マーガレット'],['どうぶつ',6,'','うさぎ,りす,ことり,ねこ,いぬ,ひつじ,くま,きつね,かめ,はりねずみ,ハムスター,モルモット'],['庭の道具',5,'','ベンチ,じょうろ,植木鉢,鳥の家,風車,ランタン,小さな橋,噴水,柵,石の道,鳥の巣,手おし車,小鳥の水あび台,ピクニックシート,石のアーチ'],['おやつ',3,'','りんご,いちご,ぶどう,みかん,さくらんぼ,ケーキ,クッキー,プリン,ドーナツ,アイス'],['空と海',8,'','星,月,太陽,雲,虹,貝がら,魚,イルカ,帆船,灯台'],['学校の宝物',5,'','本,絵本,色鉛筆,折り紙,ノート,筆箱,地球儀,時計,絵の具,ランドセル']];
+const groups=[['花と木',4,'🌷🌻🌼🌸🌹🪻🌱🌿🍀🌳','チューリップ,ひまわり,白い花,桜,バラ,ラベンダー,芽,ハーブ,クローバー,木,にんじん,レタス,ラディッシュ,パンジー,マーガレット,松の盆栽,もみじの盆栽,すずらんの鉢植え,パキラ,モンステラ,ヤシ,ガジュマル,サボテン'],['どうぶつ',6,'','うさぎ,りす,ことり,ねこ,フレンチブルドッグ,ひつじ,くま,きつね,かめ,はりねずみ,ハムスター,モルモット'],['庭の道具',5,'','ベンチ,じょうろ,植木鉢,木のブランコ,風車,ランタン,小さな橋,噴水,柵,石の道,鳥の巣,手おし車,小鳥の水あび台,ピクニックシート,石のアーチ,クリスマスツリー,プール,すべり台,街灯,お地蔵さま（三人）,バーベキューセット,ソロテント,キャンプファイヤー,雪だるま'],['おやつ',3,'','りんご,いちご,ぶどう,みかん,さくらんぼ,ケーキ,クッキー,プリン,ドーナツ,アイス'],['空と海',8,'','星,月,太陽,雲,虹,貝がら,魚,イルカのぬいぐるみ,帆船,灯台'],['学校の宝物',5,'','本,絵本,色鉛筆,折り紙,ノート,筆箱,地球儀,時計,絵の具,ピクニックバスケット']];
 const treasurePrices = [
- [12,14,11,18,17,15,12,13,14,22,12,13,14,16,15],
+ [12,14,11,18,17,15,12,13,14,22,12,13,14,16,15,32,32,22,26,27,28,28,21],
  [18,18,16,22,23,21,25,25,23,24,21,23],
- [23,13,12,20,28,22,36,40,25,28,17,21,23,19,32],
+ [23,13,12,20,28,22,36,40,25,28,17,21,23,19,32,42,48,44,32,36,45,39,35,30],
  [4,4,4,6,6,6,8,9,9,11],
  [16,18,18,17,23,19,24,28,33,36],
  [12,13,12,11,12,14,22,21,18,24],
  [39,42,45,41,72,35],
  [24,26,30,29,34,39],
- [48,54,60,66,74,135],
+ [48,54,60,66,74,135,104],
  [4,5,5,6,6,9],
  [20,19,21,25,25,33],
- [20,31,15,19]
+ [20,31,15,19,31],
+ [19,26,22,18,22],
+ [84,66,165,165,165],
+ [58,58,69]
 ];
 const treasureSeries = [
  ...groups.map(([label,,,names])=>[label,names]),
  ['宝石','ルビー,サファイア,エメラルド,アメジスト,ダイヤモンド,アクアマリン'],
  ['星の砂','朝焼け,夕焼け,星空,月明かり,オーロラ,銀河'],
- ['ミニスノードーム','花畑,森林,海,星空,月夜,お城'],
+ ['ミニスノードーム','花畑,森林,海,星空,月夜,お城,クリスマス'],
  ['こんぺいとう','桜色,水色,若草色,すみれ色,たまご色,虹色'],
  ['ぬいぐるみ','くま,うさぎ,ねこ,きつね,ペンギン,恐竜'],
- ['池のなかま','金魚,こい,メダカ,ハス']
+ ['池のなかま','金魚,こい,メダカ,ハス,ウーパールーパー'],
+ ['原宿スイーツ','わたあめ,レインボークレープ,フルーツあめ,虹色ロリポップ,デコドーナツ'],
+ ['特別な宝物','ピンズの額縁,天体望遠鏡,ゲーム機（赤と青）,ゲーム機（パステル）,ゲーム機（黄と青）'],
+ ['庭の季節','雪,枯れ葉,桜の木']
 ].map(([label,names],series)=>({
  label,
  items:names.split(',').map((name,index)=>({
@@ -541,25 +547,47 @@ const isFoodSeries=series=>series===3||series===9;
 const retiredFoodIds=new Set(treasureSeries.flatMap((group,series)=>
  isFoodSeries(series)?group.items.map(item=>item.id):[]
 ));
-const discontinuedTreasureIds=new Set(['4-0','4-1','4-2','4-3','2-2','1-6','1-7','10-0','10-3']);
-const items=treasureSeries.flatMap(group=>group.items.filter(item=>!retiredFoodIds.has(item.id)));
-const shopItems=items.filter(item=>!discontinuedTreasureIds.has(item.id));
+const discontinuedTreasureIds=new Set(['4-0','4-1','4-2','4-3','2-2','1-6','1-7','10-3']);
+const retiredTreasureIds=new Set([...retiredFoodIds,...discontinuedTreasureIds]);
+const items=treasureSeries.flatMap(group=>group.items.filter(item=>!retiredTreasureIds.has(item.id)));
 const treasureById=new Map(items.map(item=>[item.id,item]));
 
-function removeRetiredFood(){
- state.owned=state.owned.filter(id=>!retiredFoodIds.has(id));
+function removeRetiredTreasures(){
+ state.owned=state.owned.filter(id=>!retiredTreasureIds.has(id));
  for(const [slot,id] of Object.entries(state.garden)){
-  if(retiredFoodIds.has(id))delete state.garden[slot];
+  if(retiredTreasureIds.has(id))delete state.garden[slot];
  }
 }
-const treasurePages=treasureSeries.flatMap((_,series)=>{
- const stock=shopItems.filter(item=>item.series===series);
- return Array.from({length:Math.ceil(stock.length/6)},(_,page)=>({series,items:stock.slice(page*6,page*6+6)}));
-});
+const allTreasureIds=series=>items.filter(item=>item.series===series).map(item=>item.id);
+const treasureDepartments=[
+ ['plants','花・植物',[
+  '0-0','0-1','0-2','0-4','0-5','0-13','0-14','0-17','0-6','0-7','0-8',
+  '0-10','0-11','0-12','0-9','0-3','0-15','0-16','0-18','0-19','0-20','0-21','0-22'
+ ]],
+ ['animals','どうぶつ',['1-3','1-4','1-0','1-10','1-11','1-1','1-2','1-5','1-8','1-9']],
+ ['pond','池と水辺',['11-0','11-1','11-2','11-4','11-3','4-6','4-8','4-5','4-9','4-4']],
+ ['garden','庭と遊具',['2-0','2-3','2-17','2-16','2-10','2-12','2-1','2-11','2-4','2-5','2-18','2-6','2-7','2-8','2-9','2-14','2-19']],
+ ['outdoor','ピクニック・キャンプ',['5-9','2-13','2-20','2-21','2-22','13-1']],
+ ['seasons','季節の飾り',['14-2','14-1','14-0','2-23','2-15']],
+ ['sweets','原宿スイーツ',allTreasureIds(12)],
+ ['plush','ぬいぐるみ',[...allTreasureIds(10),'4-7']],
+ ['gems','宝石',allTreasureIds(6)],
+ ['sand','星の砂',allTreasureIds(7)],
+ ['globes','スノードーム',allTreasureIds(8)],
+ ['keepsakes','小物・特別な宝物',[...allTreasureIds(5).filter(id=>id!=='5-9'),'13-0','13-2','13-3','13-4']]
+];
+const displayTreasureIds=treasureDepartments.flatMap(([, ,ids])=>ids);
+const orderedTreasures=displayTreasureIds.map(id=>treasureById.get(id));
+const treasureDepartmentByItem=new Map(treasureDepartments.flatMap(([department,,ids])=>ids.map(id=>[id,department])));
+const treasurePages=treasureDepartments.flatMap(([department,,ids])=>
+ Array.from({length:Math.ceil(ids.length/6)},(_,page)=>({
+  department,items:ids.slice(page*6,page*6+6).map(id=>treasureById.get(id))
+ }))
+);
 function treasureImage(item){
  const picture=el('img',undefined,'treasure-picture');
  picture.alt='';
- picture.src='assets/treasures/'+item.id+'.webp?v=step07-r2';
+ picture.src='assets/treasures/'+item.id+'.webp?v='+(['0-22','1-4','2-3','2-20','2-23','4-7','5-9'].includes(item.id)?'garden-release':'step07-r2');
  picture.decoding='async';
  picture.draggable=false;
  return picture;
@@ -595,7 +623,7 @@ function treasureDetails(item,fromShop){
 }
 function page(title,sub){clear();app.append(operationLabel(btn('',worlds),'back','ホーム'),el('h1',title),el('p',sub))}
 function wallet(){return el('p',`つかえる星 ★ ${balance()}　／　集めた星 ★ ${total()}`,'wallet')}
-function purchase(id){const it=treasureById.get(id);if(!it||discontinuedTreasureIds.has(id)||state.owned.includes(id)||balance()<it.price)return false;state.spent+=it.price;state.owned.push(id);save();return true}
+function purchase(id){const it=treasureById.get(id);if(!it||state.owned.includes(id)||balance()<it.price)return false;state.spent+=it.price;state.owned.push(id);save();return true}
 function room(id,title,back,refresh){clear();document.body.classList.add('worldmap','rewardroom');const map=el('section',undefined,'worldcanvas roomcanvas room-'+id);const bg=el('img',undefined,'worldbackground');bg.src='assets/home/'+id+'.webp'+(id==='shop'?'?v=treasure07':id==='garden'?'?v=garden-pond-bench-v4':'');bg.alt=title;map.append(bg);const hud=el('div',undefined,'maphud areahud');const w=el('div',undefined,'mapwallet');const star=el('img');star.src='assets/icons/star.png';star.alt='星';w.append(star,el('strong',String(balance())));hud.append(iconButton('もどる','back',back,'mapsettings'),el('h1',title,'areatitle'),w,iconButton('設定','settings',()=>settings(refresh),'mapsettings'));map.append(hud);const nav=el('nav',undefined,'mapnav');for(const [label,icon,fn] of [['ぼうけん','adventure',worlds],['自分の家','home',houseEntry],['ふく習','review',review],['学習記ろく','records',records]])nav.append(iconButton(label,icon,fn,'mapnavbutton'));nav.children[1].setAttribute('aria-current','page');app.append(map,nav);return map}
 let shopPage=0, bookPage=0, selectedItem=null, gardenPage=0;
 function shop(message=''){
@@ -604,15 +632,14 @@ function shop(message=''){
  const tools=el('div',undefined,'treasure-shop-tools');
  const select=el('select');
  select.setAttribute('aria-label','宝物の種類');
- for(const [index,group] of treasureSeries.entries()){
-  if(!treasurePages.some(page=>page.series===index))continue;
-  const option=el('option',group.label);
-  option.value=String(index);
+ for(const [department,label] of treasureDepartments){
+  const option=el('option',label);
+  option.value=department;
   select.append(option);
  }
- select.value=String(current.series);
+ select.value=current.department;
  select.onchange=()=>{
-  shopPage=treasurePages.findIndex(page=>page.series===Number(select.value));
+  shopPage=treasurePages.findIndex(page=>page.department===select.value);
   shop();
   app.querySelector('.treasure-shop-tools select')?.focus();
  };
@@ -643,13 +670,12 @@ function shop(message=''){
 const bookPageSize=6;
 function collection(){
  const map=room('collection','たからもの図鑑',houseEntry,collection);
- const entries=items.filter(item=>!discontinuedTreasureIds.has(item.id)||state.owned.includes(item.id));
  const spreadSize=bookPageSize*2;
- const spreadCount=Math.ceil(entries.length/spreadSize);
+ const spreadCount=Math.ceil(items.length/spreadSize);
  for(const side of [0,1]){
   const start=bookPage*spreadSize+side*bookPageSize;
   const sheet=el('div',undefined,'treasure-sheet treasure-sheet-'+side);
-  for(const item of entries.slice(start,start+bookPageSize)){
+  for(const item of orderedTreasures.slice(start,start+bookPageSize)){
    if(state.owned.includes(item.id)){
     const entry=btn('',()=>treasureDetails(item,false),'treasure-entry');
     entry.append(treasureImage(item),el('strong',treasureName(item)));
@@ -668,39 +694,46 @@ function collection(){
  next.setAttribute('aria-label','次の見開き');
  prev.disabled=bookPage===0;
  next.disabled=bookPage>=spreadCount-1;
- const found=entries.filter(item=>state.owned.includes(item.id)).length;
+ const found=items.filter(item=>state.owned.includes(item.id)).length;
  const left=bookPage*2+1;
- const last=Math.ceil(entries.length/bookPageSize);
+ const last=Math.ceil(items.length/bookPageSize);
  const pages=left===last?String(left):left+'–'+(left+1);
- map.append(prev,next,el('p',`宝もの ${found} / ${entries.length}　・　${pages} / ${last} ページ`,'treasure-book-count'));
+ map.append(prev,next,el('p',`宝もの ${found} / ${items.length}　・　${pages} / ${last} ページ`,'treasure-book-count'));
 }
 
 const gardenZones=[
- ['花だん','planter',5],
+ ['畑','planter',5],
  ['木の台の上段','bonsai',4],
  ['どうぶつの広場','animals',3],
  ['丸テーブル','table',4],
  ['庭の石と道具置き場','tools',4],
  ['切り株と石の台','display',4],
- ['芝生','lawn',3],
+ ['芝生','lawn',8],
  ['小道わき','pathside',2],
  ['池','pond',5],
- ['木の台の手前の段','bonsai-front',4]
+ ['木の台の手前の段','bonsai-front',4],
+ ['木のプランター','raised',3],
+ ['木の枝','tree',3],
+ ['プールの水面','pool',1]
 ];
 const gardenZoneOffsets=gardenZones.map((_,zone)=>gardenZones.slice(0,zone).reduce((sum,[,,count])=>sum+count,0));
 const gardenPageSize=gardenZones.reduce((sum,[,,count])=>sum+count,0);
 const gardenPlantIds=new Set(['0-6','0-8','0-9','0-10','0-11','0-12','0-13','0-14']);
-const gardenWaterIds=new Set(['4-6','4-7','4-8']);
+const gardenWaterIds=new Set(['4-6']);
+const boatId='4-8', poolId='2-16';
+const gardenSeasons=new Map([['14-0','winter'],['14-1','autumn'],['14-2','spring']]);
 const pondTreasureSeries=11;
-const gardenGroundIds=new Set(['2-0','2-2','2-3','2-4','2-6','2-7','2-8','2-9','2-11','2-12','2-13','2-14']);
+const gardenGroundIds=new Set(['2-0','2-2','2-3','2-4','2-6','2-7','2-8','2-9','2-11','2-12','2-13','2-14','2-15','2-16','2-17','2-18','2-19','2-20','2-21','2-22','2-23','14-2']);
 const gardenPickerGroups=[
- ['植物',[0]],['動物',[1]],
- ['お庭',[2]],['池',[11]],['小物',[5,6,7,8,10]],['その他',[4]]
+ ['植物',['plants']],['動物',['animals']],['水辺',['pond']],
+ ['お庭',['garden','outdoor','seasons']],['おやつ',['sweets']],
+ ['小物',['plush','gems','sand','globes','keepsakes']]
 ];
 let gardenPickerGroup=0, gardenPickerScroll=0, gardenPickerOpen=false;
 function enterGarden(){
  gardenPickerOpen=false;
  selectedItem=null;
+ gardenVisits.clear();
  garden();
 }
 function legacyGardenZone(item){
@@ -712,10 +745,14 @@ function legacyGardenZone(item){
 function fittingGardenZones(item){
  if(item.series===pondTreasureSeries)return [8];
  if(gardenWaterIds.has(item.id))return [8,3,5];
- if(item.id==='2-10')return [5,6,7];
+ if(item.id===boatId)return [8,12,3,5];
+ if(gardenSeasons.has(item.id)||item.id===poolId)return [6];
+ if(item.id==='13-1')return [4,6,7];
+ if(item.id==='2-10')return [5,6,7,11];
+ if(item.id==='2-5')return [1,3,4,5,7,11];
  if(item.id==='2-6'||item.id==='2-9')return [7,6];
  if(item.series===2)return gardenGroundIds.has(item.id)?[4,6,7]:[1,3,4,5,7];
- if(item.series===0)return gardenPlantIds.has(item.id)?[0,6]:[1,9,5,6];
+ if(item.series===0)return gardenPlantIds.has(item.id)?[0,6,10]:[1,9,5,6];
  if(item.series===1)return [2,6];
  return [5,3,1];
 }
@@ -727,18 +764,20 @@ function firstFreeGardenSlot(zones){
   for(const zone of zones){
    for(let index=0;index<gardenZones[zone][2];index++){
     const slot=gardenSlot(page,zone,index);
-    if(!state.garden[slot])return slot;
+    if(!state.garden[slot]&&validWaterSlot(slot))return slot;
    }
   }
  }
 }
 function migrateGarden(){
- if(state.gardenZonesV5)return;
+ if(state.gardenZonesV7)return;
  const oldPlacements=Object.entries(state.garden);
  state.garden={};
- if(state.gardenZonesV4||state.gardenZonesV3||state.gardenZonesV2||state.gardenZonesV1){
-  const oldPageSize=state.gardenZonesV4?34:state.gardenZonesV3?30:state.gardenZonesV2?22:18;
-  const oldOffsets=[0,3,7,10,14,18,22,25,27,30];
+ if(state.gardenZonesV6||state.gardenZonesV5||state.gardenZonesV4||state.gardenZonesV3||state.gardenZonesV2||state.gardenZonesV1){
+  const oldPageSize=state.gardenZonesV6?49:state.gardenZonesV5?38:state.gardenZonesV4?34:state.gardenZonesV3?30:state.gardenZonesV2?22:18;
+  const oldOffsets=state.gardenZonesV6?[0,5,9,12,16,20,24,32,34,39,43,46]:
+   state.gardenZonesV5?[0,5,9,12,16,20,24,27,29,34]:[0,3,7,10,14,18,22,25,27,30];
+  const misplaced=[];
   for(const [key,id] of oldPlacements){
    const slot=Number(key);
    if(!Number.isSafeInteger(slot)||slot<0||!treasureById.has(id))continue;
@@ -746,19 +785,34 @@ function migrateGarden(){
    const page=Math.floor(slot/oldPageSize);
    const zone=oldPageSize===18?Math.floor(offset/3):oldOffsets.findLastIndex(start=>start<=offset);
    const index=offset-(oldPageSize===18?zone*3:oldOffsets[zone]);
-   state.garden[gardenSlot(page,zone,index)]=id;
+   if(id==='4-7'&&zone===8)misplaced.push(id);
+   else state.garden[gardenSlot(page,zone,index)]=id;
   }
+  for(const id of misplaced)state.garden[firstFreeGardenSlot([3,5,1])]=id;
  }else{
   for(const id of new Set(oldPlacements.map(([,id])=>id))){
    const item=treasureById.get(id);
    if(item)state.garden[firstFreeGardenSlot([legacyGardenZone(item)])]=id;
   }
  }
- state.gardenZonesV5=true;
+ state.gardenZonesV7=true;
  save();
 }
+function onGardenPage(page,visit){
+ const start=page*gardenPageSize;
+ for(let slot=start;slot<start+gardenPageSize;slot++){
+  if(visit(state.garden[slot],slot))return slot;
+ }
+ return null;
+}
+function validWaterSlot(slot){
+ if(slot%gardenPageSize!==gardenZoneOffsets[12])return true;
+ return onGardenPage(Math.floor(slot/gardenPageSize),id=>id===poolId)!==null;
+}
 function gardenSlotAllowed(slot,item,zones=fittingGardenZones(item)){
- if(state.garden[slot])return state.garden[slot]===item.id;
+ if(!validWaterSlot(slot))return false;
+ const occupant=state.garden[slot];
+ if(occupant)return occupant===item.id||gardenSeasons.has(occupant)&&gardenSeasons.has(item.id);
  const offset=slot%gardenPageSize;
  return zones.some(zone=>offset>=gardenZoneOffsets[zone]&&offset<gardenZoneOffsets[zone]+gardenZones[zone][2]);
 }
@@ -766,6 +820,22 @@ function place(slot,id){
  const item=treasureById.get(id);
  if(!item||!state.owned.includes(id)||!Number.isSafeInteger(slot)||slot<0)return false;
  if(!gardenSlotAllowed(slot,item))return false;
+ const page=Math.floor(slot/gardenPageSize);
+ if(gardenSeasons.has(id)){
+  const previous=onGardenPage(page,value=>gardenSeasons.has(value));
+  if(previous!==null)delete state.garden[previous];
+ }
+ if(id===poolId){
+  const previous=Object.keys(state.garden).find(key=>state.garden[key]===poolId);
+  if(previous!==undefined){
+   const oldWater=gardenSlot(Math.floor(Number(previous)/gardenPageSize),12,0);
+   const newWater=gardenSlot(page,12,0);
+   if(oldWater!==newWater&&state.garden[oldWater]){
+    state.garden[newWater]=state.garden[oldWater];
+    delete state.garden[oldWater];
+   }
+  }
+ }
  for(const key of Object.keys(state.garden)){
   if(state.garden[key]===id)delete state.garden[key];
  }
@@ -774,8 +844,13 @@ function place(slot,id){
  return true;
 }
 function gardenItemClass(item,zone){
- if(zone===8)return item.id==='11-3'?'garden-lotus':item.series===pondTreasureSeries?'garden-swimmer':'garden-floats';
- if(zone===0)return 'garden-bed-plant';
+ if(zone===12)return 'garden-pool-boat';
+ if(zone===8)return item.id==='11-3'?'garden-lotus':item.id===boatId?'garden-floats':'garden-swimmer';
+ if(item.id===poolId)return 'garden-pool';
+ if(item.id==='14-2')return 'garden-cherry';
+ if(item.id==='2-20')return 'garden-large garden-grill';
+ if(item.id==='2-22')return 'garden-large garden-fire';
+ if(zone===0||zone===10)return 'garden-bed-plant';
  if(item.id==='2-6')return 'garden-bridge';
  if(item.id==='2-9')return 'garden-paving';
  if(gardenGroundIds.has(item.id))return 'garden-large';
@@ -795,7 +870,7 @@ function gardenPicker(owned,selected,onDrag){
  const categories=el('div',undefined,'garden-picker-categories');
  categories.setAttribute('role','group');
  categories.setAttribute('aria-label','宝ものの種類');
- const matches=([,series],item)=>series.includes(item.series);
+ const matches=([,departments],item)=>departments.includes(treasureDepartmentByItem.get(item.id));
  const available=gardenPickerGroups.map(group=>owned.some(item=>matches(group,item)));
  if(!available[gardenPickerGroup]){
   gardenPickerGroup=available.indexOf(true);
@@ -859,9 +934,146 @@ function gardenPicker(owned,selected,onDrag){
  });
  return panel;
 }
+const gardenVisits=new Map();
+const gardenMotionClock=performance.now();
+function animateGarden(map){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return null;
+ const animals=[...map.querySelectorAll('.garden-animal,.garden-swimmer')];
+ if(!animals.length)return null;
+ const point=node=>{
+  const style=getComputedStyle(node);
+  return [parseFloat(style.getPropertyValue('--x')),parseFloat(style.getPropertyValue('--y'))];
+ };
+ const getItem=id=>map.querySelector('[data-garden-item="'+id+'"]');
+ const birdStops=['2-10','2-12'].flatMap(id=>{
+  const target=getItem(id);
+  if(!target)return [];
+  const [x,y]=point(target);
+  const height=100*target.querySelector('img').getBoundingClientRect().height/map.clientHeight;
+  return [[x,y-height*(id==='2-10'?.21:.54)]];
+ });
+ const playStations=['2-16','2-17','2-3'].flatMap(id=>{
+  const target=getItem(id);
+  if(!target)return [];
+  const [x,y]=point(target);
+  return [{id,x,y}];
+ });
+ const animationByAnimal=new Map();
+ const startAnimation=(animal,route,ms,time,leftFacing=false)=>{
+  const picture=animal.firstElementChild;
+  const frames=[];
+  const poses=[];
+  const [x,y]=point(animal);
+  let facing=leftFacing?-1:1;
+  for(const [index,[px,py,phase,opacity=1,scale=1]] of route.entries()){
+   const next=route[index+1];
+   const direction=Math.sign((next?.[0]??px)-px);
+   const offset=phase;
+   const pose={offset,transform:'scaleX('+facing+')'};
+   if(direction&&phase<1){
+    facing=direction*(leftFacing?-1:1);
+    pose.offset=Math.max(0,phase-.001);
+    if(phase>0)poses.push(pose);
+   }
+   poses.push({offset,transform:'scaleX('+facing+')'});
+   frames.push({
+    offset,
+    transform:'translate(-50%, -100%) translate('+((px-x)*map.clientWidth/100)+'px,'+((py-y)*map.clientHeight/100)+'px) scale('+scale+')',
+    opacity,
+    easing:'ease-in-out'
+   });
+  }
+  const settings={duration:ms,iterations:Infinity};
+  const movement=animal.animate(frames,settings);
+  const look=picture.animate(poses,settings);
+  movement.currentTime=look.currentTime=time;
+  animationByAnimal.set(animal,[movement,look]);
+ };
+ function draw(){
+  const now=performance.now();
+  for(const animal of animals){
+   animationByAnimal.get(animal)?.forEach(animation=>animation.cancel());
+   const id=animal.dataset.gardenItem;
+   const [x,y]=point(animal);
+   const serial=Number(id.split('-')[1]);
+   if(animal.classList.contains('garden-swimmer')){
+    const variant=serial%3;
+    const low=48.6+variant*.55;
+    const high=51.2-variant*.22;
+    startAnimation(animal,[[77,low,0],[80.5,low-.3,.22],[84,low,.39,.55,.8],
+     [83,high,.57,.55,.8],[79.5,high,.77],[77,high-.5,.93],[77,low,1]],
+     9200+variant*1400,now-gardenMotionClock+variant*2500);
+    continue;
+   }
+   if(id==='1-2'&&birdStops.length){
+    const visitKey=gardenPage+':'+birdStops.map(stop=>stop.map(n=>n.toFixed(1)).join(',')).join(';');
+    if(!gardenVisits.has(visitKey))gardenVisits.set(visitKey,now);
+    const pauses=birdStops.flatMap(([sx,sy],i)=>{
+     const t=.09+i*.39;
+     return [[(x+sx)/2,Math.min(y,sy)-4,t],[sx,sy,t+.12],[sx,sy,t+.25]];
+    });
+    startAnimation(animal,[[x,y,0],...pauses,[x,y-6,.88],[x,y,1]],16500,now-gardenVisits.get(visitKey));
+    continue;
+   }
+   if(playStations.length&&id!=='1-2'&&id!=='1-1'){
+    const stops=playStations.flatMap(({id:station,x:sx,y:sy},index)=>{
+     const t=.10+index*.25;
+     if(station===poolId)return [[sx-3,sy,t],[sx-1.6,sy-2.3,t+.05,.86,.86],
+      [sx+1.7,sy-3.2,t+.13,.80,.86],[sx+3,sy,t+.19]];
+     if(station==='2-17')return [[sx-3.5,sy,t],[sx-1.6,sy-7,t+.08],
+      [sx,sy-5,t+.12],[sx+3,sy,t+.18]];
+     return [[sx-2.5,sy,t],[sx-.9,sy-3,t+.05],[sx+.9,sy-3.8,t+.12],[sx+2.5,sy,t+.18]];
+    });
+    const stamp=gardenPage+':play:'+id+':'+playStations.map(station=>station.id).join(',');
+    if(!gardenVisits.has(stamp))gardenVisits.set(stamp,now-serial*430);
+    startAnimation(animal,[[x,y,0],...stops,[x,y,1]],15000+playStations.length*3000,now-gardenVisits.get(stamp));
+    continue;
+   }
+   if(id==='1-2'||id==='1-1'){
+    startAnimation(animal,[[x,y,0],[66,41,.21],[54,46,.4],[54,46,.53],
+     [63,38,.71],[x,y,1]],15000,now-gardenMotionClock+serial*3000);
+    continue;
+   }
+   const route=x>68?[[x,y,0],[90,41,.19],[73,38,.42],[65,42,.63],
+    [70,43,.77],[x,y,1]]:[[x,y,0],[53,63,.22],[60,70,.47],[48,78,.69],[31,74,.86],[x,y,1]];
+   startAnimation(animal,route,17000+serial*900,now-gardenMotionClock+serial*1950);
+  }
+ }
+ if(!map.clientWidth)return null;
+ draw();
+ let size=[map.clientWidth,map.clientHeight];
+ const resize=new ResizeObserver(()=>{
+  const next=[map.clientWidth,map.clientHeight];
+  if(!next.every(Boolean)||next.every((value,i)=>value===size[i]))return;
+  size=next;
+  draw();
+ });
+ resize.observe(map);
+ function dragPlayback(event){
+  const animal=event.target.closest('.garden-animal,.garden-swimmer');
+  for(const animation of animationByAnimal.get(animal)??[]){
+   if(event.type==='dragstart')animation.pause();
+   else animation.play();
+  }
+ }
+ map.addEventListener('dragstart',dragPlayback);
+ map.addEventListener('dragend',dragPlayback);
+ return ()=>{
+  resize.disconnect();
+  for(const pair of animationByAnimal.values())pair.forEach(animation=>animation.cancel());
+ };
+}
+
 function garden(focusId=''){
  migrateGarden();
  const map=room('garden','自分の庭',houseEntry,garden);
+ for(const kind of ['vegetable-bed','wooden-planter']){
+  const surface=el('img',undefined,'garden-surface garden-'+kind);
+  surface.src='assets/home/garden-'+kind+'.webp';
+  surface.alt='';
+  surface.draggable=false;
+  map.append(surface);
+ }
  const selected=treasureById.get(selectedItem);
  const wantedZones=selected?fittingGardenZones(selected):[];
  const targets=new Map();
@@ -900,7 +1112,14 @@ function garden(focusId=''){
  const neededPage=selected?1+Math.floor(firstFreeGardenSlot(wantedZones)/gardenPageSize):1;
  const pageCount=Math.max(usedPages,neededPage);
  gardenPage=Math.min(gardenPage,pageCount-1);
+ const seasonSlot=onGardenPage(gardenPage,id=>gardenSeasons.has(id));
+ if(seasonSlot!==null){
+  const season=gardenSeasons.get(state.garden[seasonSlot]);
+  map.querySelector('.worldbackground').src='assets/home/garden-'+season+'.webp';
+  map.dataset.season=season;
+ }
  for(const [zone,[label,className,count]] of gardenZones.entries()){
+  if(zone===12&&!validWaterSlot(gardenSlot(gardenPage,zone,0)))continue;
   const group=el('div',undefined,'garden-zone garden-zone-'+className);
   group.setAttribute('role','group');
   group.setAttribute('aria-label',label);
@@ -912,6 +1131,7 @@ function garden(focusId=''){
     if(selected){finishPlacement(slot,selected);return;}
     if(!item)return;
     delete state.garden[slot];
+    if(item.id===poolId)delete state.garden[gardenSlot(gardenPage,12,0)];
     save();
     playCue('garden');
     garden('picker-toggle');
@@ -932,31 +1152,28 @@ function garden(focusId=''){
    target.classList.toggle('garden-target-filled',Boolean(item));
    target.setAttribute('aria-label',item?`${label}、${treasureName(item)}`:`${label}、置き場所 ${index+1}`);
    if(item){
-    target.classList.add(gardenItemClass(item,zone));
-    if(item.id==='2-10')target.classList.add('garden-nest');
-    if(item.id==='1-2')target.classList.add('garden-bird');
+    target.classList.add(...gardenItemClass(item,zone).split(' '));
+    target.dataset.gardenItem=item.id;
     target.append(treasureImage(item));
+    if(item.id==='2-20'||item.id==='2-22'){
+     const flames=el('span',undefined,'garden-flames');
+     flames.setAttribute('aria-hidden','true');
+     target.append(flames);
+    }
     addDragSource(target,item);
    }
    group.append(target);
   }
   map.append(group);
  }
- updateTargets(selected);
- const bird=map.querySelector('.garden-bird');
- const nest=map.querySelector('.garden-nest');
- if(bird&&nest){
-  const alignBird=()=>{
-   bird.style.setProperty('--nest-x',`${nest.offsetLeft-bird.offsetLeft}px`);
-   bird.style.setProperty('--nest-y',`${nest.offsetTop-bird.offsetTop-nest.offsetHeight*.34}px`);
-  };
-  const observer=new ResizeObserver(()=>{
-   if(map.isConnected)alignBird();
-   else observer.disconnect();
-  });
-  observer.observe(map);
-  bird.classList.add('garden-bird-with-nest');
+ const pool=map.querySelector('[data-garden-item="'+poolId+'"]');
+ const water=map.querySelector('.garden-zone-pool .garden-target');
+ if(pool&&water){
+  const style=getComputedStyle(pool);
+  water.style.setProperty('--x',style.getPropertyValue('--x'));
+  water.style.setProperty('--y','calc('+style.getPropertyValue('--y')+' - 3%)');
  }
+ updateTargets(selected);
  const controls=el('div',undefined,'garden-controls');
  const actions=el('div',undefined,'garden-actions');
  const toggle=btn(gardenPickerOpen?'とじる':selected?'えらび直す':'アイテムを置く',()=>{
@@ -997,10 +1214,11 @@ function garden(focusId=''){
  controls.classList.toggle('garden-controls-open',gardenPickerOpen);
  controls.classList.toggle('garden-controls-active',Boolean(selected));
  if(gardenPickerOpen){
-  const owned=items.filter(item=>state.owned.includes(item.id));
+  const owned=orderedTreasures.filter(item=>state.owned.includes(item.id));
   controls.append(gardenPicker(owned,selected,addDragSource));
  }
  map.append(controls);
+ disposeGardenMotion=animateGarden(map);
  if(typeof focusId==='string'&&focusId){
   controls.querySelector('[data-garden-focus="'+focusId+'"]')?.focus({preventScroll:true});
  }
@@ -1586,4 +1804,4 @@ function worldStoryRewardDetail(id,phase){
  h.append(btn('展示へ もどる',medals));app.append(h);
 }
 
-operationLabel(document.getElementById('home'),'home','ホーム');operationLabel(document.getElementById('settings'),'settings','せってい');document.getElementById('home').onclick=()=>{playCue('click');backHome()};document.getElementById('settings').onclick=()=>{playCue('click');if(resumeLearning)return resumeLearning();if(app.classList.contains('settingsview'))return;const title=app.querySelector('h1')?.textContent;settings(title==='学習の記録'?records:title==='これまでの ふく習'?legacyReview:title==='復習できたね！'?review:backHome,false,['これまでの ふく習','復習できたね！'].includes(title))};removeRetiredFood();worldMedalState();masterySync();save();home();
+operationLabel(document.getElementById('home'),'home','ホーム');operationLabel(document.getElementById('settings'),'settings','せってい');document.getElementById('home').onclick=()=>{playCue('click');backHome()};document.getElementById('settings').onclick=()=>{playCue('click');if(resumeLearning)return resumeLearning();if(app.classList.contains('settingsview'))return;const title=app.querySelector('h1')?.textContent;settings(title==='学習の記録'?records:title==='これまでの ふく習'?legacyReview:title==='復習できたね！'?review:backHome,false,['これまでの ふく習','復習できたね！'].includes(title))};removeRetiredTreasures();worldMedalState();masterySync();save();home();

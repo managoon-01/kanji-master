@@ -465,48 +465,90 @@ body.worldmap #app:has(> .room-garden) {
 .garden-zone .garden-large img { transform: rotate(var(--ground-angle, 0deg)); }
 .garden-zone .garden-target-filled:is(.garden-bridge,.garden-paving) { --item-width: 12%; --item-height: 16%; }
 
+/* Land and pond routes run on the shared garden clock. */
 .garden-zone .garden-target-filled.garden-animal {
   --item-width: 4.9%;
   --item-height: 8%;
-  --walk: 90%;
-  animation: garden-stroll 10s ease-in-out infinite;
+  z-index: 2;
 }
-.garden-zone-lawn .garden-target:nth-child(1) { --walk: -110%; }
-.garden-zone .garden-animal:nth-child(2) { animation-delay: -2s; }
-.garden-zone .garden-animal:nth-child(3) { --walk: -85%; animation-delay: -4s; }
-.garden-zone .garden-animal img { animation: garden-step .65s ease-in-out infinite; }
-.garden-zone .garden-target-filled.garden-bird-with-nest { animation: garden-visit-nest 14s ease-in-out infinite; z-index: 3; }
-.garden-zone .garden-bird-with-nest img { animation: none; }
-.garden-zone:has(.garden-bird-with-nest) { z-index: 3; }
 .garden-zone .garden-target-filled:is(.garden-swimmer,.garden-lotus) {
   --item-width: 4%;
   --item-height: 7%;
 }
-.garden-swimmer img {
-  animation: garden-swim 5.5s ease-in-out infinite;
-  filter: drop-shadow(0 1px 1px #244d4d80);
-}
+.garden-swimmer img { filter: drop-shadow(0 1px 1px #244d4d80); }
 .garden-lotus img { animation: garden-water-float 4s ease-in-out infinite; }
-@keyframes garden-stroll {
-  25% { translate: var(--walk) -10%; }
-  55% { translate: calc(var(--walk) * .72) 8%; }
-  80% { translate: calc(var(--walk) * -.35) 0; }
+
+.garden-surface {
+  position: absolute;
+  pointer-events: none;
+  object-fit: fill;
 }
-@keyframes garden-step {
-  50% { transform: translateY(-4%) rotate(-2deg); }
-}
-@keyframes garden-visit-nest {
-  0%, 16%, 96%, 100% { translate: 0 0; }
-  28%, 79% { translate: calc(var(--nest-x, 0px) * .5) calc(var(--nest-y, 0px) * .5 - 25px); }
-  40%, 68% { translate: var(--nest-x, 0px) var(--nest-y, 0px); }
-}
-@keyframes garden-swim {
-  32% { transform: translate(25%, -10%) rotate(7deg); }
-  65% { transform: translate(-15%, 10%) rotate(-6deg); }
+.garden-vegetable-bed { left: 12.7%; top: 52.1%; width: 19.8%; height: 15.8%; }
+.garden-wooden-planter { left: 32.5%; top: 49.4%; width: 14.8%; height: 11%; }
+.garden-zone-planter .garden-target:nth-child(1) { --x: 19.9%; --y: 62.6%; }
+.garden-zone-planter .garden-target:nth-child(2) { --x: 23.1%; --y: 59%; }
+.garden-zone-planter .garden-target:nth-child(3) { --x: 28.4%; --y: 60.2%; }
+.garden-zone-planter .garden-target:nth-child(4) { --x: 17.1%; --y: 61%; }
+.garden-zone-planter .garden-target:nth-child(5) { --x: 24.5%; --y: 64.4%; }
+.garden-zone-raised { --item-width: 4.8%; --item-height: 10%; }
+.garden-zone-raised .garden-target:nth-child(1) { --x: 36.5%; --y: 56.7%; }
+.garden-zone-raised .garden-target:nth-child(2) { --x: 40.4%; --y: 55.1%; }
+.garden-zone-raised .garden-target:nth-child(3) { --x: 43.9%; --y: 53.9%; }
+.garden-zone-lawn .garden-target:nth-child(4) { --x: 50%; --y: 59.5%; --ground-angle: 2deg; }
+.garden-zone-lawn .garden-target:nth-child(5) { --x: 29.8%; --y: 77%; --ground-angle: -8deg; }
+.garden-zone-lawn .garden-target:nth-child(6) { --x: 62.6%; --y: 51%; --ground-angle: 2deg; }
+.garden-zone-lawn .garden-target:nth-child(7) { --x: 92%; --y: 56.4%; --ground-angle: 9deg; }
+.garden-zone-lawn .garden-target:nth-child(8) { --x: 53.6%; --y: 83%; --ground-angle: 0deg; }
+.garden-zone-tree { --item-width: 4.3%; --item-height: 8%; }
+.garden-zone-tree .garden-target:nth-child(1) { --x: 9.5%; --y: 48.4%; }
+.garden-zone-tree .garden-target:nth-child(2) { --x: 89%; --y: 24.1%; }
+.garden-zone-tree .garden-target:nth-child(3) { --x: 95%; --y: 30.6%; }
+.garden-zone-tree .garden-target[data-garden-item="2-5"] img { translate: 0 70%; }
+
+.garden-target:is(.garden-bed-plant,.garden-seedling)[data-garden-item="0-10"] { --buried-root: 35%; }
+.garden-target:is(.garden-bed-plant,.garden-seedling)[data-garden-item="0-12"] { --buried-root: 31%; }
+.garden-target:is(.garden-bed-plant,.garden-seedling)[data-garden-item="0-13"] { --buried-root: 20%; }
+.garden-target:is(.garden-bed-plant,.garden-seedling)[data-garden-item="0-14"] { --buried-root: 7%; }
+.garden-target:is(.garden-bed-plant,.garden-seedling) img {
+  clip-path: inset(0 0 var(--buried-root, 0%) 0);
+  translate: 0 var(--buried-root, 0%);
 }
 .garden-dragging .garden-zone .garden-target, .garden-dragging .garden-zone .garden-target img,
 .garden-zone .garden-target:focus-visible, .garden-zone .garden-target:focus-visible img,
 .garden-zone .garden-target:hover, .garden-zone .garden-target:hover img { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {
   .room-garden .garden-zone .garden-target-filled, .room-garden .garden-zone .garden-target-filled img { animation: none; }
+}
+
+.garden-zone-pool { z-index: 2; --item-width: 5.4%; --item-height: 10%; }
+.garden-zone .garden-target-filled.garden-pool { --item-width: 13%; --item-height: 15%; }
+.garden-zone .garden-target-filled.garden-cherry { --item-width: 18%; --item-height: 33%; }
+.garden-zone .garden-target-filled[data-garden-item="13-1"] { --item-width: 7%; --item-height: 15%; }
+.garden-pool-boat img { animation: garden-water-float 3s ease-in-out infinite; }
+.room-garden[data-season="winter"] .garden-surface { filter: brightness(.92) saturate(.72); }
+.room-garden[data-season="autumn"] .garden-surface { filter: saturate(1.08) sepia(.16); }
+.garden-flames {
+ position: absolute;
+ pointer-events: none;
+ left: 35%;
+ bottom: 26%;
+ height: 28%;
+ width: 33%;
+ background: radial-gradient(ellipse at center bottom,#fff0a4 1%,#ffa322cc 25%,#ff652985 44%,transparent 75%);
+ filter: blur(1px);
+ transform-origin: 50% 90%;
+ animation: garden-fire-flicker .9s ease-in-out infinite alternate;
+}
+.garden-grill .garden-flames {
+ left: 32%;
+ bottom: 58%;
+ width: 37%;
+ height: 19%;
+}
+@keyframes garden-fire-flicker {
+ 0%, 67% { opacity: .35; transform: scale(.90,.72) skewX(-6deg); }
+ 39%, 100% { opacity: .88; transform: scale(1.18,1.04) skewX(7deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+ .garden-flames { animation: none; }
 }
