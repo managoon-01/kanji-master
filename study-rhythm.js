@@ -2,16 +2,19 @@
 
 // All times are measured in the visible app. The rest deadline continues while away.
 (() => {
- const nudgeAfter=120_000;
+ const nudgeAfter=90_000;
  const restAfter=600_000;
  const restLength=60_000;
- let last=performance.now(), used=0, optionUsed=0, optional=onOptionScreen();
+ let last=performance.now(), used=0, withoutStudy=0;
  let overlay=null, rest=null;
 
- function onOptionScreen(){
-  const dinosaurJournal=world27Frame?.contentDocument?.querySelector('#journal[open]');
-  return Boolean(dinosaurJournal||app.querySelector('.roomcanvas,[data-study-option],.secret-settings-dialog[open]')||
-   app.classList.contains('settingsview'));
+ function onStudyScreen(){
+  if(app.classList.contains('settingsview')||app.querySelector('.secret-settings-dialog[open]'))return false;
+  if(app.querySelector('.learningtop,.nb-question,.secret-walk,.cw-quiz,.world26 #question-panel:not([hidden])'))return true;
+  const dig=world27Frame?.contentDocument;
+  const flight=world28Frame?.contentDocument;
+  return Boolean(dig?.querySelector('#dig:not([hidden])')&&!dig.querySelector('#end:not([hidden])')||
+   flight?.querySelector('#question:not([hidden])'));
  }
 
  function returnToLearning(){
@@ -53,7 +56,7 @@
  function nudge(){
   const dialog=show('そろそろ 漢字の 学習にもどらない？');
   const go=btn('漢字の 学習へ',()=>{
-   optionUsed=0;
+   withoutStudy=0;
    dismiss();
    returnToLearning();
   });
@@ -64,7 +67,7 @@
 
  function beginRest(){
   if(overlay)dismiss();
-  optionUsed=0;
+  withoutStudy=0;
   const notebook=notebookClockSession;
   const question=app.querySelector('.nb-question');
   pauseNotebookClock(false);
@@ -87,7 +90,12 @@
   heading.tabIndex=-1;
   dialog.showModal();
   heading.focus();
-  rest={until:Date.now()+restLength,timer,time,notebook,question,media};
+  const music=cfg().sound&&cfg().volume>0?new Audio('assets/audio/study-rest.mp3'):null;
+  rest={until:Date.now()+restLength,timer,time,notebook,question,media,music};
+  if(music){
+   music.volume=.38*cfg().volume/100;
+   music.play().catch(()=>{});
+  }
  }
 
  function updateRest(){
@@ -96,10 +104,11 @@
   rest.time.textContent=`${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`;
   rest.timer.style.setProperty('--remaining',String(remaining/restLength));
   if(remaining)return;
-  const {notebook,question,media}=rest;
+  const {notebook,question,media,music}=rest;
+  music?.pause();
   rest=null;
   used=0;
-  optionUsed=0;
+  withoutStudy=0;
   dismiss();
   candyWorld.setResting(false);
   for(const node of media)if(node.isConnected&&!node.ended)node.play().catch(()=>{});
@@ -112,12 +121,10 @@
   if(rest){updateRest();return;}
   if(document.hidden)return;
   used+=elapsed;
-  const nextOptional=onOptionScreen();
-  if(nextOptional&&optional&&!overlay)optionUsed+=elapsed;
-  if(!nextOptional)optionUsed=0;
-  optional=nextOptional;
+  if(onStudyScreen()||document.body.classList.contains('titlepage'))withoutStudy=0;
+  else if(!overlay)withoutStudy+=elapsed;
   if(used>=restAfter){beginRest();return;}
-  if(optionUsed>=nudgeAfter&&!overlay)nudge();
+  if(withoutStudy>=nudgeAfter&&!overlay)nudge();
  }
 
  document.addEventListener('visibilitychange',()=>{

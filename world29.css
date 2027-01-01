@@ -694,3 +694,30 @@ body[data-animation=on] .cw-award-reveal { animation:cw-award-arrival .55s ease-
 }
 .cw-shop-panel .cw-item > .cw-cake .cw-cake-stack { width:min(94cqw,100cqh); }
 .cw-chocolate-cream { filter:grayscale(1) sepia(1) saturate(2.65) hue-rotate(-13deg) brightness(.47); }
+
+.cw-screen button.cw-slot { border:0; border-radius:0; background:none; }
+.cw-slot > img,.cw-slot > .cw-cake { position:absolute; inset:auto auto 9% 0; height:91%; z-index:1; }
+.cw-display-napkin,.cw-cake-stand {
+ position:absolute; z-index:0; left:50%; bottom:0; pointer-events:none;
+ box-shadow:0 2px 4px #4c251969; transform:translateX(-50%);
+}
+.cw-display-napkin {
+ width:78%; height:12%; border-radius:12% 14% 23% 22%;
+ background:repeating-linear-gradient(122deg,#f3e0bf 0 3px,#fff1d836 3px 7px),#fff2dc;
+ transform:translateX(-50%) skewX(-15deg);
+}
+.cw-cake-stand {
+ width:81%; height:12%; border-radius:50%;
+ background:linear-gradient(175deg,#fffcea 12%,#f7dbc0 59%,#b57649 63%,#e3ae71 80%);
+}
+.cw-cake-stand::after {
+ content:""; position:absolute; left:32%; width:36%; bottom:-52%; height:75%; z-index:-1;
+ border-radius:0 0 45% 45%; background:linear-gradient(90deg,#a76845,#fff1ce,#a36540);
+}
+.cw-slot.cw-display-over .cw-cake-stand,.cw-slot.cw-display-over .cw-display-napkin {
+ box-shadow:0 0 0 2px #ffe7a0,0 0 14px #fff1bc;
+}
+.cw-shop-panel .cw-item[draggable] { cursor:grab; }
+.cw-shop-panel .cw-item[draggable]:active { cursor:grabbing; }
+.cw-recipe-ingredients .cw-ingredient-ready strong { color:#2c6047; }
+.cw-stove-recipe .cw-recipe-ingredients li strong { min-width:3.2em; text-align:right; white-space:nowrap; }

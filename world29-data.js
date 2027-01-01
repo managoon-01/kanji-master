@@ -83,18 +83,18 @@ const candyIngredients = {
 };
 
 const candyRecipes = [
- ['fruit-candy','果実キャンディー','かためる',['sugar','syrup']],
- ['konpeito','彩り金平糖','かためる',['sugar','colored-sugar']],
- ['butter-cookie','バタークッキー','焼く',['flour','butter']],
- ['egg-biscuit','たまごビスケット','焼く',['flour','eggs']],
- ['chocolate-bites','ひとくちチョコ','冷やす',['cacao','sugar']],
- ['truffles','トリュフ','冷やす',['cacao','cream']],
- ['macarons','マカロン','焼く',['egg-white','almond','colored-sugar']],
- ['meringue','花のメレンゲ','焼く',['egg-white','colored-sugar']],
- ['cream-cake','クリームケーキ','仕上げる',['flour','cream']],
- ['strawberry-tart','いちごタルト','仕上げる',['flour','strawberry']],
- ['star-cake','星のケーキ','飾る',['cream','star-sugar']],
- ['moon-dessert','月夜のショコラ','飾る',['moon-chocolate','star-sugar']]
+ ['fruit-candy','果実キャンディー','かためる',{sugar:2,syrup:1}],
+ ['konpeito','彩り金平糖','かためる',{sugar:1,'colored-sugar':2}],
+ ['butter-cookie','バタークッキー','焼く',{flour:2,butter:1,sugar:1}],
+ ['egg-biscuit','たまごビスケット','焼く',{flour:1,eggs:2,butter:1,sugar:1}],
+ ['chocolate-bites','ひとくちチョコ','冷やす',{cacao:2,sugar:1,butter:1}],
+ ['truffles','トリュフ','冷やす',{cacao:1,cream:2,sugar:1}],
+ ['macarons','マカロン','焼く',{'egg-white':1,almond:2,'colored-sugar':1,sugar:1}],
+ ['meringue','花のメレンゲ','焼く',{'egg-white':2,sugar:1,'colored-sugar':1}],
+ ['cream-cake','クリームケーキ','仕上げる',{flour:2,eggs:1,cream:2,sugar:1}],
+ ['strawberry-tart','いちごタルト','仕上げる',{flour:1,butter:1,strawberry:2,cream:1}],
+ ['star-cake','星のケーキ','飾る',{flour:1,eggs:1,cream:1,'star-sugar':2}],
+ ['moon-dessert','月夜のショコラ','飾る',{'moon-chocolate':2,'star-sugar':1,cream:1,cacao:1}]
 ].map(([id,name,action,materials],index)=>({id,name,action,materials,stage:Math.floor(index/2)}));
 
 const candyCakeParts = [

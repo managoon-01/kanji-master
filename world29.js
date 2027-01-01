@@ -18,7 +18,7 @@ const candyWorld = (() => {
    Array.isArray(run.order)&&run.order.length===stage.questions.length&&
    new Set(run.order).size===run.order.length&&run.order.every(n=>Number.isInteger(n)&&Boolean(stage.questions[n]));
  };
- let recipeId=null, ingredients=new Set(), bookOpen=false, recipePage=0, pickedMaterial=null, design=[0,0,0], designHistory=[];
+ let recipeId=null, ingredients=new Map(), bookOpen=false, recipePage=0, pickedMaterial=null, design=[0,0,0], designHistory=[];
  let selected=null, feedback='', hint=false;
  let takeOrder=null, collectionPage=0;
  const bowlColors={
@@ -272,7 +272,7 @@ const candyWorld = (() => {
   if(!conditionMet(entry[4]))return areaNotice('secret',entry[1],entry[4]);
   activeArea='secret';reviewing=false;
   normalize();
-  recipeId=null;ingredients=new Set();bookOpen=false;recipePage=0;pickedMaterial=null;design=[0,0,0];designHistory=[];
+  recipeId=null;ingredients=new Map();bookOpen=false;recipePage=0;pickedMaterial=null;design=[0,0,0];designHistory=[];
   feedback='';selected=null;takeOrder=null;hint=false;collectionPage=0;
   mapView();
  }
@@ -285,9 +285,10 @@ const candyWorld = (() => {
  }
  function recipeIngredients(recipe){
   const list=el('ul',undefined,'cw-recipe-ingredients');
-  for(const id of recipe.materials){
+  for(const [id,count] of Object.entries(recipe.materials)){
    const item=el('li');
-   item.append(image('ingredient',id),el('span',candyIngredients[id]),el('strong','×1'));
+   item.dataset.ingredient=id;
+   item.append(image('ingredient',id),el('span',candyIngredients[id]),el('strong','×'+count));
    list.append(item);
   }
   return list;
@@ -342,19 +343,23 @@ const candyWorld = (() => {
   const rack=el('div',undefined,'cw-pantry-rack');
   shelf.append(note,rack);
   screen.append(shelf);
-  let bowl, fill, make, progress;
-  const usable=id=>recipe?.materials.includes(id)&&!ingredients.has(id)&&bag().materials[id]>0;
+  let bowl, fill, make, progress, ingredientList;
+  const required=Object.entries(recipe?.materials||{});
+  const needTotal=required.reduce((sum,[,count])=>sum+count,0);
+  const added=id=>ingredients.get(id)||0;
+  const usable=id=>added(id)<(recipe?.materials[id]||0)&&added(id)<bag().materials[id];
+  const ready=()=>required.every(([id,count])=>added(id)===count&&bag().materials[id]>=count);
   function updateBowl(){
    if(!recipe)return;
    fill.replaceChildren();
-   const contents=[...ingredients];
+   const contents=[...ingredients].flatMap(([id,count])=>Array(count).fill(id));
    if(contents.length){
     const colors=contents.filter(id=>bowlColors[id]).map(id=>bowlColors[id]);
     if(colors.length){
      const blend=colors[0].map((_,i)=>Math.round(colors.reduce((sum,color)=>sum+color[i],0)/colors.length));
      const liquid=el('i',undefined,'cw-bowl-mixture');
      liquid.style.setProperty('--mixture',`rgb(${blend.join(',')})`);
-     liquid.style.setProperty('--fill-level',String(colors.length));
+     liquid.style.setProperty('--fill-level',String(Math.min(colors.length,5)));
      fill.append(liquid);
     }
     for(const [group,id] of contents.entries()){
@@ -371,16 +376,25 @@ const candyWorld = (() => {
      }
     }
    }
-   progress.textContent=`ボウルに 入れた 材料 ${ingredients.size} / ${recipe.materials.length}`;
-   make.disabled=!recipe.materials.every(id=>ingredients.has(id)&&bag().materials[id]>0);
-   for(const item of rack.children)item.setAttribute('aria-pressed',String(ingredients.has(item.dataset.material)));
+   progress.textContent=`ボウルに 入れた 材料 ${contents.length} / ${needTotal} 個`;
+   make.disabled=!ready();
+   for(const row of ingredientList.children){
+    const id=row.dataset.ingredient;
+    row.querySelector('strong').textContent=`${added(id)} / ${recipe.materials[id]}`;
+    row.classList.toggle('cw-ingredient-ready',added(id)===recipe.materials[id]);
+   }
+   for(const item of rack.children){
+    const id=item.dataset.material;
+    item.setAttribute('aria-pressed',String(recipe.materials[id]>0&&added(id)===recipe.materials[id]));
+    item.querySelector('.cw-ingredient-count').textContent=`${candyIngredients[id]}　${bag().materials[id]-added(id)} 個`;
+   }
   }
   function showQuantity(id){
    for(const item of rack.children)item.querySelector('.cw-ingredient-count').hidden=item.dataset.material!==id;
   }
   function add(id){
    if(!usable(id))return;
-   ingredients.add(id);
+   ingredients.set(id,added(id)+1);
    pickedMaterial=null;
    showQuantity(null);
    updateBowl();
@@ -439,9 +453,13 @@ const candyWorld = (() => {
   if(bookOpen){recipeBook(screen);return;}
   if(!recipe)return;
   const card=el('aside',undefined,'cw-stove-recipe');
-  card.append(el('h2',recipe.name),recipeIngredients(recipe));
-  if(recipe.materials.some(id=>!bag().materials[id])){
-   card.append(plain('材料を 集めにいく',()=>begin(recipe.stage)));
+  ingredientList=recipeIngredients(recipe);
+  card.append(el('h2',recipe.name),ingredientList);
+  const missing=required.filter(([id,count])=>bag().materials[id]<count);
+  if(missing.length){
+   const source=candyWorldStages.findLastIndex((stage,index)=>index<=recipe.stage&&
+    missing.some(([id])=>stage.materials.includes(id)));
+   if(source>=0)card.append(plain('材料を 集めにいく',()=>begin(source)));
   }
   const table=el('section',undefined,'cw-cooking-table');
   bowl=plain('',()=>{if(pickedMaterial)add(pickedMaterial);},'bowl');
@@ -450,8 +468,8 @@ const candyWorld = (() => {
   progress=el('p',undefined,'cw-cooking-progress');
   progress.setAttribute('role','status');
   make=plain('お菓子を 作る',()=>{
-   if(!complete(recipe.stage)||!recipe.materials.every(id=>ingredients.has(id)&&bag().materials[id]>0))return;
-   for(const id of recipe.materials)bag().materials[id]--;
+   if(!complete(recipe.stage)||!ready())return;
+   for(const [id,count] of required)bag().materials[id]-=count;
    bag().goods[recipe.id]++;
    if(!bag().found.includes(recipe.id))bag().found.push(recipe.id);
    ingredients.clear();
@@ -497,9 +515,9 @@ const candyWorld = (() => {
  }
  function cakePart(group,value){
   if(group===2&&value===8)return image('party','2-8');
-  const recolor=group<2&&value===3;
-  const layer=image('party',group+'-'+(recolor?0:value));
-  if(recolor)layer.classList.add(group===0?'cw-matcha-sponge':'cw-chocolate-cream');
+  const matcha=group===0&&value===3;
+  const layer=image('party',group+'-'+(matcha?0:value));
+  if(matcha)layer.classList.add('cw-matcha-sponge');
   return layer;
  }
  function cakeArt(parts){
@@ -624,14 +642,29 @@ const candyWorld = (() => {
   const screen=shell('自分のお菓子屋さん','shop');
   screen.classList.add('cw-shop');
   const slots=shopUnlocked()?candyShopSlots:candyShopSlots.slice(0,6);
+  let dragged=null;
   for(const [i,spot] of slots.entries()){
    const id=bag().displays[i], item=product(id);
    const slot=plain('',()=>setDisplay(i),'slot');
    if(i>=6)slot.classList.add('cw-slot-side');
    slot.setAttribute('aria-label',item?`${item.name}を 棚から 片付ける`:`展示 ${i+1} 空き`);
+   const stand=el('span',undefined,[1,4,7,9,13].includes(i)?'cw-cake-stand':'cw-display-napkin');
+   stand.setAttribute('aria-hidden','true');
+   slot.append(stand);
    if(item)slot.append(item.art);
-   else if(selected)slot.append(el('span','＋'));
-   slot.disabled=!item&&!selected;
+   if(!item&&!selected)slot.tabIndex=-1;
+   slot.addEventListener('dragover',event=>{
+    if(!dragged)return;
+    event.preventDefault();
+    event.dataTransfer.dropEffect='move';
+    slot.classList.add('cw-display-over');
+   });
+   slot.addEventListener('dragleave',()=>slot.classList.remove('cw-display-over'));
+   slot.addEventListener('drop',event=>{
+    if(!dragged)return;
+    event.preventDefault();
+    placeDisplay(i,dragged);
+   });
    position(slot,spot);screen.append(slot);
   }
   const box=el('section',undefined,'cw-shop-panel');
@@ -639,7 +672,7 @@ const candyWorld = (() => {
   const actions=row();
   if(shopUnlocked())actions.append(plain('注文を 見る',()=>screenChange(orders)));
   const ids=[...candyRecipes.filter(({id})=>bag().goods[id]>0).map(({id})=>id),...bag().cakes.map(cakeKey)];
-  const hint=selected?'空いている場所を タップ。':ids.length?'飾りたいお菓子を えらぼう。棚のお菓子を タップすると 片付けられるよ。':'工房で お菓子を 作ると 飾れるよ。';
+  const hint=selected?'空いている場所を タップ。':ids.length?'お菓子を 棚まで ドラッグしよう。棚のお菓子を 押すと 片付けられるよ。':'工房で お菓子を 作ると 飾れるよ。';
   const message=el('p',feedback||hint);
   message.setAttribute('role','status');
   actions.prepend(message);
@@ -653,28 +686,45 @@ const candyWorld = (() => {
     feedback='';shop(list.scrollLeft);
    },'item');
    choice.setAttribute('aria-pressed',String(selected===id));
+   choice.draggable=true;
+   choice.addEventListener('dragstart',event=>{
+    dragged=id;
+    event.dataTransfer.effectAllowed='move';
+    event.dataTransfer.setData('text/plain',item.name);
+    const art=choice.firstElementChild;
+    const bounds=art.getBoundingClientRect();
+    event.dataTransfer.setDragImage(art,bounds.width/2,bounds.height/2);
+   });
+   choice.addEventListener('dragend',()=>{
+    dragged=null;
+    for(const slot of screen.querySelectorAll('.cw-display-over'))slot.classList.remove('cw-display-over');
+   });
    choice.append(item.art,el('span',item.name));
    list.append(choice);
   }
   if(ids.length){box.append(list);list.scrollLeft=scrollLeft;}
   else actions.append(plain('工房へ',workshop,'primary'));
  }
+ function finishDisplayChange(message){
+  feedback=message;
+  const scrollLeft=app.querySelector('.cw-shop-panel .cw-tray')?.scrollLeft||0;
+  save();playCue('item');shop(scrollLeft);
+ }
  function setDisplay(index){
   if(bag().displays[index]){
    bag().displays[index]=null;
-   feedback='片付けました。';
-  }else if(selected){
-   const piece=product(selected);
-   if(!piece?.count)return;
-   const displays=bag().displays;
-   const copies=displays.filter(id=>id===selected).length;
-   if(displays[index]!==selected&&copies>=piece.count)displays[displays.indexOf(selected)]=null;
-   displays[index]=selected;
-   feedback='お店に 飾ったよ！';
-   selected=null;
-  }else return;
-  const scrollLeft=app.querySelector('.cw-shop-panel .cw-tray')?.scrollLeft||0;
-  save();playCue('item');shop(scrollLeft);
+   finishDisplayChange('片付けました。');
+  }else if(selected)placeDisplay(index,selected);
+ }
+ function placeDisplay(index,id){
+  const piece=product(id);
+  if(!piece?.count)return;
+  const displays=bag().displays;
+  const copies=displays.filter(value=>value===id).length;
+  if(displays[index]!==id&&copies>=piece.count)displays[displays.indexOf(id)]=null;
+  displays[index]=id;
+  selected=null;
+  finishDisplayChange('お店に 飾ったよ！');
  }
  function orders(){
   if(!shopUnlocked())return shop();
