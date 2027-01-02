@@ -721,3 +721,41 @@ body[data-animation=on] .cw-award-reveal { animation:cw-award-arrival .55s ease-
 .cw-shop-panel .cw-item[draggable]:active { cursor:grabbing; }
 .cw-recipe-ingredients .cw-ingredient-ready strong { color:#2c6047; }
 .cw-stove-recipe .cw-recipe-ingredients li strong { min-width:3.2em; text-align:right; white-space:nowrap; }
+
+.cw-slot .cw-sale-stars {
+ position:absolute; z-index:1; left:50%; bottom:12%; transform:translateX(-50%);
+ display:inline-flex; align-items:center; justify-content:center; gap:.15em;
+ padding:0 .4em; border-radius:1em; color:#553018; background:#fff5d6;
+ box-shadow:0 1px 7px #a46122a8,0 0 14px #ffe6a1a8;
+ font-size:clamp(.85rem,2.6vmin,1.6rem); line-height:1.35;
+}
+.cw-sale-stars img { width:1.2em; height:1.2em; object-fit:contain; }
+.cw-slot:hover .cw-sale-stars,.cw-slot:focus-visible .cw-sale-stars { background:#fff0af; }
+.cw-screen.cw-orders { background-size:100% 100%; }
+.cw-order-heading {
+ position:absolute; top:13%; left:50%; transform:translateX(-50%);
+ width:max-content; max-width:84%; box-sizing:border-box; text-align:center;
+ padding:.55em 1.4em; background:#fff5e6ee; border:1px solid #d6b893;
+ border-radius:.8em; box-shadow:0 4px 12px #3d201c50;
+ font-size:clamp(.82rem,2.1vmin,1.28rem);
+}
+.cw-order-heading h2,.cw-order-heading p { margin:.15em 0; }
+.cw-order-heading .cw-order-progress { color:#6a3d27; font-weight:700; }
+.cw-order-cards {
+ position:absolute; top:46%; bottom:12%; left:5.5%; right:2.5%;
+ display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:clamp(.28rem,1.15vw,1.4rem);
+}
+.cw-order-card {
+ display:grid; grid-template-rows:minmax(0,1fr) auto auto; justify-items:center; align-items:center;
+ gap:.35em; min-width:0; min-height:0; padding:.65em .28em; box-sizing:border-box;
+ border:1px solid #cba37f; border-radius:.7em; background:#fff5e6f2;
+ box-shadow:0 4px 12px #3d201c50; text-align:center; font-size:clamp(.72rem,2.25vmin,1.38rem);
+}
+.cw-order-card > img { width:100%; height:100%; min-height:0; object-fit:contain; }
+.cw-order-card h3 { margin:0; font-size:1em; line-height:1.28; overflow-wrap:anywhere; }
+.cw-order-card button,.cw-order-stamp { font-size:.92em; }
+.cw-order-stamp {
+ margin:0; padding:.35em .55em; border-radius:.55em; font-weight:700;
+ color:#234b34; background:#e2edd6;
+}
+.cw-order-delivered { border-color:#819965; }
