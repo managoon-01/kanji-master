@@ -157,6 +157,45 @@ main > header h1{font-size:clamp(17px,2.8vw,32px)}
 #reward-art{display:block;width:auto;height:min(45dvh,285px);max-width:92%;object-fit:contain;margin:4px auto 3px}
 .reward-panel p{font-size:clamp(13px,2.5vmin,18px);margin:0 0 8px}
 #close-reward{border-color:#bb8b40;color:#231b2d;background:linear-gradient(#fff4c6,#e5b965);min-height:38px;padding:6px 22px}
+#attack-entry {
+ position:absolute; left:calc(50% + clamp(36px,7vw,68px)); bottom:0;
+ pointer-events:auto; white-space:nowrap; font-size:clamp(.73rem,2.2vmin,1.08rem);
+ color:#fff1bf; background:#142b56; border-color:#d7b46b;
+}
+.attack-screen {
+ position:absolute; inset:0; z-index:13; display:grid; place-items:center;
+ padding:clamp(8px,2vmin,22px); background:#040d21a8; overflow:auto;
+}
+.attack-panel {
+ width:min(94%,660px); text-align:center; border:1px solid #d7b46b;
+ border-radius:16px; padding:clamp(10px,2.6vmin,25px);
+ background:linear-gradient(155deg,#203c6bfa,#0b1a37fa);
+ box-shadow:0 12px 28px #030813a0;
+}
+.attack-panel h2 { color:#ffe5a3; margin:0 0 .3em; font-size:clamp(1.2rem,4vmin,2.2rem); }
+.attack-courses,.attack-actions,.attack-metrics { display:flex; justify-content:center; gap:.55em; margin:.65em auto; }
+.attack-actions { flex-wrap:wrap; }
+.attack-courses button,.attack-metrics > div { flex:1; max-width:155px; }
+.attack-courses button { color:#f5f0df; background:#132851; min-height:3em; }
+.attack-courses button[aria-pressed="true"] { color:#fff1bf; background:#284c82; border-color:#ffdd81; }
+#attack-start { color:#382100; background:#f6da8c; border-color:#f6da8c; }
+.attack-panel button { min-height:34px; font-size:clamp(.75rem,2.2vmin,1.1rem); }
+.attack-metrics > div { padding:.3em; border-radius:.65em; border:1px solid #5675a5; background:#0b203f; }
+.attack-metrics strong { display:block; font-size:clamp(1.25rem,4vmin,2.2rem); }
+#attack-accuracy { color:#b8ecc8; }
+#attack-reward { color:#ffe5a3; }
+#attack-call {
+ position:absolute; inset:0; z-index:12; display:grid; place-items:center;
+ color:white; background:#051022b8; font-size:clamp(2rem,10vmin,6rem);
+ font-weight:900; text-shadow:0 3px 12px #000; pointer-events:none;
+}
+#attack-call.go { align-items:end; justify-items:end; padding:0 6% 6%; background:none; font-size:clamp(1.8rem,6vmin,4rem); }
+@media(max-width:520px){
+ #attack-entry { left:auto; right:5%; }
+ .attack-panel { width:100%; }
+ .attack-actions,.attack-courses,.attack-metrics { gap:.3em; margin:.35em auto; }
+ .attack-panel button { padding:.25em .4em; }
+}
 </style>
 <link rel="stylesheet" href="secret-nav.css?v=62a55a228f51">
 </head>
@@ -192,7 +231,36 @@ main > header h1{font-size:clamp(17px,2.8vw,32px)}
    </form>
   </div>
  </div>
- <div id="console"><button id="fire" type="button" form="form">発進</button></div>
+ <div id="console"><button id="fire" type="button" form="form">発進</button><button id="attack-entry" type="button" hidden>タイムアタック</button></div>
+ <p id="attack-call" role="status" hidden></p>
+ <section class="attack-screen" id="attack-menu" aria-labelledby="attack-title" hidden>
+  <div class="attack-panel">
+   <h2 id="attack-title" tabindex="-1">タイムアタック</h2>
+   <p>チャレンジする 時間を えらぼう。</p>
+   <div class="attack-courses" role="group" aria-label="コース">
+    <button type="button" data-duration="60" aria-pressed="true">１分コース</button>
+    <button type="button" data-duration="180" aria-pressed="false">３分コース</button>
+    <button type="button" data-duration="300" aria-pressed="false">５分コース</button>
+   </div>
+   <div class="attack-actions"><button type="button" id="attack-start">スタート</button><button type="button" id="attack-cancel">もどる</button></div>
+  </div>
+ </section>
+ <section class="attack-screen" id="attack-result" aria-labelledby="attack-result-title" hidden>
+  <div class="attack-panel">
+   <h2 id="attack-result-title" tabindex="-1">タイムアタックの 結果</h2>
+   <p id="attack-summary"></p>
+   <div class="attack-metrics">
+    <div>解けた問題数<strong id="attack-score"></strong></div>
+    <div>正確度<strong id="attack-accuracy"></strong></div>
+   </div>
+   <p id="attack-reward" hidden></p>
+   <div class="attack-actions">
+    <button type="button" id="attack-retry">もういちど</button>
+    <button type="button" id="attack-courses">コースを えらぶ</button>
+    <button type="button" id="attack-home">宇宙WORLDへ もどる</button>
+   </div>
+  </div>
+ </section>
  <p id="status" role="status" aria-live="polite"></p>
  <div id="finish" hidden><h2 id="congrats" tabindex="-1">航路クリア！</h2><button id="again" type="button">この航路で 再挑戦</button></div>
 </div>
@@ -247,7 +315,7 @@ const modes={
  'compound-reading':'読みに合う熟語を選ぼう',
  'compound-meaning':'熟語の意味を選ぼう'
 };
-const mode=()=>route().mode;
+const mode=()=>attack?.mode||route().mode;
 const compoundMode=()=>['word','compound-reading','compound-meaning'].includes(mode());
 const fullWord=row=>row[2].replaceAll('□',row[0]);
 const compoundPool=curriculum.filter(row=>
@@ -920,6 +988,7 @@ function render(focus){
  drawQuestion(focus);
 }
 function start(focus=false){
+ attackEntry.hidden=true;
  current=0;
  arrived=false;
  composing=false;
@@ -1058,6 +1127,7 @@ function showCompletion(){
  byId('world-reward').hidden=true;
  byId('congrats').textContent='宇宙WORLD クリア！';
  byId('finish').hidden=false;
+ showAttackEntry();
  byId('congrats').focus({preventScroll:true});
  show(route().complete,'right');
 }
@@ -1077,6 +1147,10 @@ function answer(){
   if(kind==='reading')input.focus();
   return;
  }
+ if(attack?.phase==='playing'){
+  scoreAttack(attack,response===answerText);
+  return;
+ }
  if(response!==answerText){
   rejectShot(kind);
   return;
@@ -1091,6 +1165,7 @@ byId('form').addEventListener('submit',event=>{
 byId('again').onclick=()=>start(false);
 fire.onclick=event=>{
  event.preventDefault();
+ attackEntry.hidden=true;
  if(armed){answer();return;}
  armed=true;
  departedAt=performance.now();
@@ -1109,6 +1184,184 @@ fire.onclick=event=>{
  }
  start(false);
 };
+// Timed questions share the regular cockpit controls, prompts and answer checks.
+const attackEntry=byId('attack-entry'), attackCall=byId('attack-call');
+const attackMenu=byId('attack-menu'), attackResult=byId('attack-result');
+let attackSeconds=60, attack=null;
+const attackModes=Object.keys(modes);
+const showAttackEntry=()=>{attackEntry.hidden=!host?.timeAttackAvailable?.();};
+
+function setAttackCourse(button){
+ attackSeconds=Number(button.dataset.duration);
+ for(const option of attackMenu.querySelectorAll('[data-duration]')){
+  option.setAttribute('aria-pressed',String(option===button));
+ }
+}
+for(const option of attackMenu.querySelectorAll('[data-duration]')){
+ option.onclick=()=>setAttackCourse(option);
+}
+
+function openAttackMenu(){
+ if(!host?.timeAttackAvailable?.())return;
+ attackEntry.hidden=true;
+ fire.hidden=true;
+ byId('finish').hidden=true;
+ attackResult.hidden=true;
+ attackMenu.hidden=false;
+ byId('attack-title').focus({preventScroll:true});
+}
+function leaveAttack(){
+ if(attack?.phase==='playing'&&!window.confirm('タイムアタックを やめて もどる？'))return;
+ window.clearInterval(attack?.ticker);
+ window.location.reload();
+}
+attackEntry.onclick=openAttackMenu;
+byId('attack-cancel').onclick=byId('attack-home').onclick=leaveAttack;
+byId('attack-courses').onclick=openAttackMenu;
+byId('attack-start').onclick=byId('attack-retry').onclick=startAttack;
+
+function startAttack(){
+ if(!host?.timeAttackAvailable?.())return;
+ const session={
+  seconds:attackSeconds, phase:'countdown', deckByMode:new Map(),
+  modeOrder:shuffle(attackModes), mode:null, correct:0, answered:0, ticker:null,
+  deadline:0, pausedAt:null, lastText:'', lastRow:null,
+ };
+ attack=session;
+ armed=true;
+ composing=false;
+ busy=true;
+ activateAudio();
+ attackMenu.hidden=attackResult.hidden=attackCall.hidden=true;
+ attackCall.classList.remove('go');
+ byId('briefing').hidden=byId('question').hidden=true;
+ byId('overlay').classList.remove('intro');
+ view.classList.remove('fire','open','fly','done','rejected');
+ view.dataset.scene='0';
+ exitWorld.onclick=leaveAttack;
+ fire.hidden=true;
+ fire.type='submit';
+ fire.textContent='発射';
+ show();
+ showAttackTime(session,session.seconds*1000);
+ const steps=['３','２','１','GO!'];
+ let step=0;
+ const count=()=>{
+  if(attack!==session||session.phase!=='countdown')return;
+  if(host.timeAttackPaused?.()){
+   window.setTimeout(count,100);
+   return;
+  }
+  const go=step===steps.length-1;
+  attackCall.hidden=false;
+  attackCall.textContent=steps[step++];
+  beep(go);
+  if(!go){window.setTimeout(count,1000);return;}
+  attackCall.classList.add('go');
+  window.setTimeout(()=>{if(attack===session&&session.phase==='playing')attackCall.hidden=true;},620);
+  session.phase='playing';
+  session.deadline=performance.now()+session.seconds*1000;
+  nextAttackQuestion(session);
+  session.ticker=window.setInterval(()=>tickAttack(session),100);
+ };
+ count();
+}
+
+function nextAttackQuestion(session){
+ if(!tickAttack(session)){
+  if(session.phase==='playing')window.setTimeout(()=>nextAttackQuestion(session),100);
+  return;
+ }
+ session.mode=session.modeOrder[session.answered%session.modeOrder.length];
+ const source=compoundMode()?compoundPool:curriculum;
+ let pile=session.deckByMode.get(session.mode);
+ if(!pile?.length){
+  pile=shuffle(source);
+  session.deckByMode.set(session.mode,pile);
+ }
+ const last=pile.length-1;
+ if(last>0&&pile[last]===session.lastRow)[pile[last],pile[0]]=[pile[0],pile[last]];
+ session.lastRow=pile.pop();
+ round=[session.lastRow];
+ current=0;
+ busy=false;
+ composing=false;
+ view.classList.remove('fire','open','rejected');
+ view.dataset.scene=String(session.answered%questionsPerStage);
+ byId('question').hidden=false;
+ fire.disabled=fire.hidden=false;
+ drawQuestion(true);
+}
+
+function showAttackTime(session,milliseconds){
+ const seconds=Math.ceil(milliseconds/1000);
+ const time=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');
+ const message='タイムアタック　'+time;
+ if(message!==session.lastText){
+  byId('progress').textContent=message;
+  session.lastText=message;
+ }
+}
+function tickAttack(session){
+ if(attack!==session||session.phase!=='playing')return false;
+ const now=performance.now();
+ if(host.timeAttackPaused?.()){
+  session.pausedAt??=now;
+  return false;
+ }
+ if(session.pausedAt!==null){
+  session.deadline+=now-session.pausedAt;
+  session.pausedAt=null;
+ }
+ const remaining=Math.max(0,session.deadline-now);
+ showAttackTime(session,remaining);
+ if(!remaining){finishAttack(session);return false;}
+ return true;
+}
+function scoreAttack(session,correct){
+ if(!tickAttack(session))return;
+ busy=true;
+ input.disabled=fire.disabled=true;
+ session.answered++;
+ if(correct){
+  session.correct++;
+  view.classList.add('open');
+  impactSound();
+ }else{
+  view.classList.add('rejected');
+  errorSound();
+ }
+ show(correct?'正解！':'ちがうよ。次の 問題に すすもう。',correct?'right':'wrong');
+ window.setTimeout(()=>nextAttackQuestion(session),420);
+}
+function finishAttack(session){
+ session.phase='finished';
+ window.clearInterval(session.ticker);
+ busy=true;
+ byId('question').hidden=fire.hidden=true;
+ input.disabled=fire.disabled=true;
+ attackCall.classList.remove('go');
+ attackCall.textContent='そこまで！';
+ attackCall.hidden=false;
+ show();
+ tone(2480,2610,.13,.08);
+ tone(2480,2750,.25,.08,'sine',.18);
+ const earned=host.finishTimeAttack?.({seconds:session.seconds,correct:session.correct})||0;
+ window.setTimeout(()=>{
+  if(attack!==session)return;
+  attackCall.hidden=true;
+  byId('attack-summary').textContent=`${session.seconds/60}分コース　${session.answered}問 回答`;
+  byId('attack-score').textContent=session.correct+'問';
+  byId('attack-accuracy').textContent=session.answered
+   ? Number((100*session.correct/session.answered).toFixed(1))+'%' : '―';
+  byId('attack-reward').hidden=!earned;
+  byId('attack-reward').textContent=earned?`星を ${earned}個 ゲット！`:'';
+  attackResult.hidden=false;
+  byId('attack-result-title').focus({preventScroll:true});
+ },950);
+}
+
+showAttackEntry();
 view.dataset.stage=String(routeIndex);
  byId('progress').textContent=host?.resumeReturn?'全40問クリア':'STAGE '+(routeIndex+1)+'　全'+questionsPerStage+'問';
  if(host?.resumeReturn){

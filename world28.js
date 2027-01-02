@@ -11,7 +11,7 @@ function world28() {
 
  const frame = el('iframe');
  frame.title = 'WORLD 28 宇宙 星の航路';
- frame.src = 'world28-flight.html?v=a743208fa0e1';
+ frame.src = 'world28-flight.html?v=825c7cecbae9';
  frame.allow = 'autoplay';
  Object.assign(frame.style, {
   position: 'fixed', inset: '0', width: '100%', height: '100%',
@@ -34,6 +34,10 @@ function connectWorld28(child) {
   volume: Number(cfg().volume) / 100,
   animation: cfg().animation,
   wallet:()=>secretWallet(child.document),
+  timeAttackAvailable:()=>active()&&ids.every(id=>state.cleared.includes(id))&&
+   state.world28ReturnPending!==true&&!pendingGlobe('w28'),
+  timeAttackPaused:()=>Boolean(app.querySelector('.secret-settings-dialog[open]')||
+   document.querySelector('dialog[data-study-rest][open]')),
   settings(syncSound,restoreFocus) {
    if (active()) secretSettings(()=>syncSound(cfg().sound),()=>{
     if(active())restoreFocus();
@@ -46,7 +50,7 @@ function connectWorld28(child) {
    if(!active()||!ids.every(id=>state.cleared.includes(id)))return 0;
    if(![60,180,300].includes(seconds)||!Number.isInteger(correct)||correct<5)return 0;
    const earned=awardDailyStars('challenge','space-time-attack:'+seconds);
-   if(earned)save();
+   if(earned){save();refreshStarWallets();}
    return earned;
   },
   stageClear(index) {
